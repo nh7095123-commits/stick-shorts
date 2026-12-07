@@ -17,7 +17,10 @@ Each scheduled run makes exactly one new episode, uploads it as **private**, and
 - Update `pops()` to the moments things appear in the new scenes.
 
 ## 3. Voice (Speko)
-- `audio.synthesize` with the full script as one take: `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}}`.
+- `audio.synthesize` with the full script as one take:
+  `{"text": ..., "intent": {"language": "en-US"}, "voice": "RF3HDoxDr6x5xY9QUrX9", "model": "eleven_flash_v2", "constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}}`
+  (ElevenLabs "Alex - Down-to-Earth & Friendly", the channel's narrator; keep it the same every episode).
+  If that returns 402, ElevenLabs is not unlocked: use `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}}` and say so in step 7.
   Save the returned wav as `voice/full.wav`.
 - `audio.transcribe` its download link with `word_timestamps: true`.
   Write `voice/words.json`: a list of `[start_ms, end_ms]`, **one per word of the caption text**, in order. If the transcript splits or joins words differently, merge or split timings so the count matches. `make.py` asserts this.
@@ -37,11 +40,17 @@ Write `meta.json` like episode 001: title (under 100 chars, ends `#shorts`), des
   The repo must be public for that link to work.
 - Put the returned video id in `meta.json`, commit, push.
 
-## 7. Tell the owner
-Send one message: the title, the premise, and the YouTube Studio link, asking them to watch it and reply "publish NNN" or "skip NNN".
-Never set a video public yourself.
+If the upload fails because the link is not reachable, stop and tell the owner the repo must be public.
 
-## Publishing (only when the owner says so)
-`update_video_details` with the video id and `privacy_status: "public"`, or `publish_at` for a scheduled time.
+## 7. Tell the owner, then stop
+Send a push notification and one message: the title, the premise, and `https://studio.youtube.com/video/VIDEO_ID/edit`,
+asking them to watch it and reply in this chat "publish", "publish at <time>" or "skip". Then end the run.
+Never set a video public on your own.
+
+## When the owner replies
+- "publish": `update_video_details` with the video id and `privacy_status: "public"`.
+- "publish at <time>": `update_video_details` with `publish_at` (ISO 8601, America/New_York). The video stays private until then.
+- "skip": leave it private; add `"skipped": true` to `meta.json`, commit, push.
+- Changes asked for: edit the episode, render, upload the new file as private, and ask again.
 
 shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release assets or delete uploaded ones.
