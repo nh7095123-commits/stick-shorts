@@ -79,6 +79,10 @@ Never set a video public on your own.
 ## When the owner replies
 - "publish": `update_video_details` with the video id and `privacy_status: "public"`.
 - "publish at <time>": `update_video_details` with `publish_at` (ISO 8601, America/New_York). The video stays private until then.
+- With either, also hand over the TikTok copy: send `short.mp4` as a file, and a message with a TikTok caption ready to paste
+  (the teaser line, the comment question, "Part K of 3", then 4 or 5 hashtags ending #storytime #fyp; under 300 characters),
+  and remind them to post it in the TikTok app at the same time as YouTube and to pick a trending sound at low volume if they like.
+  Windsor.ai cannot post to TikTok: TikTok refuses video links from GitHub.
 - "skip": leave it private; add `"skipped": true` to `meta.json`, commit, push.
 - Changes asked for: edit the episode, render, upload the new file as private, and ask again.
 
