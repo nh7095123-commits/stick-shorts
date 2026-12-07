@@ -1,20 +1,34 @@
 # Making one episode
 
-Each scheduled run makes exactly one new episode, uploads it as **private**, and stops. A human publishes it.
+One story a day, told in **3 parts**: the 7:41am run makes part 1, 11:41am part 2, 4:41pm part 3.
+Each run makes exactly one part, uploads it as **private**, and stops. A human publishes it.
 
-## 1. Pick a new story
-- Read every `episodes/*/meta.json` `premise`. The new one must be different in situation, setting and joke, not a reskin.
+## 0. Which part is due?
+Open the newest file in `stories/`. If it lists a part with no `episodes/` folder yet, make the **next** part of that story (step 2).
+Otherwise write a new story (step 1). Make one part per run, even if more are missing.
+
+## 1. Write a new story (part 1 runs only)
+- Read every `stories/*.md` and `episodes/*/meta.json` `premise`. The new one must differ in situation, setting and joke, not a reskin.
 - Write an **original** first-person story in the style of a Reddit story post. Never copy or retell a real post.
 - Rotate the kind of story: roommates, work, family, neighbours, school, dating, pets, strangers, customer service.
 - Nothing distressing, cruel, sexual, medical, legal or financial. No real people or brands. Not aimed at children.
-- 20 to 45 seconds spoken. A clear hook in the first line, a payoff at the end.
+- The story needs enough happening for three parts: a setup, an escalation, a twist and a payoff. Plan it all now.
+- Split it into 3 parts of **35 to 50 seconds spoken** each (about 90 to 130 words). Each part must stand on its own:
+  - Part 1: hook in the first line, ends on a cliffhanger.
+  - Parts 2 and 3: open with a one-line recap ("So my neighbour had stolen my parking spot..."), then move the story on.
+  - Parts 1 and 2 end on a cliffhanger; part 3 ends on the payoff.
+- Save it as `stories/NNN-slug.md` (NNN = the next free episode number): title, one-line premise, the cast (names, shirt colours),
+  the settings, then `## Part 1`, `## Part 2`, `## Part 3` with the full narration. Later runs read this file; do not rewrite it after part 1.
 
 ## 2. Build the episode
-- Copy the most recent episode folder to `episodes/NNN-slug/`; delete its `short.mp4`, `voice/` and `out/`.
-- In the new `make.py` rewrite `TITLE`, `SCENES` (spoken text, caption text) and the `scene()` branches, plus any props it needs.
-  Draw new scenes for this story: new rooms, props, poses, colours, camera moments. Reuse `fig`, `room`, `rays`, `label`, `bubble`, `pop`.
-  Each episode must look like its own piece, not the last one with new words.
+- Folder: `episodes/NNN-slug-pK/` (K = part number). Copy the previous part of this story if there is one, otherwise the most recent episode;
+  delete its `short.mp4`, `voice/` and `out/`.
+- In the new `make.py` set `TITLE` to the story title plus ` (PART K)`, and rewrite `SCENES` (spoken text, caption text) from this part's narration,
+  and the `scene()` branches, plus any props it needs.
+  Keep the cast's look and the settings the same across the 3 parts. Draw new scenes for each part: new moments, props, poses, camera moments.
+  Reuse `fig`, `room`, `rays`, `label`, `bubble`, `pop`. Each story must look like its own piece, not the last one with new words.
 - Update `pops()` to the moments things appear in the new scenes.
+- End parts 1 and 2 on a "PART K+1 SOON" card instead of a payoff card.
 
 ## 3. Voice (Speko)
 - `audio.synthesize` with the full script as one take:
@@ -30,12 +44,12 @@ Each scheduled run makes exactly one new episode, uploads it as **private**, and
 - `python3 make.py render --force`. Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata
-Write `meta.json` like episode 001: title (under 100 chars, ends `#shorts`), description (says the story is original and the narration AI-generated), tags, `category_id` "23", one-line `premise`, `video_id` null.
+Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description (says the story is original and the narration AI-generated; parts 2 and 3 say "Part K of 3, earlier parts are on the channel"), tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `video_id` null.
 
 ## 6. Publish the file and upload
 - Commit the episode folder (not `out/`) and push to `main`.
 - Windsor.ai `execute_action`, connector `youtube`, action `upload_video`, account `167352`, params:
-  `video_url` = `https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug/short.mp4`,
+  `video_url` = `https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug-pK/short.mp4`,
   `title`, `description`, `tags`, `category_id`, `made_for_kids: false`, `privacy_status: "private"`.
   The repo must be public for that link to work.
 - Put the returned video id in `meta.json`, commit, push.
