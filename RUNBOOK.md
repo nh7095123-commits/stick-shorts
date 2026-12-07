@@ -7,8 +7,22 @@ Each run makes exactly one part, uploads it as **private**, and stops. A human p
 Open the newest file in `stories/`. If it lists a part with no `episodes/` folder yet, make the **next** part of that story (step 2).
 Otherwise write a new story (step 1). Make one part per run, even if more are missing.
 
+## 1a. Check what's working (part 1 runs only)
+- Windsor.ai `get_data`, connector `youtube`, fields `["video", "views", "engaged_views", "average_view_percentage", "likes", "comments", "shares", "subscribers_gained"]`, `date_preset` `"last_28dT"`.
+  Match `video` to `video_id` in `episodes/*/meta.json` to get each part's story and `category`.
+- Add a dated section at the top of `ANALYTICS.md`: a table per story (sum of its parts' views, engaged views, average view %, likes, comments, shares, subs gained),
+  the best and worst category so far, and one line on what to try next. Keep it short; keep older sections below.
+- Note: a new upload needs a day or two before its numbers mean much. Under ~10 public stories, treat the data as a hint, not a rule.
+
+## 1b. Check what's popular
+- Use web search for what kinds of story are trending right now on YouTube Shorts and TikTok storytime (themes and formats, e.g. "petty revenge", "entitled neighbour", "wedding drama").
+  Take **themes only**. Never take a specific post, its plot, names or lines.
+- Pick today's category: about 2 days in 3 from the best-performing categories in `ANALYTICS.md` (or a trending theme while there's too little data),
+  1 day in 3 something new, so the channel keeps learning and doesn't repeat itself. Never the same category two days running.
+
 ## 1. Write a new story (part 1 runs only)
 - Read every `stories/*.md` and `episodes/*/meta.json` `premise`. The new one must differ in situation, setting and joke, not a reskin.
+- Use the category picked in 1b. Write it, and the trend it came from (if any), at the top of the story file.
 - Write an **original** first-person story in the style of a Reddit story post. Never copy or retell a real post.
 - Rotate the kind of story: roommates, work, family, neighbours, school, dating, pets, strangers, customer service.
 - Nothing distressing, cruel, sexual, medical, legal or financial. No real people or brands. Not aimed at children.
@@ -44,7 +58,7 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 - `python3 make.py render --force`. Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata
-Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `video_id` null.
+Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `video_id` null.
 
 ## 6. Publish the file and upload
 - Commit the episode folder (not `out/`) and push to `main`.
@@ -58,7 +72,8 @@ If the upload fails because the link is not reachable, stop and tell the owner t
 
 ## 7. Tell the owner, then stop
 Send a push notification and one message: the title, the premise, and `https://studio.youtube.com/video/VIDEO_ID/edit`,
-asking them to watch it and reply in this chat "publish", "publish at <time>" or "skip". Then end the run.
+asking them to watch it and reply in this chat "publish", "publish at <time>" or "skip".
+On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best story so far, total views this week, and why today's category was picked. Then end the run.
 Never set a video public on your own.
 
 ## When the owner replies
