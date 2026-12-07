@@ -44,7 +44,7 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 - `python3 make.py render --force`. Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata
-Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description (says the story is original and the narration AI-generated; parts 2 and 3 say "Part K of 3, earlier parts are on the channel"), tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `video_id` null.
+Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `video_id` null.
 
 ## 6. Publish the file and upload
 - Commit the episode folder (not `out/`) and push to `main`.
