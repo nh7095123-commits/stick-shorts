@@ -10,6 +10,10 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 ## 1a. Check what's working (part 1 runs only)
 - Windsor.ai `get_data`, connector `youtube`, fields `["video", "views", "engaged_views", "average_view_percentage", "likes", "comments", "shares", "subscribers_gained"]`, `date_preset` `"last_28dT"`.
   Match `video` to `video_id` in `episodes/*/meta.json` to get each part's story and `category`.
+- Also Windsor.ai `get_data`, connector `tiktok_organic`, fields `["video_id", "video_caption", "video_create_datetime", "video_duration",
+  "video_views_count", "video_likes", "video_comments", "video_shares", "video_favorites", "video_average_time_watched",
+  "video_full_watched_rate", "video_new_followers"]`, `date_preset` `"last_28dT"`. Match TikTok videos to episodes by caption.
+- Read the **Lessons** list in `ANALYTICS.md` and follow it. When the numbers show something new, add a lesson.
 - Add a dated section at the top of `ANALYTICS.md`: a table per story (sum of its parts' views, engaged views, average view %, likes, comments, shares, subs gained),
   the best and worst category so far, and one line on what to try next. Keep it short; keep older sections below.
 - Note: a new upload needs a day or two before its numbers mean much. Under ~10 public stories, treat the data as a hint, not a rule.
@@ -42,6 +46,9 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
   Keep the cast's look and the settings the same across the 3 parts. Draw new scenes for each part: new moments, props, poses, camera moments.
   Reuse `fig`, `room`, `rays`, `label`, `bubble`, `pop`. Each story must look like its own piece, not the last one with new words.
 - Update `pops()` to the moments things appear in the new scenes.
+- Set `HOOK`: 1 or 2 short lines (under ~20 characters each) shown huge for the first 1.8 seconds, the most dramatic promise of this part
+  ("MY NEIGHBOR'S LIGHTS / RUINED MY SLEEP"). The first scene must move from frame one: a character acting, things popping on.
+  Never open on a still, dark or empty shot: on TikTok, people decide in about two seconds.
 - End parts 1 and 2 on a "PART K+1 SOON" card instead of a payoff card.
 
 ## 3. Voice (Speko)
@@ -86,7 +93,7 @@ Never set a video public on your own.
 ## When the owner replies
 - "publish": `update_video_details` with the video id and `privacy_status: "public"`.
 - "publish at <time>": `update_video_details` with `publish_at` (ISO 8601, America/New_York). The video stays private until then.
-- With either, remind them to post the TikTok copy (sent in step 7) at the same time as YouTube.
+- With either, remind them to post the TikTok copy (sent in step 7) at the same time as YouTube goes live, never several parts at once.
   TikTok caption format: the teaser line, the comment question, "Part K of 3", then 4 or 5 hashtags ending #storytime #fyp; under 300 characters.
   Windsor.ai cannot post to TikTok: TikTok refuses video links from GitHub.
 - "skip": leave it private; add `"skipped": true` to `meta.json`, commit, push.

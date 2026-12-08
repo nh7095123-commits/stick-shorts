@@ -634,6 +634,9 @@ def p3s5(d, t, g, pp, bob):
 
 SCENES = SCENES_BY_PART[PART]
 TITLE = f'CHRISTMAS LIGHTS WAR · PART {PART}'
+# 1-2 short lines shown huge in the first 1.8 s: the scroll-stopper. Every episode needs one.
+HOOK = {1: ["MY NEIGHBOR'S LIGHTS", 'RUINED MY SLEEP'], 2: ['IT GOT OUT', 'OF HAND'],
+        3: ['WE BLEW THE POWER', 'ON THE WHOLE STREET']}[PART]
 
 
 def chunks(cap):
@@ -667,6 +670,14 @@ def frame(i, t, T):
     rrect(d, 540 - w, 300, 540 + w, 400, r=50, fill=WHITE, w=8)  # inside SAFE: survives a 1:1.4 crop (iPhone Duo) and the top app bar
     text(d, 540, 350, TITLE, 46, INK)
     caption(d, t, T)
+    if i == 0 and t < 1.8 and HOOK:
+        k = pop(t, 0.0, 0.25) * min(1, (1.8 - t) / 0.25) * (1 + 0.03 * math.sin(t * 18))
+        if k > 0.05:
+            size = 84 * k
+            w = max(tw(l, size) for l in HOOK) / 2 + 40 * k
+            h = len(HOOK) * size * 0.62 + 30 * k
+            rrect(d, 540 - w, 780 - h, 540 + w, 780 + h, r=36 * k, fill=RED, w=10 * k)
+            for j, l in enumerate(HOOK): text(d, 540, 780 + (j - (len(HOOK) - 1) / 2) * size * 1.15, l, size, WHITE)
     return im.reduce(S)
 
 
