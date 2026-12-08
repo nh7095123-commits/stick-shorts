@@ -6,6 +6,7 @@ Each run makes exactly one part, uploads it as **private**, and stops. A human p
 ## 0. Which part is due?
 Open the newest file in `stories/`. If it lists a part with no `episodes/` folder yet, make the **next** part of that story (step 2).
 Otherwise write a new story (step 1). Make one part per run, even if more are missing.
+A story file can say some parts already exist elsewhere (a sequel whose Part 1 is an older episode): follow what it says.
 
 ## 1a. Check what's working (part 1 runs only)
 - Windsor.ai `get_data`, connector `youtube`, fields `["video", "views", "engaged_views", "average_view_percentage", "likes", "comments", "shares", "subscribers_gained"]`, `date_preset` `"last_28dT"`.
