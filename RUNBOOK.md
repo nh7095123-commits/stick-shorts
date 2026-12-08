@@ -121,7 +121,9 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
 - In the step 7 message, add one line: "Checked N frames: <what you fixed, or 'no issues'>".
 
 ## 5. Metadata
-Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
+Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice;
+line 2 the follow line, right under the teaser so it shows before "more" (owner's rule): part 1 "👉 FOLLOW for Part 2 (and Part 3!)", part 2 "👉 FOLLOW for Part 3: the ending", part 3 "👉 Missed it? Parts 1 and 2 are on my page. FOLLOW for a new story every day";
+a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
 
 ## 6. Publish the file and schedule it on YouTube and TikTok (Metricool)
 - Commit the episode folder (not `out/`) and push to `main`.
@@ -139,7 +141,7 @@ Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`,
   Metricool can accept a TikTok post and fail it later ("TikTok was disconnected"). Until `ANALYTICS.md` notes a TikTok post that Metricool showed as PUBLISHED,
   treat TikTok as not connected: leave it out of `providers` and hand the TikTok copy over as below.
   If Metricool says TikTok is not connected, schedule YouTube alone, and in step 7 also send `short.mp4` as a file with a TikTok caption
-  (teaser, comment question, "Part K of 3", 4 or 5 hashtags ending #storytime #fyp) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
+  (teaser, then the same follow line as the description, comment question, "Part K of 3", 4 or 5 hashtags ending #storytime #fyp) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
 - The owner posts TikTok by hand (chosen 2026-12-08): always leave TikTok out of `providers` and always hand over the TikTok copy in step 7.
 - If Metricool refuses the post because the free plan's 20 posts a month are used up, upload to YouTube with Windsor.ai instead
   (`execute_action`, connector `youtube`, action `upload_video`, account `167352`, the same title, description, tags, `category_id` "23",
