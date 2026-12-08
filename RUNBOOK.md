@@ -4,7 +4,8 @@ One story a day, told in **3 parts**: the 7:41am run makes part 1, 11:41am part 
 Each run makes exactly one part, uploads it as **private**, and stops. A human publishes it.
 
 ## 0. Which part is due?
-Open the newest file in `stories/`. If it lists a part with no `episodes/` folder yet, make the **next** part of that story (step 2).
+Go through `stories/*.md` from the **oldest** (lowest number) up. The first story that lists a part with no `episodes/` folder yet:
+make its next missing part (step 2). Stories can be written ahead of time; finish the older one first.
 Otherwise write a new story (step 1). Make one part per run, even if more are missing.
 A story file can say some parts already exist elsewhere (a sequel whose Part 1 is an older episode): follow what it says.
 
