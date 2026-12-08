@@ -95,6 +95,11 @@ Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`,
   treat TikTok as not connected: leave it out of `providers` and hand the TikTok copy over as below.
   If Metricool says TikTok is not connected, schedule YouTube alone, and in step 7 also send `short.mp4` as a file with a TikTok caption
   (teaser, comment question, "Part K of 3", 4 or 5 hashtags ending #storytime #fyp) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
+- The owner posts TikTok by hand (chosen 2026-12-08): always leave TikTok out of `providers` and always hand over the TikTok copy in step 7.
+- If Metricool refuses the post because the free plan's 20 posts a month are used up, upload to YouTube with Windsor.ai instead
+  (`execute_action`, connector `youtube`, action `upload_video`, account `167352`, the same title, description, tags, `category_id` "23",
+  `made_for_kids` false, `privacy_status` "private", `publish_at` = the slot time). Windsor's trial allows 1 upload a day; if that fails too,
+  hand over the YouTube file and details in step 7 like the TikTok copy, and tell the owner the free posting limits are used up.
 - Put the Metricool post `id`, `uuid`, `plannerUrl` and the post time in `meta.json` (`"metricool": {...}`), commit, push.
 - Metricool copies the video to its own storage, so the repo must stay public only until the post is scheduled.
 
