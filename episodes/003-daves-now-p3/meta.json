@@ -15,5 +15,14 @@
   "story": "003-daves-now",
   "part": 3,
   "category": "roommates",
-  "video_id": null
+  "video_id": null,
+  "metricool": {
+    "id": 459596504,
+    "uuid": "-1717805562141392149",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-1717805562141392149",
+    "post_time": "2026-12-08T13:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
+  }
 }
