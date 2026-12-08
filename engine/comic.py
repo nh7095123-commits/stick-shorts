@@ -296,7 +296,7 @@ def guy(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=MSHIRT, lean=0, face='
         p0 = (neck[0] + sx * s, neck[1] + 20 * s); p1 = _end(p0, ang, arm)
         line(d, [p0, p1], w); circ(d, p1[0], p1[1], 13 * s, fill=WHITE, w=7 * s); hands.append(p1)
     circ(d, hx, hy, hr, fill=WHITE, w=w)
-    d.chord([P(hx - hr), P(hy - hr * 1.02), P(hx + hr), P(hy - hr * 0.1)], 180, 360, fill=MHAIR, outline=INK, width=P(8 * s))  # short hair
+    d.chord([P(hx - hr), P(hy - hr), P(hx + hr), P(hy + hr)], 196, 344, fill=MHAIR, outline=INK, width=P(8 * s))  # short hair: a cap of the head, no brim
     _eyes_mouth(d, hx, hy, s, face, look, t, lashes=False)
     return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr)
 

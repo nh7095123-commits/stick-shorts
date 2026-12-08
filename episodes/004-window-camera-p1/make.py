@@ -1,5 +1,6 @@
 """The Camera on My Window, Part 1 (comic style). Usage: make.py preview | render [--force]"""
 import sys, os, math
+from PIL import Image, ImageDraw, ImageChops
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'engine'))
 import comic as c
 from comic import P, pop, girl, guy, circ, rrect, line, ctext, starburst, cam_closeup, wall_cam, rec, sign, face, INK, WHITE, RED, YEL
@@ -49,6 +50,36 @@ def note(d, x, y, k, lines2=0.0, scribble=False):
         for j in range(3):  # unreadable from here: the close-up reveals it
             line(d, [(x - 120 * k + 80 * j * k, y + 50 * k), (x - 80 * k + 80 * j * k, y + 40 * k)], 8, MARKER)
 
+GLASS = [(575, 357), (957, 315), (957, 649), (575, 674)]  # his upstairs window's glass in neighbor_night.png (it is drawn in slight perspective)
+
+def his_window(d, M, lit, t, man=0.0, eyes=False):
+    """His window drawn over the background so the glass, curtains and his silhouette all fit its frame, lights off or on."""
+    Q = [M(*p) for p in GLASS]
+    def qp(u, v):  # a point inside the glass, u across and v down
+        top = (Q[0][0] + (Q[1][0] - Q[0][0]) * u, Q[0][1] + (Q[1][1] - Q[0][1]) * u)
+        bot = (Q[3][0] + (Q[2][0] - Q[3][0]) * u, Q[3][1] + (Q[2][1] - Q[3][1]) * u)
+        return (top[0] + (bot[0] - top[0]) * v, top[1] + (bot[1] - top[1]) * v)
+    c.poly(d, Q, (255, 226, 152) if lit else (24, 30, 60), outline=None)
+    if lit: c.poly(d, [qp(0.1, 0), qp(0.9, 0), qp(0.75, 1), qp(0.25, 1)], (255, 238, 190), outline=None)  # lamp glow
+    if man > 0.02:  # one of our characters, in shadow: big round head, shirt, stick arms; the sill hides his legs
+        lay = Image.new('RGBA', d._image.size, (0, 0, 0, 0))
+        hx, hy = qp(0.31, 0.32); sc = (qp(0, 1)[1] - qp(0, 0)[1]) / 470  # chest-up, like a person standing at a window
+        guy(ImageDraw.Draw(lay), hx, hy + 347 * sc, s=sc, la=-6, ra=6, face='flat', t=1.0)
+        mask = Image.new('L', lay.size, 0); ImageDraw.Draw(mask).polygon([(P(x), P(y)) for x, y in Q], fill=255)
+        alpha = ImageChops.multiply(lay.getchannel('A'), mask).point(lambda v: int(v * 0.95 * min(1, man)))
+        sil = Image.new('RGBA', lay.size, (34, 26, 38, 255)); sil.putalpha(alpha)
+        d._image.alpha_composite(sil)
+        if eyes:
+            for sx in (-28, 28): circ(d, hx + sx * sc, hy + 2 * sc, 5.5 * sc * 1.6, fill=(255, 250, 230), outline=None, w=0)
+    cur, tie = ((236, 160, 84), (190, 110, 50)) if lit else ((44, 44, 76), (34, 34, 60))
+    for side in (0, 1):  # tied-back curtains, inside the glass on both sides
+        f = (lambda u: u) if side == 0 else (lambda u: 1 - u)
+        pts = [qp(f(0), 0), qp(f(0.2), 0), qp(f(0.13), 0.32), qp(f(0.07), 0.56), qp(f(0.13), 1), qp(f(0), 1)]
+        c.poly(d, pts, cur, 4)
+        line(d, [qp(f(0.0), 0.56), qp(f(0.09), 0.56)], 7, tie)
+    line(d, [qp(0.51, 0), qp(0.51, 1)], 14, (96, 100, 116))  # middle bar, in front of him
+    c.poly(d, Q, None, 6)
+
 def scene(d, i, t, T):
     g, pp, f, M = T['segs'], pops(i, T), face(T, t), c.MAP
     tg = T['start'] + t
@@ -97,8 +128,7 @@ def scene(d, i, t, T):
                 ctext(d, 540 + jit, 850 + j * 100, w_, 92 * min(k, 1.15), MARKER, stroke=2, sc=(120, 10, 20))
         girl(d, 860, 1700, s=1.0, la=-30, ra=30, look=-1, face=f, t=t, pj=True)
     elif i == 7:
-        (x0, y0), (x1, y1) = M[0](575, 302), M[0](960, 662)
-        d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(24, 30, 60))  # his light is still off: it comes on at 2am
+        his_window(d, M[0], False, t)  # his light is still off: it comes on at 2am
         for j, (bx, by) in enumerate(((640, 800), (900, 800))):
             x, y = M[0](bx, by); wall_cam(d, x, y, 1.7 * min(1, pop(t, pp[j])), t + j, face=-1)
             if t > pp[j]: starburst(d, x, y - 150, min(1, pop(t, pp[j])) * 0.6, 'CLICK!')
@@ -106,22 +136,9 @@ def scene(d, i, t, T):
     else:
         for j, (bx, by) in enumerate(((640, 800), (900, 800))):  # his two cameras stay in view while he stares
             wall_cam(d, *M[0](bx, by), 1.7, t + j, face=-1)
-        (x0, y0), (x1, y1) = M[0](575, 302), M[0](960, 662)  # the glass inside his window frame
         lit = t >= pp[1]
-        if not lit: d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(24, 30, 60))
-        else:  # his silhouette, standing at the window
-            ww, wh = x1 - x0, y1 - y0
-            mx = M[0](775, 0)[0]  # the window's middle bar; he stands in the left pane, facing her house
-            hx, hy, hr = (x0 + mx) / 2, y0 + wh * 0.40, wh * 0.13
-            k = min(1, pop(t, g[1]['t0'], 0.5))
-            col = (30, 24, 34, int(235 * k))
-            top, sw = hy + hr * 1.3, min((mx - x0) / 2 - 26, ww * 0.26)  # shoulders: rounded on top, cut off by the window sill, inside the glass
-            d.rounded_rectangle([P(hx - sw), P(top), P(hx + sw), P(y1)], radius=P(sw * 0.5), fill=col, corners=(True, True, False, False))
-            d.rectangle([P(hx - hr * 0.45), P(hy + hr * 0.6), P(hx + hr * 0.45), P(top + 4)], fill=col)  # neck
-            d.ellipse([P(hx - hr), P(hy - hr * 1.1), P(hx + hr), P(hy + hr * 1.1)], fill=col)
-            d.rectangle([P(mx - 7), P(y0), P(mx + 7), P(y1)], fill=(96, 100, 116))
-            if g[2]['t0'] - 0.2 < t and int(t * 1.3) % 4 != 3:  # staring
-                for sx in (-0.35, 0.35): circ(d, hx + sx * hr, hy, hr * 0.09, fill=(255, 250, 230), outline=None, w=0)
+        his_window(d, M[0], lit, t, man=pop(t, g[1]['t0'], 0.5) if lit else 0,
+                   eyes=g[2]['t0'] - 0.2 < t and int(t * 1.3) % 4 != 3)  # staring, blinking now and then
         sign(d, 820, 1120, '2:00 AM', min(1, pop(t, pp[0])), 54, INK, (255, 80, 80))
         girl(d, 320, 1660, s=1.0, la=-55, ra=55, look=1, face=f, t=t, pj=True)
 
