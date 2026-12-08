@@ -3,10 +3,16 @@
 Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 
 ## Lessons (follow these; add new ones as the data teaches us)
-1. Hook in the first second. Label Maker (opens on a character acting, labels popping) kept viewers 11.3 s of 27 s;
-   Lights War Pt 1 (opened on a still, dark bedroom) kept them 2 s. Every episode now opens with a big HOOK card and motion.
+1. Hook in the first second. TikTok retention curves: Label Maker lost 53% of viewers by second 1 and 64% by second 2;
+   Lights War Pt 1 lost 16% by second 1 and 36% by second 2. Viewers who stay past ~5 s mostly stay to the middle.
+   Every episode opens with a big HOOK card and motion from frame one. (Earlier note that Pt 1 "kept viewers 2 s" was an early, tiny sample.)
 2. Space the parts out on TikTok. All three Lights War parts posted within two minutes split the first test audience
    (17, 8 and 3 views). Post each part when its YouTube twin goes live.
+
+## 2026-12-07, 9pm (TikTok)
+Views: Label Maker 200, Lights War Pt 1 75, Pt 2 38, Pt 3 36 (349 total). Followers 0, comments 0.
+Where views came from: Label Maker 88% For You; Pt 3 93% For You; Pts 1 and 2 100% "Others" (not on For You yet).
+Watching: why Pts 1 and 2 got no For You traffic (posted within 2 minutes of each other?).
 
 ## 2026-12-07, evening (TikTok, first hours)
 | Video | Views | Avg watched | Full watch | Likes / saves |
