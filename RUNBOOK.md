@@ -55,6 +55,8 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 
 ## 4. Render and check
 - `python3 make.py preview`, then look at `out/preview.png`. Fix anything overlapping, cut off or empty.
+  Every word, face and key prop must sit between the two blue lines (`SAFE` in `make.py`): that is all an iPhone Duo's squarer screen shows
+  when the app fills it, and it also keeps clear of the Shorts/TikTok buttons at the top and bottom. Output stays 1080x1920 (9:16) for every other phone.
 - `python3 make.py render --force`. Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata

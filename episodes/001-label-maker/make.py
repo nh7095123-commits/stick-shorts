@@ -11,6 +11,7 @@ FONT = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 INK, PAPER, RED = (28, 28, 32), (251, 247, 238), (226, 61, 52)
 ORANGE, BLUE, YEL, WHITE = (245, 146, 30), (52, 120, 220), (255, 214, 64), (255, 255, 255)
 GROUND = 1240
+SAFE = (204, 1716)  # rows still on screen when a 9:16 video fills a 1:1.4 screen (iPhone Duo); keep words and faces inside
 TITLE = 'MY ROOMMATE LABELS EVERYTHING'
 
 # scenes -> segments of (spoken text, caption text)
@@ -343,15 +344,19 @@ def frame(i, t, T):
     im = im.resize((W * S, H * S), Image.BILINEAR, box=(W * S / 2 - w / 2, H * S * 0.47 - h * 0.47, W * S / 2 + w / 2, H * S * 0.47 + h * 0.53))
     d = ImageDraw.Draw(im)
     w = tw(TITLE, 46) / 2 + 40
-    rrect(d, 540 - w, 205, 540 + w, 305, r=50, fill=WHITE, w=8)
-    text(d, 540, 255, TITLE, 46, INK)
+    rrect(d, 540 - w, 300, 540 + w, 400, r=50, fill=WHITE, w=8)  # inside SAFE: survives a 1:1.4 crop (iPhone Duo) and the top app bar
+    text(d, 540, 350, TITLE, 46, INK)
     caption(d, t, T)
     return im.reduce(S)
 
 
 # ---------- output ----------
 def preview(timing, picks):
-    ims = [frame(i, timing[i]['dur'] * u, timing[i]).reduce(3) for i, u in picks]
+    ims = [frame(i, timing[i]['dur'] * u, timing[i]) for i, u in picks]
+    for im in ims:  # blue lines: what an iPhone Duo shows when the app fills the screen
+        dd = ImageDraw.Draw(im)
+        for y in SAFE: dd.line([(0, y), (W, y)], fill=(0, 140, 255), width=6)
+    ims = [im.reduce(3) for im in ims]
     sheet = Image.new('RGB', (360 * len(ims), 640))
     for k, im in enumerate(ims): sheet.paste(im, (360 * k, 0))
     sheet.save(f'{OUT}/preview.png')
