@@ -91,6 +91,8 @@ Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`,
     "text": <description from meta.json>,
     "youtubeData": {"title": <title>, "type": "short", "privacy": "public", "tags": <tags>, "category": "COMEDY", "madeForKids": false, "isAiGeneratedContent": false},
     "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": <title without #shorts>, "isAigc": true, "autoAddMusic": false}}`
+  Metricool can accept a TikTok post and fail it later ("TikTok was disconnected"). Until `ANALYTICS.md` notes a TikTok post that Metricool showed as PUBLISHED,
+  treat TikTok as not connected: leave it out of `providers` and hand the TikTok copy over as below.
   If Metricool says TikTok is not connected, schedule YouTube alone, and in step 7 also send `short.mp4` as a file with a TikTok caption
   (teaser, comment question, "Part K of 3", 4 or 5 hashtags ending #storytime #fyp) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
 - Put the Metricool post `id`, `uuid`, `plannerUrl` and the post time in `meta.json` (`"metricool": {...}`), commit, push.
