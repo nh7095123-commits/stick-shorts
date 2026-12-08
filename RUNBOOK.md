@@ -31,6 +31,12 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 - Rotate the kind of story: roommates, work, family, neighbours, school, dating, pets, strangers, customer service.
 - Nothing distressing, cruel, sexual, medical, legal or financial. No real people or brands. Not aimed at children.
 - The story needs enough happening for three parts: a setup, an escalation, a twist and a payoff. Plan it all now.
+- Make it unpredictable. Before writing, list the ending a viewer would guess after part 1, and do something else.
+  Every part must turn at least once: a reveal, a reversal or a new fact that changes what the earlier part meant
+  (example: the war over labels becomes a ROOM FOR RENT label, then a box with the narrator's name).
+  The cliffhanger is a question the viewer can't answer yet ("what was in the box?"), never just "and then it got worse".
+  The payoff lands in the last 3 seconds; nothing after it.
+- Bring back a fan-favourite character (from the best story in `ANALYTICS.md`) about once a week, in a new situation.
 - Split it into 3 parts of **35 to 50 seconds spoken** each (about 90 to 130 words). Each part must stand on its own:
   - Part 1: hook in the first line, ends on a cliffhanger.
   - Parts 2 and 3: open with a one-line recap ("So my neighbour had stolen my parking spot..."), then move the story on.
@@ -47,9 +53,11 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
   Reuse `fig`, `room`, `rays`, `label`, `bubble`, `pop`. Each story must look like its own piece, not the last one with new words.
 - Update `pops()` to the moments things appear in the new scenes.
 - Set `HOOK`: 1 or 2 short lines (under ~20 characters each) shown huge for the first 1.8 seconds, the most dramatic promise of this part
-  ("MY NEIGHBOR'S LIGHTS / RUINED MY SLEEP"). The first scene must move from frame one: a character acting, things popping on.
+  ("EVERY LABEL HAD / MY NAME ON IT"). Write it as a curiosity gap the viewer needs answered, not a summary.
+  The first scene must move from frame one: a character acting, things popping on.
   Never open on a still, dark or empty shot: on TikTok, people decide in about two seconds.
-- End parts 1 and 2 on a "PART K+1 SOON" card instead of a payoff card.
+- End parts 1 and 2 on a "FOLLOW FOR PART K+1" card instead of a payoff card.
+- End part 3 on a comment prompt card that asks viewers to pick a side or answer something ("WHAT SHOULD WE NAME THE CAT? 👇"), shown for the last 2 seconds.
 
 ## 3. Voice (Speko)
 - `audio.synthesize` with the full script as one take:
