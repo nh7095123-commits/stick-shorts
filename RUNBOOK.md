@@ -43,17 +43,37 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   - Part 1: hook in the first line, ends on a cliffhanger.
   - Parts 2 and 3: open with a one-line recap ("So my neighbour had stolen my parking spot..."), then move the story on.
   - Parts 1 and 2 end on a cliffhanger; part 3 ends on the payoff.
+- **The narrator matches the voice (owner's rule, 2026-12-08).** A female voice (Veda) gets a woman narrator and a story told from her side;
+  a male voice gets a man narrator (draw him with `guy()`). Write the story around that person, not a gender-swapped copy.
+- Write the narration with ElevenLabs v3 emotion tags in square brackets before each sentence or two: upbeat, invested storyteller
+  (`[playfully annoyed]`, `[dramatic, amused]`, `[cheerful sarcasm]`, `[gasps]`, `[dramatic whisper]`, `[creeped out]`, `[warm]`, `[laughing]`).
+  The tags drive the narrator's face too (`TAG_FACE` in `engine/comic.py`), so pick ones that say what she feels.
 - Save it as `stories/NNN-slug.md` (NNN = the next free episode number): title, one-line premise, the cast (names, shirt colours),
   the settings, then `## Part 1`, `## Part 2`, `## Part 3` with the full narration. Later runs read this file; do not rewrite it after part 1.
 
-## 2. Build the episode
-- Folder: `episodes/NNN-slug-pK/` (K = part number). Copy the previous part of this story if there is one, otherwise the most recent episode;
-  delete its `short.mp4`, `voice/` and `out/`.
-- In the new `make.py` set `TITLE` to the story title plus ` (PART K)`, and rewrite `SCENES` (spoken text, caption text) from this part's narration,
-  and the `scene()` branches, plus any props it needs.
-  Keep the cast's look and the settings the same across the 3 parts. Draw new scenes for each part: new moments, props, poses, camera moments.
-  Reuse `fig`, `room`, `rays`, `label`, `bubble`, `pop`. Each story must look like its own piece, not the last one with new words.
-- Update `pops()` to the moments things appear in the new scenes.
+## 2. Build the episode (comic style, the channel's look from story 004 on)
+- Folder: `episodes/NNN-slug-pK/` (K = part number). Copy `make.py` from the previous part of this story if there is one,
+  otherwise from the most recent comic-style episode (`"style": "comic"` in its meta.json; the first is `episodes/004-window-camera-p1`).
+  Older episodes (001 to 003) are the retired plain style: don't copy those.
+- The shared drawing code is `engine/comic.py`: halftone comic panels from backgrounds in `assets/bg/`, yellow caption boxes,
+  starbursts ("CLICK!"), the narrator `girl()` (long brown hair with bangs, pink clip, three small lash flicks, pearl necklace, fitted blue top,
+  flared navy skirt, **no bust**: the owner's design, keep it exactly), the man `guy()` (short hair, thick brows, shirt, trousers),
+  `cam_closeup()` and `wall_cam()`, a ticking `rec()` timer, the hook, the PART tag, the end card, timing and rendering.
+  Fix or extend the engine when a story needs it; keep earlier comic episodes rendering.
+- In `make.py` set `PART`, `HOOK`, `END_CARD`, and `SCENES`: one list per scene of `(voice tag, caption)` segments, the tag copied from the
+  narration so the face matches the voice. Then `panels()` (which backgrounds, 1 or 2 panels per scene), `scene()` (characters and props;
+  `c.MAP[k](x, y)` turns a background point of panel k into a screen point) and `pops()` (moments things appear; the pop sound goes there).
+- Backgrounds: reuse `assets/bg/` when a setting is already there (street, bedroom, porch_dawn, neighbor_night).
+  For a new setting, Figma `generate_image` (fileKey `X6AGj4XM6pdLSTLq3Xoa5s`, sessionId from `create_session` on that file,
+  model `gpt-image-2.5-sunburst`, width 1152, height 2048, 2 credits each) with this prompt shape:
+  "Flat vector illustration, vertical 9:16, simple geometric shapes, soft gradients, limited cozy color palette (navy, teal, warm orange, cream),
+  no outlines, no texture noise. <the place, time of day>. No people, no animals, no text. Keep the bottom third plain floor."
+  Download it with `get_screenshot` on the returned nodeId with `enableBase64Response: true, maxDimension: 1536` (curl to figma.com is blocked);
+  the full 864x1536 PNG is saved under /tmp/claude-tool-results/; copy it to `assets/bg/<name>.png`. At most 3 new backgrounds a run.
+  If Figma fails, reuse the closest existing background (a `tint` darkens it to night or evening).
+- Keep the cast's look and the settings the same across the 3 parts. Draw new moments for each part: poses, props, close-ups.
+- The narrator's face follows the voice: `face(T, t)` gives the face for the segment being spoken. Don't override it with a cheerful face
+  on a worried line.
 - Set `HOOK`: 1 or 2 short lines (under ~20 characters each) shown huge for the first 1.8 seconds, the most dramatic promise of this part
   ("EVERY LABEL HAD / MY NAME ON IT"). Write it as a curiosity gap the viewer needs answered, not a summary.
   The first scene must move from frame one: a character acting, things popping on.
@@ -63,26 +83,30 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 
 ## 3. Voice (Speko)
 - `audio.synthesize` with the full script as one take:
-  `{"text": ..., "intent": {"language": "en-US"}, "voice": "ufIE5LzEQaxC6o6nZyLw", "model": "eleven_flash_v2", "constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}}`
-  (ElevenLabs "Veda Sky", the channel's narrator, chosen by the owner; keep it the same every episode).
+  `{"text": <this part's narration WITH its [emotion tags]>, "intent": {"language": "en-US"}, "voice": "ufIE5LzEQaxC6o6nZyLw", "model": "eleven_v3", "speed": 1.1,
+    "constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}}`
+  (ElevenLabs "Veda Sky", female, the channel's narrator, chosen by the owner; v3 reads the tags as emotion and does not speak them).
+  If eleven_v3 fails, retry with `"model": "eleven_flash_v2"` and the tags removed.
+  A male-narrated story needs a male ElevenLabs voice (`voices.search`); write its id into the story file and use it for all 3 parts.
   If that returns 402, ElevenLabs is not unlocked: use `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}}` and say so in step 7.
   Save the returned wav as `voice/full.wav`.
 - `audio.transcribe` its download link with `word_timestamps: true`.
-  Write `voice/words.json`: a list of `[start_ms, end_ms]`, **one per word of the caption text**, in order. If the transcript splits or joins words differently, merge or split timings so the count matches. `make.py` asserts this.
+  Write `voice/words.json` right away (the link expires in 15 minutes): a list of `[word, start_ms, end_ms]`, **one per word of the caption text**, in order. If the transcript splits or joins words differently, merge or split timings so the count matches. `make.py` asserts this.
 
 ## 4. Render and check
 - `python3 make.py preview`, then look at `out/preview.png`. Fix anything overlapping, cut off or empty.
   Every word, face and key prop must sit between the two blue lines (`SAFE` in `make.py`): that is all an iPhone Duo's squarer screen shows
   when the app fills it, and it also keeps clear of the Shorts/TikTok buttons at the top and bottom. Output stays 1080x1920 (9:16) for every other phone.
-- `python3 make.py render --force`. Confirm `short.mp4` is under 60 seconds and has audio.
+- Look closely at 2 or 3 frames at full size too (busiest moments). `python3 make.py render --force` (about 4 minutes). Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata
-Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `video_id` null.
+Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
 
 ## 6. Publish the file and schedule it on YouTube and TikTok (Metricool)
 - Commit the episode folder (not `out/`) and push to `main`.
 - Pick the post time: the next free slot of 9:00, 13:00 and 18:00 America/New_York that is at least 30 minutes from now
   (parts of one story must keep their order and be at least 3 hours apart).
+  A slot is taken when any `episodes/*/meta.json` has that `metricool.post_time` (also check Metricool `getScheduledPosts` for the day).
 - Metricool `createScheduledPost`, `blogId` `8667852`, `date` = that time with its UTC offset, and `info`:
   `{"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
     "media": ["https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug-pK/short.mp4"],

@@ -297,7 +297,7 @@ def synth(ep):
     L = ep.LEAD_IN
     w, scenes = iter(words), []
     for segs in ep.SCENES:
-        scenes.append([dict(tag=tag, cap=cap, face=tag_face(tag), words=[tuple(v / 1000 + L for v in next(w)[1:3]) for _ in cap.split()])
+        scenes.append([dict(tag=tag, cap=cap, face=tag_face(tag), words=[tuple(v / 1000 + L for v in next(w)[-2:]) for _ in cap.split()])
                        for tag, cap in segs])
     cuts = [0.0]
     for prev, nxt in zip(scenes, scenes[1:]):

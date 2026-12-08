@@ -1,12 +1,29 @@
 {
   "title": "My neighbor's camera points at MY window (Part 1) #shorts",
   "description": "My new neighbor's security camera points straight at my bedroom window. I waved at it. It turned. 😳\n\nWhat would YOU have done? Tell me in the comments 👇\nPart 2 drops tomorrow. Follow so you don't miss it.\nNew story every day on Petty Tales.\n\n#shorts #storytime #neighbors #creepy #plottwist #animation",
-  "tags": ["neighbor", "storytime", "security camera", "creepy neighbor", "plot twist", "animation", "shorts"],
+  "tags": [
+    "neighbor",
+    "storytime",
+    "security camera",
+    "creepy neighbor",
+    "plot twist",
+    "animation",
+    "shorts"
+  ],
   "category_id": "23",
   "premise": "A new neighbour's camera follows a woman across her bedroom; her note comes back with 'I'm not watching you', and at 2am he stands at his window staring at her house.",
   "story": "004-window-camera",
   "part": 1,
   "category": "neighbours",
   "style": "comic",
-  "video_id": null
+  "video_id": null,
+  "metricool": {
+    "id": 459645907,
+    "uuid": "-3546052175820013538",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-3546052175820013538",
+    "post_time": "2026-12-08T18:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
+  }
 }
