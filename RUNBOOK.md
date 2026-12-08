@@ -123,7 +123,18 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
 ## 5. Metadata
 Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice;
 line 2 the follow line, right under the teaser so it shows before "more" (owner's rule): part 1 "👉 FOLLOW for Part 2 (and Part 3!)", part 2 "👉 FOLLOW for Part 3: the ending", part 3 "👉 Missed it? Parts 1 and 2 are on my page. FOLLOW for a new story every day";
-a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
+a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); "New story every day on Petty Tales."; a blank line; the YouTube hashtags (see "Hashtags" below), tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
+
+### Hashtags (research 2026-12-08; test this set for 10 stories before changing it)
+Hashtags are keywords that tell the platform who to test a video on; relevance beats popularity. Never #fyp, #foryou, #viral or #trending:
+they have billions of videos and say nothing about ours. Pick small-to-mid tags (about 100k to 1M videos where you can tell) over giant ones.
+- **TikTok: exactly 5**, in this order: `#storytime` (format) · `#animatedstory` (our style: animated story videos get about 2x the views) ·
+  one topic tag from the story's category (`#neighbors`, `#roommates`, `#coworkers`, `#familydrama`, `#dating`, `#pettyrevenge`...) ·
+  one mood tag that fits this part (`#creepy`, `#mystery`, `#funny`, `#wholesome`, `#plottwist`; don't use `#plottwist` before the twist) ·
+  one long-tail tag naming the situation (`#creepyneighbor`, `#roommatedrama`, `#christmaslights`...).
+- **YouTube: 3 in the description**, because YouTube shows only the first 3 above the title: `#storytime #animatedstory #<topic>`.
+  `#shorts` stays in the title only.
+- Log the set in `meta.json` as `"hashtags"`; the nightly review compares sets after 10 stories (fewer is TikTok's uneven start, not the tags).
 
 ## 6. Publish the file and schedule it on YouTube and TikTok (Metricool)
 - Commit the episode folder (not `out/`) and push to `main`.
@@ -141,7 +152,7 @@ a blank line; a question that invites viewers to comment ("Would you have done t
   Metricool can accept a TikTok post and fail it later ("TikTok was disconnected"). Until `ANALYTICS.md` notes a TikTok post that Metricool showed as PUBLISHED,
   treat TikTok as not connected: leave it out of `providers` and hand the TikTok copy over as below.
   If Metricool says TikTok is not connected, schedule YouTube alone, and in step 7 also send `short.mp4` as a file with a TikTok caption
-  (teaser, then the same follow line as the description, comment question, "Part K of 3", 4 or 5 hashtags ending #storytime #fyp) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
+  (teaser, then the same follow line as the description, comment question, "Part K of 3", the TikTok hashtags from "Hashtags" below) so the owner can post it by hand at the same time; remind them to connect TikTok in Metricool.
 - The owner posts TikTok by hand (chosen 2026-12-08): always leave TikTok out of `providers` and always hand over the TikTok copy in step 7.
   End the TikTok handover with the reminder: "Add a trending sound at 0% volume (Add sound → Trending → Volume → added sound 0%, original 100%)".
 - If Metricool refuses the post because the free plan's 20 posts a month are used up, upload to YouTube with Windsor.ai instead
