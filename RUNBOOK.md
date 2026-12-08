@@ -100,6 +100,26 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 - Look closely at 2 or 3 frames at full size too (busiest moments). Nothing may cover a character's face (beams, cones, glows and props go behind characters),
   and anything placed in a background window or doorway must fit inside it (owner's notes, 2026-12-08). `python3 make.py render --force` (about 4 minutes). Confirm `short.mp4` is under 60 seconds and has audio.
 
+## 4b. Quality check: does it look good? (every part, before scheduling)
+The owner wants every video to look appealing and never cheap, glitchy or odd. After the render, check the finished `short.mp4` itself:
+- Pull one frame from the middle of every scene, plus the first frame and the last second:
+  `ffmpeg -ss <t> -i short.mp4 -frames:v 1 out/qa_<t>.png`. Look at each one at full size with the Read tool, not only the contact sheet.
+- Go through this list on every frame, and fix anything that fails before scheduling:
+  1. Faces: every character's face is fully visible. Beams, glows, cones, captions, starbursts and props never cross a face; they go behind characters.
+  2. Fit: anything placed in a window, door, screen or frame sits inside it, follows its angle, and doesn't hang off an edge. Curtains, glass and
+     silhouettes match the opening in both states (lights off and on).
+  3. Shapes: people, even in silhouette or far away, are drawn as our characters (`girl()`, `guy()`), not blobs, boxes or bells.
+  4. Clues: nothing gives away a later twist by accident (a hat, tail or mask before its reveal).
+  5. Continuity: outfits fit the scene (pyjamas at home at night), each house or room keeps its own look, and props stay where they were
+     (cameras on his wall stay visible whenever his house is on screen). Read the story file's "Looks fixed" notes.
+  6. Logic: what's on screen matches the words (a light that "comes on" is off before it; "two cameras" shows two).
+  7. Text: no caption box overlapping the PART tag, the hook or a face; no word cut off; nothing outside the blue SAFE lines.
+  8. Polish: no hard-edged boxes pasted over the background, no flat rectangles where a drawn object should be, no props floating or clipping
+     through each other, no empty or still opening.
+- If a frame fails, fix the scene, delete just that scene's `out/sN.mp4`, render again (only changed scenes re-render), and check again.
+  Up to 3 rounds. If something still looks wrong, schedule nothing and tell the owner what is wrong (step 7).
+- In the step 7 message, add one line: "Checked N frames: <what you fixed, or 'no issues'>".
+
 ## 5. Metadata
 Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
 

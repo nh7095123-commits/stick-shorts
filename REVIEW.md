@@ -41,3 +41,9 @@ and never the same story twice (`fullcut` in its parts' `meta.json` marks it don
 ## 4. Report
 Send a push notification ("Petty Tales midday review" or "Petty Tales midnight review") and a short message: views on YouTube and TikTok and the change since the last review, the best video and why,
 the one or two changes made for tomorrow, and anything the owner should do (reply to comments, post a missing TikTok part).
+
+## Look check (every night)
+Pull 6 frames from each video that went out today (`episodes/*/short.mp4` whose post time was today) and check them against the list in
+RUNBOOK step 4b. Anything that slipped through: fix the engine or the runbook so it can't happen again, and name it in the owner report.
+Don't edit or re-upload a video that's already published.
+
