@@ -4,7 +4,7 @@ Category: neighbours. Trend: creepy-neighbour suspense with a wholesome, funny r
 Premise: A new neighbour's cameras point at a woman's bedroom window and he seems to be watching her; he's actually a worried neighbour,
 because every night a tall figure in a trench coat and hat climbs into her attic. It's three raccoons stacked in a trench coat.
 
-Schedule: Part 1 goes out on a 4:41pm run (overnight cliffhanger); Parts 2 and 3 the next day.
+Schedule: Part 1 posted 7pm Dec 8 (overnight cliffhanger); Parts 2 and 3 on Dec 9 at 9am and 2pm.
 Video titles: "My neighbor's camera points at MY window (Part 1) #shorts", "My neighbor showed me what he'd been recording (Part 2) #shorts",
 "Who was in my attic (Part 3) #shorts".
 

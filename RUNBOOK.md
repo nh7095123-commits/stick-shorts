@@ -125,7 +125,7 @@ Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`,
 
 ## 6. Publish the file and schedule it on YouTube and TikTok (Metricool)
 - Commit the episode folder (not `out/`) and push to `main`.
-- Pick the post time: the next free slot of 9:00, 13:00 and 18:00 America/New_York that is at least 30 minutes from now
+- Pick the post time: the next free slot of 9:00, 14:00 and 19:00 America/New_York (owner wants 5 hours between clips) that is at least 30 minutes from now
   (parts of one story must keep their order and be at least 3 hours apart).
   A slot is taken when any `episodes/*/meta.json` has that `metricool.post_time` (also check Metricool `getScheduledPosts` for the day).
 - Metricool `createScheduledPost`, `blogId` `8667852`, `date` = that time with its UTC offset, and `info`:
