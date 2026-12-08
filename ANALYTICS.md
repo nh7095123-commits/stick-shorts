@@ -36,6 +36,12 @@ Best: Label Maker, by reach (5x the views) and likes. Best at holding viewers: L
 Worst: Pt 3 (longest, weakest first 2 s). Label Maker's average watch fell from 11.3 s to 6.1 s as For You sent it to colder viewers.
 Changed for tomorrow: Lesson 3 (TikTok-only captions) and RUNBOOK step 7 says so.
 
+## 2026-12-07, 10:57pm (TikTok, from the owner's screenshot)
+Label Maker 1,921 (pinned; $8 promoted) · Lights War Pt 1 152 · Pt 2 135 · Pt 3 120. Account: 3 followers, 262 likes.
+Lights War parts doubled to tripled since 8:24pm with no promotion: TikTok started showing them more after a slow first hour.
+Watching: Part 3's cover (first frame) is a nearly black frame with two pairs of eyes; dark first frames make weak covers in the profile grid.
+Fix made: the HOOK card is now full size on frame 0, so the default cover shows the hook.
+
 ## 2026-12-07, 9pm (TikTok)
 Views: Label Maker 200, Lights War Pt 1 75, Pt 2 38, Pt 3 36 (349 total). Followers 0, comments 0.
 Where views came from: Label Maker 88% For You; Pt 3 93% For You; Pts 1 and 2 100% "Others" (not on For You yet).

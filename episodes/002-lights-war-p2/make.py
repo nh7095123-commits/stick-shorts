@@ -671,7 +671,7 @@ def frame(i, t, T):
     text(d, 540, 350, TITLE, 46, INK)
     caption(d, t, T)
     if i == 0 and t < 1.8 and HOOK:
-        k = pop(t, 0.0, 0.25) * min(1, (1.8 - t) / 0.25) * (1 + 0.03 * math.sin(t * 18))
+        k = pop(t, -0.25, 0.25) * min(1, (1.8 - t) / 0.25) * (1 + 0.03 * math.sin(t * 18))
         if k > 0.05:
             size = 84 * k
             w = max(tw(l, size) for l in HOOK) / 2 + 40 * k
