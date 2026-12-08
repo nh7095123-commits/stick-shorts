@@ -24,6 +24,19 @@ Rules for changing rules:
 - If a lesson needs a change to how episodes are made, edit `RUNBOOK.md` (and the newest episode's `make.py` if the change is in the drawing or timing code) so tomorrow's runs pick it up.
 - Commit and push to `main`.
 
+## 3b. Full-story cut (only for a hit)
+Once a story has all 3 parts posted, check whether it is a hit: its parts' combined TikTok views are the highest of any finished story
+in the last 7 days **and** its Part 1 beat the channel's median TikTok views. Paid views don't count (see Lesson 0). At most one cut a night,
+and never the same story twice (`fullcut` in its parts' `meta.json` marks it done).
+- Join the parts in order (Part 1 may be an older episode folder, as the story file says):
+  `printf "file '%s'\n" P1/short.mp4 P2/short.mp4 P3/short.mp4 > /tmp/list.txt && ffmpeg -f concat -safe 0 -i /tmp/list.txt -c copy fullcut.mp4`
+  (if that fails because the parts were encoded differently, use `-c:v libx264 -crf 18 -preset veryfast -c:a aac -b:a 160k` instead of `-c copy`).
+  Save it as `episodes/<story>-full/short.mp4`, check it is over 60 seconds and plays all three parts, commit and push.
+- This is for TikTok only, to pin on the profile (TikTok's Creator Rewards only pay on videos over 1 minute). Do not post it anywhere:
+  send the owner the file with a caption ("FULL STORY: <title> 🍿", the comment question, 4 or 5 hashtags ending #storytime #fyp)
+  and ask them to post it on TikTok and pin it in place of the oldest pin (TikTok allows 3 pins).
+- Log it in `ANALYTICS.md` so later reviews can compare full cuts with single parts.
+
 ## 4. Report
 Send a push notification ("Petty Tales nightly review") and a short message: today's views on YouTube and TikTok, the best video and why,
 the one or two changes made for tomorrow, and anything the owner should do (reply to comments, post a missing TikTok part).
