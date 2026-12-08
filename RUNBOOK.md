@@ -85,7 +85,7 @@ and say that more than one automatic upload a day needs a paid Windsor plan.
 ## 7. Tell the owner, then stop
 Always send a push notification ("Petty Tales Part K is ready"), so the owner knows every video is ready. Then, in one go:
 send `short.mp4` as a file (the TikTok copy), and one message with the title, the part number, the premise,
-`https://studio.youtube.com/video/VIDEO_ID/edit`, and a TikTok caption ready to paste (see "When the owner replies"),
+`https://studio.youtube.com/video/VIDEO_ID/edit`, and a TikTok caption ready to paste, written for TikTok and not the YouTube description (see "When the owner replies"),
 asking them to watch it and reply in this chat "publish", "publish at <time>" or "skip".
 On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best story so far, total views this week, and why today's category was picked. Then end the run.
 Never set a video public on your own.
@@ -95,6 +95,7 @@ Never set a video public on your own.
 - "publish at <time>": `update_video_details` with `publish_at` (ISO 8601, America/New_York). The video stays private until then.
 - With either, remind them to post the TikTok copy (sent in step 7) at the same time as YouTube goes live, never several parts at once.
   TikTok caption format: the teaser line, the comment question, "Part K of 3", then 4 or 5 hashtags ending #storytime #fyp; under 300 characters.
+  Write it fresh for TikTok; never paste the YouTube description (no #shorts, no "drops later today" or "on the channel" lines). See ANALYTICS Lesson 3.
   Windsor.ai cannot post to TikTok: TikTok refuses video links from GitHub.
 - "skip": leave it private; add `"skipped": true` to `meta.json`, commit, push.
 - Changes asked for: edit the episode, render, upload the new file as private, and ask again.
