@@ -97,7 +97,8 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 - `python3 make.py preview`, then look at `out/preview.png`. Fix anything overlapping, cut off or empty.
   Every word, face and key prop must sit between the two blue lines (`SAFE` in `make.py`): that is all an iPhone Duo's squarer screen shows
   when the app fills it, and it also keeps clear of the Shorts/TikTok buttons at the top and bottom. Output stays 1080x1920 (9:16) for every other phone.
-- Look closely at 2 or 3 frames at full size too (busiest moments). `python3 make.py render --force` (about 4 minutes). Confirm `short.mp4` is under 60 seconds and has audio.
+- Look closely at 2 or 3 frames at full size too (busiest moments). Nothing may cover a character's face (beams, cones, glows and props go behind characters),
+  and anything placed in a background window or doorway must fit inside it (owner's notes, 2026-12-08). `python3 make.py render --force` (about 4 minutes). Confirm `short.mp4` is under 60 seconds and has audio.
 
 ## 5. Metadata
 Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
