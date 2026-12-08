@@ -21,6 +21,9 @@ Cast:
 - The intruder: part 1 never seen; part 2 a tall trench-coat-and-hat silhouette in footage, then three pairs of eyes in the dark attic;
   part 3 the hat falls off and the coat opens: three raccoons standing on each other's shoulders.
 
+Looks fixed in part 1 (keep them in parts 2 and 3): at home at night she wears lavender pyjamas (`girl(..., pj=True)`), out by day her blue top and skirt.
+His door is `assets/bg/his_door_night.png` (dark slab door, red brick); hers is `porch_dawn.png` (teal door, porch). His two wall cameras sit under
+his upstairs window and stay in view whenever his house is on screen.
 Settings: her bedroom with a window facing Mr. Hale's house; the two houses at night; Mr. Hale's doorway and his laptop with security footage;
 her dark attic lit only by a flashlight beam.
 
