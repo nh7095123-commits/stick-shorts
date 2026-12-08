@@ -14,7 +14,7 @@
   "story": "003-daves-now",
   "part": 2,
   "category": "roommates",
-  "video_id": null,
+  "video_id": "pVo_NAolCdU",
   "metricool": {
     "id": 459262408,
     "uuid": "4036941732537321439",
@@ -23,6 +23,7 @@
     "networks": [
       "youtube",
       "tiktok"
-    ]
+    ],
+    "tiktok_status": "ERROR: TikTok was disconnected"
   }
 }
