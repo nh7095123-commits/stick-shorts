@@ -26,7 +26,7 @@ NOTE_INK, MARKER = (40, 70, 170), (200, 30, 40)
 def panels(i, t, T):
     if i == 0: return [(ONE, 'street', (540, 900))]
     if i <= 3: return [(TOP, 'bedroom', (700, 760)), (BOT, 'speed', (40, 20, 30) if i == 3 else (30, 30, 50), (70, 40, 50) if i == 3 else (45, 45, 70))]
-    if i == 4: return [(ONE, 'porch_dawn', (540, 800), (20, 30, 70, 120))]  # evening
+    if i == 4: return [(ONE, 'his_door_night', (540, 800))]  # his door: dark slab and brick, unlike her teal one
     if i == 5: return [(ONE, 'porch_dawn', (540, 800))]
     if i == 6: return [(ONE, 'speed', (236, 226, 200), (226, 214, 186))]
     if i == 7: return [(ONE, 'neighbor_night', (700, 820))]
@@ -69,19 +69,19 @@ def scene(d, i, t, T):
                 by = 960 - 0.95 * 175
                 for k_, a in ((1.0, 34), (0.6, 30)):
                     d.polygon([(P(cx), P(cy)), (P(gx - 110 * k_), P(by - 40 * k_)), (P(gx + 110 * k_), P(by + 90 * k_))], fill=(255, 60, 60, a))
-            p = girl(d, gx, 960, s=0.95, la=-10 - sw, ra=10 + sw, ll=-6 + sw, rl=6 - sw, look=1, face=f, t=t)
+            p = girl(d, gx, 960, s=0.95, la=-10 - sw, ra=10 + sw, ll=-6 + sw, rl=6 - sw, look=1, face=f, t=t, pj=True)
         elif i == 2:
-            p = girl(d, 200, 960, s=0.95, la=-10, ra=125 + 25 * math.sin(t * 16), look=1, face=f, t=t)
+            p = girl(d, 200, 960, s=0.95, la=-10, ra=125 + 25 * math.sin(t * 16), look=1, face=f, t=t, pj=True)
         else:
-            p = girl(d, 200, 960, s=0.95, la=-20, ra=20, look=1, face=f, t=t)
+            p = girl(d, 200, 960, s=0.95, la=-20, ra=20, look=1, face=f, t=t, pj=True)
         circ(d, cx, cy, 12, fill=RED if (on or int(t * 2.5) % 2 == 0) else (90, 20, 30), outline=None, w=0)
         turn = min(1, pop(t, pp[0] + 0.05, 0.45)) if on else 0
         cam_closeup(d, 470, 1420, turn + (0.06 * math.sin(t * 2.2) if on else 0), t, on)
         rec(d, 72, 1072, tg)
         if on: starburst(d, 880, 1200, min(1, pop(t, pp[0])), 'WHIRR!')
     elif i in (4, 5):
-        nx, ny = M[0](560, 560)
-        p = girl(d, 250, 1610, s=1.3, la=-20, ra=150 if i == 4 and t < pp[1] + 0.4 else 20, look=1, face=f, t=t)
+        nx, ny = M[0](575, 560) if i == 4 else M[0](560, 560)
+        p = girl(d, 250, 1610, s=1.3, la=-20, ra=150 if i == 4 and t < pp[1] + 0.4 else 20, look=1, face=f, t=t, pj=i == 5)
         k = min(1, pop(t, pp[0])) if i == 4 else 1
         note(d, nx, ny, k, lines2=pop(t, pp[0]) if i == 5 else 0, scribble=i == 5)
         if i == 5: starburst(d, 840, 1180, min(1, pop(t, pp[0])) * 0.8, '?!', YEL)
@@ -95,13 +95,17 @@ def scene(d, i, t, T):
             if k > 0.05:
                 jit = 3 * math.sin(t * 40 + j)
                 ctext(d, 540 + jit, 850 + j * 100, w_, 92 * min(k, 1.15), MARKER, stroke=2, sc=(120, 10, 20))
-        girl(d, 860, 1700, s=1.0, la=-30, ra=30, look=-1, face=f, t=t)
+        girl(d, 860, 1700, s=1.0, la=-30, ra=30, look=-1, face=f, t=t, pj=True)
     elif i == 7:
+        (x0, y0), (x1, y1) = M[0](575, 302), M[0](960, 662)
+        d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(24, 30, 60))  # his light is still off: it comes on at 2am
         for j, (bx, by) in enumerate(((640, 800), (900, 800))):
-            x, y = M[0](bx, by); wall_cam(d, x, y, min(1, pop(t, pp[j])), t + j, face=-1)
+            x, y = M[0](bx, by); wall_cam(d, x, y, 1.7 * min(1, pop(t, pp[j])), t + j, face=-1)
             if t > pp[j]: starburst(d, x, y - 150, min(1, pop(t, pp[j])) * 0.6, 'CLICK!')
-        girl(d, 230, 1620, s=1.2, la=-20, ra=20, look=1, face=f, t=t)
+        girl(d, 230, 1620, s=1.2, la=-20, ra=20, look=1, face=f, t=t, pj=True)
     else:
+        for j, (bx, by) in enumerate(((640, 800), (900, 800))):  # his two cameras stay in view while he stares
+            wall_cam(d, *M[0](bx, by), 1.7, t + j, face=-1)
         (x0, y0), (x1, y1) = M[0](575, 302), M[0](960, 662)  # the glass inside his window frame
         lit = t >= pp[1]
         if not lit: d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(24, 30, 60))
@@ -119,7 +123,7 @@ def scene(d, i, t, T):
             if g[2]['t0'] - 0.2 < t and int(t * 1.3) % 4 != 3:  # staring
                 for sx in (-0.35, 0.35): circ(d, hx + sx * hr, hy, hr * 0.09, fill=(255, 250, 230), outline=None, w=0)
         sign(d, 820, 1120, '2:00 AM', min(1, pop(t, pp[0])), 54, INK, (255, 80, 80))
-        girl(d, 320, 1660, s=1.0, la=-55, ra=55, look=1, face=f, t=t)
+        girl(d, 320, 1660, s=1.0, la=-55, ra=55, look=1, face=f, t=t, pj=True)
 
 if __name__ == '__main__':
     c.main(sys.modules[__name__], [(0, .05), (0, .7), (1, .8), (2, .7), (3, .3), (3, .9), (4, .9), (5, .9), (6, .95), (7, .9), (8, .5), (8, .99)])

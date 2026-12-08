@@ -230,8 +230,10 @@ def _end(p, a, l):
     a = math.radians(a); return (p[0] + l * math.sin(a), p[1] + l * math.cos(a))
 
 HAIR, SKIRT, TOP = (88, 52, 36), (40, 60, 140), BLUE
-def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='smile', look=0, t=0):
-    """The female narrator: long brown hair, bangs, pink clip, three lash flicks, pearl necklace, fitted top, flared navy skirt. No bust."""
+PJ, PJ_DOT = (184, 168, 226), (250, 246, 255)  # lavender pyjamas with white dots
+def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='smile', look=0, t=0, pj=False):
+    """The female narrator: long brown hair, bangs, pink clip, three lash flicks, pearl necklace, fitted top, flared navy skirt. No bust.
+    pj=True: at home at night, in loose lavender pyjamas (top and long trousers), no necklace."""
     leg, body, arm, hr, w = 118 * s, 150 * s, 118 * s, 84 * s, 11 * s
     hip = (x + lean * 0.3, y - leg); neck = (hip[0] + lean, hip[1] - body)
     hx, hy = neck[0] + lean * 0.4, neck[1] - hr * 0.8
@@ -240,17 +242,31 @@ def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='sm
     poly(d, [(hx - hr * 1.02, hy), (hx - hr + sway, hy + hr * 1.6), (hx + hr + sway, hy + hr * 1.6), (hx + hr * 1.02, hy)], HAIR, 8 * s)
     for sx, ang in ((-16, ll), (16, rl)):
         p0 = (hip[0] + sx * s, hip[1]); p1 = _end(p0, ang, leg)
-        line(d, [p0, p1, (p1[0] + (16 if sx > 0 else -16) * s, p1[1])], w)
+        if pj:  # pyjama trousers to the ankle, bare feet
+            line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, PJ)
+            line(d, [p1, (p1[0] + (14 if sx > 0 else -14) * s, p1[1])], w)
+        else:
+            line(d, [p0, p1, (p1[0] + (16 if sx > 0 else -16) * s, p1[1])], w)
+    if pj:
+        top = [(neck[0] - 38 * s, neck[1] + 6 * s), (neck[0] + 38 * s, neck[1] + 6 * s), (hip[0] + 34 * s, hip[1] + 8 * s), (hip[0] - 34 * s, hip[1] + 8 * s)]
+        poly(d, top, PJ, outline=None)
+        for j in range(9):  # polka dots
+            u, v = (j % 3 - 1) * 0.55, 0.2 + (j // 3) * 0.3
+            circ(d, neck[0] + u * 34 * s + (j // 3 % 2) * 8 * s, neck[1] + v * body, 4 * s, fill=PJ_DOT, outline=None, w=0)
+        line(d, top + [top[0]], w)
+        line(d, [(neck[0] - 16 * s, neck[1] + 6 * s), (neck[0], neck[1] + 26 * s), (neck[0] + 16 * s, neck[1] + 6 * s)], 6 * s)  # collar
+        line(d, [(neck[0], neck[1] + 26 * s), (hip[0], hip[1])], 4 * s)  # button line
     waist = (neck[0] + (hip[0] - neck[0]) * 0.55, neck[1] + body * 0.55)
     torso = [(neck[0] - 36 * s, neck[1] + 6 * s), (neck[0] + 36 * s, neck[1] + 6 * s), (waist[0] + 22 * s, waist[1]), (waist[0] - 22 * s, waist[1])]
-    poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
-    for j in range(7):  # pearl necklace
+    for j in range(0 if pj else 7):  # pearl necklace
         u = (j - 3) / 3
         px, py = neck[0] + u * 30 * s, neck[1] + 12 * s + (1 - u * u) * 16 * s
         circ(d, px, py, 7.5 * s, fill=(252, 250, 240), w=3 * s)
         circ(d, px - 2.5 * s, py - 2.5 * s, 2.2 * s, fill=WHITE, outline=None, w=0)
     skirt = [(waist[0] - 22 * s, waist[1]), (waist[0] + 22 * s, waist[1]), (hip[0] + 78 * s, hip[1] + 34 * s), (hip[0] - 78 * s, hip[1] + 34 * s)]
-    poly(d, skirt, SKIRT, outline=None); line(d, skirt + [skirt[0]], w)
+    if not pj:
+        poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
+        poly(d, skirt, SKIRT, outline=None); line(d, skirt + [skirt[0]], w)
     hands = []
     for sx, ang in ((-34, la), (34, ra)):
         p0 = (neck[0] + sx * s, neck[1] + 22 * s); p1 = _end(p0, ang, arm)
