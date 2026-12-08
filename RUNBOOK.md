@@ -79,35 +79,31 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 ## 5. Metadata
 Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice; a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); for part 1 "Part 2 drops later today 👀", for part 2 "Part 3 drops later today 👀", for part 3 "Catch parts 1 and 2 on the channel"; "New story every day on Petty Tales."; a blank line; 4 to 6 hashtags starting with #shorts #storytime, tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `video_id` null.
 
-## 6. Publish the file and upload
+## 6. Publish the file and schedule it on YouTube and TikTok (Metricool)
 - Commit the episode folder (not `out/`) and push to `main`.
-- Windsor.ai `execute_action`, connector `youtube`, action `upload_video`, account `167352`, params:
-  `video_url` = `https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug-pK/short.mp4`,
-  `title`, `description`, `tags`, `category_id`, `made_for_kids: false`, `privacy_status: "private"`.
-  The repo must be public for that link to work.
-- Put the returned video id in `meta.json`, commit, push.
-
-If the upload fails because the link is not reachable, stop and tell the owner the repo must be public.
-If it fails with Windsor's daily upload limit (the trial plan allows 1 YouTube upload a day, reset at midnight Pacific),
-do not retry: in step 7 send the file with the exact title, description and tags so the owner can upload it in the YouTube app,
-and say that more than one automatic upload a day needs a paid Windsor plan.
+- Pick the post time: the next free slot of 9:00, 13:00 and 18:00 America/New_York that is at least 30 minutes from now
+  (parts of one story must keep their order and be at least 3 hours apart).
+- Metricool `createScheduledPost`, `blogId` `8667852`, `date` = that time with its UTC offset, and `info`:
+  `{"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
+    "media": ["https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug-pK/short.mp4"],
+    "mediaAltText": [], "providers": [{"network": "youtube"}, {"network": "tiktok"}],
+    "publicationDate": {"dateTime": "<local time>", "timezone": "America/New_York"}, "shortener": false, "smartLinkData": {"ids": []},
+    "text": <description from meta.json>,
+    "youtubeData": {"title": <title>, "type": "short", "privacy": "public", "tags": <tags>, "category": "COMEDY", "madeForKids": false, "isAiGeneratedContent": false},
+    "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": <title without #shorts>, "isAigc": true, "autoAddMusic": false}}`
+  If Metricool says TikTok is not connected, schedule YouTube alone and tell the owner to connect TikTok in Metricool.
+- Put the Metricool post `id`, `uuid`, `plannerUrl` and the post time in `meta.json` (`"metricool": {...}`), commit, push.
+- Metricool copies the video to its own storage, so the repo must stay public only until the post is scheduled.
 
 ## 7. Tell the owner, then stop
-Always send a push notification ("Petty Tales Part K is ready"), so the owner knows every video is ready. Then, in one go:
-send `short.mp4` as a file (the TikTok copy), and one message with the title, the part number, the premise,
-`https://studio.youtube.com/video/VIDEO_ID/edit`, and a TikTok caption ready to paste, written for TikTok and not the YouTube description (see "When the owner replies"),
-asking them to watch it and reply in this chat "publish", "publish at <time>" or "skip".
-On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best story so far, total views this week, and why today's category was picked. Then end the run.
-Never set a video public on your own.
+Send a push notification ("Petty Tales Part K goes out at <time>") and one message: the title, the part number, the premise, the post time and the Metricool `plannerUrl`.
+It posts on its own; the owner only replies "skip" to stop it, or "move to <time>". Then end the run.
+On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best story so far, total views this week, and why today's category was picked.
 
 ## When the owner replies
-- "publish": `update_video_details` with the video id and `privacy_status: "public"`.
-- "publish at <time>": `update_video_details` with `publish_at` (ISO 8601, America/New_York). The video stays private until then.
-- With either, remind them to post the TikTok copy (sent in step 7) at the same time as YouTube goes live, never several parts at once.
-  TikTok caption format: the teaser line, the comment question, "Part K of 3", then 4 or 5 hashtags ending #storytime #fyp; under 300 characters.
-  Write it fresh for TikTok; never paste the YouTube description (no #shorts, no "drops later today" or "on the channel" lines). See ANALYTICS Lesson 3.
-  Windsor.ai cannot post to TikTok: TikTok refuses video links from GitHub.
-- "skip": leave it private; add `"skipped": true` to `meta.json`, commit, push.
-- Changes asked for: edit the episode, render, upload the new file as private, and ask again.
+- "skip": Metricool `getScheduledPosts` to find the post, then `updateScheduledPost` with the same content and `"draft": true` so it does not publish. Add `"skipped": true` to `meta.json`, commit, push.
+- "move to <time>": `updateScheduledPost` with the new `publicationDate` (keep everything else as `getScheduledPosts` returns it).
+- Changes asked for: edit the episode, render, push, and update the scheduled post's media.
+- Windsor.ai is now only for analytics (RUNBOOK 1a, REVIEW.md); never upload through it.
 
 shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release assets or delete uploaded ones.
