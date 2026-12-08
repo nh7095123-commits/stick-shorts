@@ -53,8 +53,8 @@ Otherwise write a new story (step 1). Make one part per run, even if more are mi
 
 ## 3. Voice (Speko)
 - `audio.synthesize` with the full script as one take:
-  `{"text": ..., "intent": {"language": "en-US"}, "voice": "RF3HDoxDr6x5xY9QUrX9", "model": "eleven_flash_v2", "constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}}`
-  (ElevenLabs "Alex - Down-to-Earth & Friendly", the channel's narrator; keep it the same every episode).
+  `{"text": ..., "intent": {"language": "en-US"}, "voice": "ufIE5LzEQaxC6o6nZyLw", "model": "eleven_flash_v2", "constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}}`
+  (ElevenLabs "Veda Sky", the channel's narrator, chosen by the owner; keep it the same every episode).
   If that returns 402, ElevenLabs is not unlocked: use `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}}` and say so in step 7.
   Save the returned wav as `voice/full.wav`.
 - `audio.transcribe` its download link with `word_timestamps: true`.
