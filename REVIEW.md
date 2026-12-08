@@ -1,6 +1,7 @@
-# Nightly review
+# Review (midday and midnight)
 
-Runs once a day, after the day's parts are out. It studies the numbers and improves the rules; it never makes, uploads or publishes videos.
+Runs twice a day, at noon and midnight Eastern. It studies the numbers and improves the rules; it never makes, uploads or publishes videos.
+At most one or two rule changes per day across both runs: read today's earlier section in `ANALYTICS.md` first, and if the other run already changed a rule, only add numbers and "Watching" notes.
 
 ## 1. Pull the numbers
 - YouTube: Windsor.ai `get_data`, connector `youtube`, fields `["video", "views", "engaged_views", "average_view_percentage", "likes", "comments", "shares", "subscribers_gained"]`, `date_preset` `"last_28dT"`.
@@ -38,5 +39,5 @@ and never the same story twice (`fullcut` in its parts' `meta.json` marks it don
 - Log it in `ANALYTICS.md` so later reviews can compare full cuts with single parts.
 
 ## 4. Report
-Send a push notification ("Petty Tales nightly review") and a short message: today's views on YouTube and TikTok, the best video and why,
+Send a push notification ("Petty Tales midday review" or "Petty Tales midnight review") and a short message: views on YouTube and TikTok and the change since the last review, the best video and why,
 the one or two changes made for tomorrow, and anything the owner should do (reply to comments, post a missing TikTok part).
