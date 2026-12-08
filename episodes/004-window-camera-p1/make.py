@@ -60,19 +60,20 @@ def scene(d, i, t, T):
         starburst(d, 800, 470, min(1, pop(t, pp[0])), 'CLICK!')
     elif i <= 3:
         on = i == 3 and t > pp[0]
+        cx, cy = M[0](806, 406)
         if i == 3:
             walk = min(1, max(0, (t - g[1]['t0']) / (g[1]['t1'] - g[1]['t0'])))
             sw = math.sin(t * 14) * 20 if 0 < walk < 1 else 0
             gx = 200 + 440 * walk
+            if on:  # the beam goes behind her and lands on her body, never across her face
+                by = 960 - 0.95 * 175
+                for k_, a in ((1.0, 34), (0.6, 30)):
+                    d.polygon([(P(cx), P(cy)), (P(gx - 110 * k_), P(by - 40 * k_)), (P(gx + 110 * k_), P(by + 90 * k_))], fill=(255, 60, 60, a))
             p = girl(d, gx, 960, s=0.95, la=-10 - sw, ra=10 + sw, ll=-6 + sw, rl=6 - sw, look=1, face=f, t=t)
         elif i == 2:
             p = girl(d, 200, 960, s=0.95, la=-10, ra=125 + 25 * math.sin(t * 16), look=1, face=f, t=t)
         else:
             p = girl(d, 200, 960, s=0.95, la=-20, ra=20, look=1, face=f, t=t)
-        cx, cy = M[0](806, 406)
-        if on:
-            hx, hy = p['head']
-            d.polygon([(P(cx), P(cy)), (P(hx - 80), P(hy - 50)), (P(hx + 80), P(hy + 70))], fill=(255, 60, 60, 50))
         circ(d, cx, cy, 12, fill=RED if (on or int(t * 2.5) % 2 == 0) else (90, 20, 30), outline=None, w=0)
         turn = min(1, pop(t, pp[0] + 0.05, 0.45)) if on else 0
         cam_closeup(d, 470, 1420, turn + (0.06 * math.sin(t * 2.2) if on else 0), t, on)
@@ -101,18 +102,22 @@ def scene(d, i, t, T):
             if t > pp[j]: starburst(d, x, y - 150, min(1, pop(t, pp[j])) * 0.6, 'CLICK!')
         girl(d, 230, 1620, s=1.2, la=-20, ra=20, look=1, face=f, t=t)
     else:
-        (x0, y0), (x1, y1) = M[0](556, 281), M[0](975, 694)
+        (x0, y0), (x1, y1) = M[0](575, 302), M[0](960, 662)  # the glass inside his window frame
         lit = t >= pp[1]
         if not lit: d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(24, 30, 60))
         else:  # his silhouette, standing at the window
-            hx, hy = (x0 + x1) / 2, y0 + (y1 - y0) * 0.45
+            ww, wh = x1 - x0, y1 - y0
+            mx = M[0](775, 0)[0]  # the window's middle bar; he stands in the left pane, facing her house
+            hx, hy, hr = (x0 + mx) / 2, y0 + wh * 0.40, wh * 0.13
             k = min(1, pop(t, g[1]['t0'], 0.5))
-            col = (30, 24, 34, int(240 * k))
-            d.chord([P(hx - 125), P(hy + 60), P(hx + 125), P(y1 + 140)], 180, 360, fill=col)
-            d.rectangle([P(hx - 125), P(hy + 100), P(hx + 125), P(y1)], fill=col)
-            d.ellipse([P(hx - 58), P(hy - 62), P(hx + 58), P(hy + 62)], fill=col)
+            col = (30, 24, 34, int(235 * k))
+            top, sw = hy + hr * 1.3, min((mx - x0) / 2 - 26, ww * 0.26)  # shoulders: rounded on top, cut off by the window sill, inside the glass
+            d.rounded_rectangle([P(hx - sw), P(top), P(hx + sw), P(y1)], radius=P(sw * 0.5), fill=col, corners=(True, True, False, False))
+            d.rectangle([P(hx - hr * 0.45), P(hy + hr * 0.6), P(hx + hr * 0.45), P(top + 4)], fill=col)  # neck
+            d.ellipse([P(hx - hr), P(hy - hr * 1.1), P(hx + hr), P(hy + hr * 1.1)], fill=col)
+            d.rectangle([P(mx - 7), P(y0), P(mx + 7), P(y1)], fill=(96, 100, 116))
             if g[2]['t0'] - 0.2 < t and int(t * 1.3) % 4 != 3:  # staring
-                for sx in (-22, 22): circ(d, hx + sx, hy, 6, fill=(255, 250, 230), outline=None, w=0)
+                for sx in (-0.35, 0.35): circ(d, hx + sx * hr, hy, hr * 0.09, fill=(255, 250, 230), outline=None, w=0)
         sign(d, 820, 1120, '2:00 AM', min(1, pop(t, pp[0])), 54, INK, (255, 80, 80))
         girl(d, 320, 1660, s=1.0, la=-55, ra=55, look=1, face=f, t=t)
 
