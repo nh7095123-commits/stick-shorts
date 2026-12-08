@@ -71,6 +71,9 @@ Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`,
 - Put the returned video id in `meta.json`, commit, push.
 
 If the upload fails because the link is not reachable, stop and tell the owner the repo must be public.
+If it fails with Windsor's daily upload limit (the trial plan allows 1 YouTube upload a day, reset at midnight Pacific),
+do not retry: in step 7 send the file with the exact title, description and tags so the owner can upload it in the YouTube app,
+and say that more than one automatic upload a day needs a paid Windsor plan.
 
 ## 7. Tell the owner, then stop
 Always send a push notification ("Petty Tales Part K is ready"), so the owner knows every video is ready. Then, in one go:
