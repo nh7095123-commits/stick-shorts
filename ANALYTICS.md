@@ -34,6 +34,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
 
+## 2026-12-09, 11:45am (story 005 Part 1 run)
+| Story | TikTok views | Avg watched | Likes /100 | Follows |
+|---|---|---|---|---|
+| 001/003 Label Maker + Dave's Now (3 parts + $12 full cut; partly paid) | 5,118 | 6.8-12.4 s | 3.0-13.0 | 62 |
+| 002 Lights War (3 parts) | 468 | 5.4-8.3 s | 0.7-4.6 | 0 |
+| 004 Window Camera (Pt 1; Pt 2 posted 10:49am, 2 views) | 327 | 15.5 s (45%) | 5.2 | 0 |
+YouTube: Windsor still returns no rows (Analytics lag); 004 Pt 2 is live as 86ykpR7Avsk (Metricool PUBLISHED).
+Best category by reach: roommates (paid). Best organic hold: neighbours, comic style (004). Worst: neighbours, plain style (002).
+Today's pick: **work** (new category, the 1-in-3 slot; neighbours ran yesterday so it can't repeat). Office-mystery storytime is evergreen; theme only.
+Try next: compare 005 Pt 1's hold with 004 Pt 1 (both comic, both mystery hooks) to see if the hold is the style or the topic.
+
 ## 2026-12-09, midnight review (TikTok; YouTube no data yet)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
 |---|---|---|---|---|---|---|---|---|
