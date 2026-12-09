@@ -9,8 +9,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE, LEAD_IN, TAIL = HERE + '/voice/full.wav', 0.3, 2.4  # tail: the comment prompt card
 PART, HOOK, END_CARD, END_Y = 3, ['THREE PAIRS', 'OF EYES'], 'NAME THE RACCOONS!', 1580
 SCENES = [
-    [('dramatic whisper', 'So there were three pairs of eyes in my attic.')],
-    [('nervous', 'The figure stood up,'), ('nervous', 'taller than me.'), ('nervous', 'The hat fell off.')],
+    [('dramatic whisper', 'So there it was, behind the beam, with its back to me.')],
+    [('nervous', 'Slowly, it turned around,'), ('nervous', 'taller than me.'), ('nervous', 'The hat fell off.')],
     [('gasps, then laughing', 'It was a raccoon'), ('gasps, then laughing', 'standing on another raccoon,'),
      ('gasps, then laughing', 'standing on another raccoon'), ('gasps, then laughing', 'in a trench coat.')],
     [('amused', "Behind them was a pile of everything I'd lost this month,"), ('amused', 'my earbuds, my car keys,'),
@@ -32,7 +32,7 @@ def panels(i, t, T):
 
 def pops(i, T):
     g = T['segs']; w = lambda s, k: g[s]['words'][k][0]
-    return [lambda: [w(0, 3), w(0, 4), w(0, 6)], lambda: [w(0, 2), g[1]['t0'], w(2, 1)],
+    return [lambda: [w(0, 4), w(0, 7), w(0, 9)], lambda: [w(0, 2), g[1]['t0'], w(2, 1)],
             lambda: [w(0, 3), w(1, 3), w(2, 3), w(3, 2)], lambda: [w(1, 1), w(1, 4), w(2, 4)],
             lambda: [g[0]['t0'] + 0.1, w(1, 1)], lambda: [w(0, 3), w(1, 6)],
             lambda: [w(0, 4), g[2]['t0'], g[-1]['t1'] + 0.35]][i]()
@@ -205,26 +205,53 @@ def phone(d, cx, cy, k, bubble, t):
         ctext(d, bx0 + 24 * b * k, by0 + 172 * b * k, '2:00 AM', 26 * b * k, (120, 120, 130), anchor='lm')
 
 
+def post(d, x, y0, y1, w=74):
+    """An old wooden roof beam, standing upright."""
+    rrect(d, x - w / 2, y0, x + w / 2, y1, r=4, fill=(104, 72, 44), w=8)
+    for gx, gy0, gy1 in ((-14, 0.1, 0.5), (10, 0.3, 0.8), (-4, 0.55, 0.95)):
+        line(d, [(x + gx, y0 + (y1 - y0) * gy0), (x + gx + 4, y0 + (y1 - y0) * gy1)], 4, (74, 50, 30))
+
+COAT, COAT_D, FEDORA, BAND = (178, 140, 92), (140, 106, 66), (82, 60, 44), (40, 30, 26)
+def back_figure(d, x, y, s, t, a=1.0, tense=False, xs=1.0):
+    """The intruder from behind, in torchlight: a tall, lumpy trench coat (belted, collar up) and a fedora. No face: it faces away."""
+    def q(px, py): return (x + px * s * xs, y + py * s)  # xs < 1: turning, seen edge-on
+    def col(c_): return c_ + (int(255 * a),)
+    br = math.sin(t * 2.4) * 1.4  # breathing: the lumps under the coat shift a little
+    jit = math.sin(t * 40) * 0.8 if tense else 0  # it goes very still... then twitches
+    for lx in (-9, 9): line(d, [q(lx, -16), q(lx, 0)], 6 * s, col(INK))  # trouser legs
+    coat = [(-17, -94), (-23 - br, -76), (-18, -64), (-26 + br, -46), (-21, -30), (-27, -12), (-22, -10),
+            (22, -10), (27, -12), (22, -30), (28 - br, -48), (19, -64), (24 + br, -78), (17, -94)]
+    c.poly(d, [q(px + jit, py) for px, py in coat], col(COAT), 5)
+    line(d, [q(0 + jit, -92), q(0 + jit, -12)], 2.5 * s, col(COAT_D))  # back seam and vent
+    line(d, [q(-24 + jit, -52), q(24 + jit, -52)], 5 * s, col(COAT_D))  # belt
+    for sx in (-1, 1): c.poly(d, [q(sx * 17 + jit, -94), q(sx * 13 + jit, -112), q(sx * 3 + jit, -98)], col(COAT), 4)  # collar up
+    d.ellipse([P(q(-25 + jit, -114)[0]), P(q(0, -118)[1]), P(q(25 + jit, -114)[0]), P(q(0, -108)[1])], fill=col(FEDORA), outline=col(INK), width=P(4))  # brim
+    crown = [(-14, -114), (-13, -128), (-5, -133), (0, -130), (5, -133), (13, -128), (14, -114)]  # pinched fedora crown
+    c.poly(d, [q(px + jit, py) for px, py in crown], col(FEDORA), 4)
+    line(d, [q(-14 + jit, -117), q(14 + jit, -117)], 3 * s, col(BAND))  # hat band
+
+
 def scene(d, i, t, T):
     g, pp, f = T['segs'], pops(i, T), face(T, t)
-    if i == 0:  # the dark attic, the torch on three pairs of eyes, one above the other
+    if i == 0:  # picks up where part 2 cut: the torch on the figure behind the beam, its back to her
         H_ = hand(230, 1660, 1.15, 100)
-        beam(d, (H_[0] + 40, H_[1]), (720 + math.sin(t * 2) * 30, 1030), 200)
-        for j, ey in enumerate((1180, 1040, 900)):
-            k = min(1, pop(t, min(pp[j], 0.15 + j * 0.25), 0.25))
-            if k <= 0.05 or (t * 1.7 + j) % 3.1 < 0.12: continue
-            for sx in (-36, 36):
-                d.ellipse([P(720 + sx - 22 * k), P(ey - 16 * k), P(720 + sx + 22 * k), P(ey + 16 * k)], fill=(250, 240, 150))
-                circ(d, 720 + sx - 4, ey, 7 * k, fill=INK, outline=None, w=0)
+        beam(d, (H_[0] + 40, H_[1]), (680 + math.sin(t * 2) * 12, 1250), 300)
+        back_figure(d, 690, 1560, 4.2, t, tense=t > pp[2])
+        post(d, 600, 70, 1860)
         shiver = math.sin(t * 40) * 3
         p = girl(d, 230 + shiver, 1660, s=1.15, la=-20, ra=100, look=1, face=f, t=t, pj=True)
         torch(d, p['rh'])
-    elif i == 1:  # it stands up, taller than her; the hat falls
-        rise = min(1, max(0, (t - pp[0]) / 0.7)); sy = 0.55 + 0.45 * (1 - (1 - rise) ** 2)
+    elif i == 1:  # slowly it turns around (glowing eyes under the hat), taller than her; the hat falls
+        turn = min(1, max(0, (t - pp[0]) / 1.0))
         H_ = hand(230, 1660, 1.0, 120)
-        beam(d, (H_[0] + 40, H_[1]), (740, 1660 - 420 * sy), 230)
+        beam(d, (H_[0] + 40, H_[1]), (720 + 80 * turn, 1240), 260)
         hat_k = min(1, max(0, (t - pp[2]) / 0.7))
-        stack(d, 740, 1660, 1.0, t, sy=sy, hat_k=hat_k, disguise=hat_k <= 0.15, sleeve=(10, 10))
+        if turn < 0.5:  # the back of the coat narrows as it turns
+            back_figure(d, 690 + 220 * turn, 1560 + 200 * turn, 4.2, t, xs=max(0.08, math.cos(turn * math.pi)))  # steps out from behind the beam as it turns
+        else:  # and it's facing her: the eyes under the hat
+            k = min(1, (turn - 0.5) / 0.5)
+            stack(d, 800, 1660, 1.0, t, sy=1.0, hat_k=hat_k, disguise=hat_k <= 0.15, sleeve=(10, 10), wob=(1 - k) * 6)
+        post(d, 600, 70, 1860)
         p = girl(d, 230, 1660, s=1.0, la=-30, ra=120, lean=-10 if t > pp[1] else 0, look=1, face=f, t=t, pj=True)
         torch(d, p['rh'])
         if t > pp[1] and t < pp[2] + 0.3:  # measuring: the figure tops her by a head
