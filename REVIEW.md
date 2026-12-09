@@ -39,7 +39,7 @@ and never the same story twice (`fullcut` in its parts' `meta.json` marks it don
 - Log it in `ANALYTICS.md` so later reviews can compare full cuts with single parts.
 
 ## 4. Report
-Send a push notification ("Petty Tales midday review" or "Petty Tales midnight review") and a short message: views on YouTube and TikTok and the change since the last review, the best video and why,
+Send a push notification ("Plot Twist Comics midday review" or "Plot Twist Comics midnight review") and a short message: views on YouTube and TikTok and the change since the last review, the best video and why,
 the one or two changes made for tomorrow, and anything the owner should do (reply to comments, post a missing TikTok part).
 
 ## Look check (every night)

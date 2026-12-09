@@ -1,5 +1,7 @@
 # Making one episode
 
+Channel name (from 2026-12-09): **Plot Twist Comics** (was Petty Tales; the YouTube channel was "Reddit Rewind"). Every story needs a real twist.
+
 One story a day, told in **3 parts**: the 7:41am run makes part 1, 11:41am part 2, 4:41pm part 3.
 Each run makes exactly one part, uploads it as **private**, and stops. A human publishes it.
 
@@ -123,7 +125,7 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
 ## 5. Metadata
 Write `meta.json` like episode 001: title (under 100 chars, includes `(Part K)`, ends `#shorts`), description in this shape: line 1 a one-sentence teaser in the narrator's voice;
 line 2 the follow line, right under the teaser so it shows before "more" (owner's rule): part 1 "👉 FOLLOW for Part 2 (and Part 3!)", part 2 "👉 FOLLOW for Part 3: the ending", part 3 "👉 Missed it? Parts 1 and 2 are on my page. FOLLOW for a new story every day";
-a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); "New story every day on Petty Tales."; a blank line; the YouTube hashtags (see "Hashtags" below), tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
+a blank line; a question that invites viewers to comment ("Would you have done the same?", "Who was wrong here?"); "New story every day on Plot Twist Comics."; a blank line; the YouTube hashtags (see "Hashtags" below), tags, `category_id` "23", one-line `premise`, `"story": "NNN-slug"`, `"part": K`, `"category"` (from the story file), `"style": "comic"`, `video_id` null.
 
 ### Hashtags (research 2026-12-08; test this set for 10 stories before changing it)
 Hashtags are keywords that tell the platform who to test a video on; relevance beats popularity. Never #fyp, #foryou, #viral or #trending:
@@ -163,7 +165,7 @@ they have billions of videos and say nothing about ours. Pick small-to-mid tags 
 - Metricool copies the video to its own storage, so the repo must stay public only until the post is scheduled.
 
 ## 7. Tell the owner, then stop
-Send a push notification ("Petty Tales Part K goes out at <time>") and one message: the title, the part number, the premise, the post time and the Metricool `plannerUrl`.
+Send a push notification ("Plot Twist Comics Part K goes out at <time>") and one message: the title, the part number, the premise, the post time and the Metricool `plannerUrl`.
 It posts on its own; the owner only replies "skip" to stop it, or "move to <time>". Then end the run.
 On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best story so far, total views this week, and why today's category was picked.
 

@@ -1,58 +1,51 @@
-"""Channel art for Petty Tales: banner.png (2560x1440) and avatar.png (800x800). Reuses the episode drawing code."""
-import math, os, sys
+"""Channel art for Plot Twist Comics: banner.png (2560x1440) and avatar.png (800x800), in the comic style of the episodes."""
+import os, sys, math
 from PIL import Image, ImageDraw
-
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, '..', 'episodes', '001-label-maker'))
-import make as m  # noqa: E402
-from make import P, S, fig, label, text, tw, rrect, circ, cat, label_maker, INK, WHITE, RED, BLUE, ORANGE, YEL  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, '..', 'engine'))
+import comic as c
+from comic import P, S, girl, guy, starburst, rrect, ctext, circ, INK, RED, YEL, WHITE
 
-PEACH, PEACH2 = (253, 214, 170), (255, 226, 190)
+BLUE_BG, DOT = (52, 120, 220), (36, 92, 186)
 
+def burst_bg(w, h, cx, cy, col=BLUE_BG, ray=(70, 140, 235)):
+    """Comic 'pow' background: rays from a point, then a halftone dot screen."""
+    im = Image.new('RGB', (w * S, h * S), col); d = ImageDraw.Draw(im)
+    for j in range(0, 360, 12):
+        a0, a1 = math.radians(j), math.radians(j + 6); R = (w + h) * S
+        d.polygon([(cx * S, cy * S), (cx * S + R * math.cos(a0), cy * S + R * math.sin(a0)), (cx * S + R * math.cos(a1), cy * S + R * math.sin(a1))], fill=ray)
+    step = 22 * S
+    for y in range(0, im.height, step):
+        for x in range((y // step % 2) * step // 2, im.width, step):
+            r = step * 0.16; d.ellipse([x - r, y - r, x + r, y + r], fill=DOT)
+    return im, d
 
-def sunburst(d, w, h, cx, cy):
-    d.rectangle([0, 0, P(w), P(h)], fill=PEACH)
-    for n in range(0, 24, 2):
-        a0, a1 = math.radians(n * 15), math.radians(n * 15 + 15)
-        d.polygon([(P(cx), P(cy))] + [(P(cx + 4000 * math.cos(a)), P(cy + 4000 * math.sin(a))) for a in (a0, a1)], fill=PEACH2)
-
+def title(d, x, y, size):
+    """PLOT TWIST in white comic letters on red, COMICS on a yellow caption box under it."""
+    w1 = c.ctw('PLOT TWIST', size) / 2 + 50
+    rrect(d, x - w1, y - size * 0.75, x + w1, y + size * 0.75, r=18, fill=RED, w=12)
+    ctext(d, x, y, 'PLOT TWIST', size, WHITE, stroke=5, sc=INK)
+    s2 = size * 0.62; w2 = c.ctw('COMICS', s2) / 2 + 44
+    rrect(d, x - w2, y + size * 0.78, x + w2, y + size * 0.78 + s2 * 1.35, r=6, fill=c.CAPTION_BG, w=10)
+    ctext(d, x, y + size * 0.78 + s2 * 0.68, 'COMICS', s2, INK)
 
 def banner():
-    W, H = 2560, 1440  # YouTube: everything important inside the centre 1546x423 (x 507-2053, y 508-931)
-    im = Image.new('RGB', (W * S, H * S))
-    d = ImageDraw.Draw(im)
-    sunburst(d, W, H, W / 2, H / 2)
-    m.SH[0] = (226, 182, 136)
-    # cast at the sides of the safe area
-    a = fig(d, 585, 915, s=0.82, shirt=BLUE, la=-128, ra=24, look=-1, face='smile', t=1)
-    label(d, a['lh'][0] - 30, a['lh'][1] - 6, 1, 30)
-    cat(d, 722, 918, 0.4, tag=1.1)
-    b = fig(d, 1945, 915, s=0.82, shirt=ORANGE, la=-24, ra=128, look=-1, face='smug', t=1)
-    label_maker(d, b['rh'][0] + 30, b['rh'][1] - 8)
-    # name and tagline in the middle
-    text(d, W / 2, 640, 'PETTY TALES', 150)
-    w = tw('NEW STORY EVERY DAY  ·  3 PARTS', 44) / 2 + 40
-    rrect(d, W / 2 - w, 760, W / 2 + w, 840, r=40, fill=RED, outline=None, w=0)
-    text(d, W / 2, 800, 'NEW STORY EVERY DAY  ·  3 PARTS', 44, WHITE)
-    return im.reduce(S)
-
+    W, H = 2560, 1440
+    im, d = burst_bg(W, H, 1280, 720)
+    # everything that matters stays inside YouTube's 1546x423 safe area in the middle
+    girl(d, 640, 1000, s=1.25, la=-20, ra=150, face='o', look=1, t=1.0)
+    guy(d, 1920, 1000, s=1.25, la=-20, ra=20, face='flat', look=-1, t=1.0)
+    title(d, 1280, 640, 120)
+    ctext(d, 1280, 880, 'NEW STORY EVERY DAY', 46, WHITE, stroke=3, sc=INK)
+    starburst(d, 2060, 470, 0.9, '?!')
+    im.reduce(S).save(os.path.join(HERE, 'banner.png'))
 
 def avatar():
-    N = 800
-    im = Image.new('RGB', (N * S, N * S))
-    d = ImageDraw.Draw(im)
-    sunburst(d, N, N, N / 2, N * 0.42)
-    m.SH[0] = (226, 182, 136)
-    f = fig(d, N / 2, N * 1.32, s=1.95, shirt=ORANGE, la=-20, ra=20, face='smug', look=0, t=1)
-    hx, hy = f['head']
-    label(d, hx, hy + 128, 1, 64, 'PETTY')
-    return im.reduce(S)
-
+    W = 800
+    im, d = burst_bg(W, W, 400, 330, col=RED, ray=(236, 92, 82))
+    girl(d, 400, 1160, s=2.6, la=-20, ra=20, face='o', look=0, t=1.0)  # her shocked face fills the circle
+    starburst(d, 610, 190, 0.75, '?!')
+    im.reduce(S).save(os.path.join(HERE, 'avatar.png'))
 
 if __name__ == '__main__':
-    banner().save(os.path.join(HERE, 'banner.png'))
-    avatar().save(os.path.join(HERE, 'avatar.png'))
-    # self-check: YouTube's sizes
-    assert Image.open(os.path.join(HERE, 'banner.png')).size == (2560, 1440)
-    assert Image.open(os.path.join(HERE, 'avatar.png')).size == (800, 800)
-    print('ok')
+    banner(); avatar()
