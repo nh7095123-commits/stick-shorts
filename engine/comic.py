@@ -209,11 +209,11 @@ def _eyes_mouth(d, hx, hy, s, face, look, t, lashes):
                 a0 = math.radians(-60 + side * (20 + k * 18)) if side > 0 else math.radians(-120 - (20 + k * 18))
                 bx, by = cx + 9 * s * math.cos(a0), cy + 12 * s * math.sin(a0)
                 line(d, [(bx, by), (bx + 7 * s * math.cos(a0) + side * 2 * s, by + 7 * s * math.sin(a0) - 2 * s)], 3.5 * s)
-    tilt = {'annoyed': 1, 'smug': 0.6, 'worried': -1, 'scared': -1.4, 'o': -1.2, 'flat': 0.5}.get(face)
+    tilt = {'annoyed': 1, 'smug': 0.6, 'worried': -1, 'scared': -1.4, 'o': -1.2, 'flat': 0, 'smile': -0.2, 'big': -0.3}.get(face)  # 'flat' = serious, not angry
     if tilt is not None:
         for sx in (-1, 1):
             bx = hx + ex + sx * 28 * s
-            line(d, [(bx - sx * 14 * s, hy - 20 * s + tilt * 7 * s), (bx + sx * 14 * s, hy - 24 * s - tilt * 5 * s)], (7 if lashes else 10) * s)
+            line(d, [(bx - sx * 14 * s, hy - 22 * s + tilt * 7 * s), (bx + sx * 14 * s, hy - 22 * s - tilt * 5 * s)], (7 if lashes else 10) * s)
     mx, my = hx + ex, hy + 30 * s
     lip = (210, 70, 90) if lashes else INK
     if face == 'annoyed': d.arc([P(mx - 17 * s), P(my - 2 * s), P(mx + 17 * s), P(my + 24 * s)], 200, 340, fill=lip, width=P(7 * s))
@@ -277,28 +277,38 @@ def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='sm
     _eyes_mouth(d, hx, hy, s, face, look, t, lashes=True)
     return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr)
 
-MHAIR, MSHIRT, PANTS = (60, 46, 40), (140, 144, 152), (54, 58, 70)
-def guy(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=MSHIRT, lean=0, face='flat', look=0, t=0):
-    """A man (male voice, or a male character like Mr. Hale): short hair, thick brows, square shoulders, trousers, no lashes."""
-    leg, body, arm, hr, w = 124 * s, 156 * s, 124 * s, 84 * s, 12 * s
+MHAIR, MSHIRT, PANTS, SHOE = (70, 50, 38), (140, 150, 166), (54, 58, 70), (40, 36, 34)
+def guy(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=MSHIRT, lean=0, face='smile', look=0, t=0):
+    """A man (male voice, or a male character like Mr. Hale): side-swept hair with a little quiff, ears, soft level brows,
+    collared button shirt, trousers and shoes. Friendly by default; his face follows the voice tag like hers."""
+    leg, body, arm, hr, w = 124 * s, 156 * s, 124 * s, 84 * s, 11 * s
     hip = (x + lean * 0.3, y - leg); neck = (hip[0] + lean, hip[1] - body)
     hx, hy = neck[0] + lean * 0.4, neck[1] - hr * 0.8
     d.ellipse([P(x - 74 * s), P(y - 12 * s), P(x + 74 * s), P(y + 14 * s)], fill=SH[0])
-    for sx, ang in ((-20, ll), (20, rl)):  # trousers
-        p0 = (hip[0] + sx * s, hip[1]); p1 = _end(p0, ang, leg)
+    for sx, ang in ((-18, ll), (18, rl)):  # trousers and shoes
+        p0 = (hip[0] + sx * s, hip[1]); p1 = _end(p0, ang, leg - 8 * s)
         line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, PANTS)
-        line(d, [p1, (p1[0] + (22 if sx > 0 else -22) * s, p1[1])], w)
-    torso = [(neck[0] - 46 * s, neck[1] + 4 * s), (neck[0] + 46 * s, neck[1] + 4 * s), (hip[0] + 34 * s, hip[1] + 6 * s), (hip[0] - 34 * s, hip[1] + 6 * s)]
+        fx = p1[0] + (12 if sx > 0 else -12) * s
+        d.ellipse([P(fx - 20 * s), P(p1[1] - 4 * s), P(fx + 20 * s), P(p1[1] + 14 * s)], fill=SHOE, outline=INK, width=P(5 * s))
+    torso = [(neck[0] - 42 * s, neck[1] + 6 * s), (neck[0] + 42 * s, neck[1] + 6 * s), (hip[0] + 32 * s, hip[1] + 6 * s), (hip[0] - 32 * s, hip[1] + 6 * s)]
     poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
-    line(d, [(neck[0] - 14 * s, neck[1] + 4 * s), (neck[0], neck[1] + 22 * s), (neck[0] + 14 * s, neck[1] + 4 * s)], 6 * s)  # collar
+    for sx in (-1, 1):  # collar points
+        poly(d, [(neck[0], neck[1] + 8 * s), (neck[0] + sx * 22 * s, neck[1] + 2 * s), (neck[0] + sx * 14 * s, neck[1] + 26 * s)], WHITE, 5 * s)
+    line(d, [(neck[0], neck[1] + 20 * s), (hip[0], hip[1] + 4 * s)], 4 * s)  # placket
+    for j in range(3): circ(d, neck[0] + (hip[0] - neck[0]) * (0.3 + j * 0.25), neck[1] + body * (0.3 + j * 0.25), 3.5 * s, fill=INK, outline=None, w=0)
     hands = []
-    for sx, ang in ((-44, la), (44, ra)):
+    for sx, ang in ((-40, la), (40, ra)):
         p0 = (neck[0] + sx * s, neck[1] + 20 * s); p1 = _end(p0, ang, arm)
         line(d, [p0, p1], w); circ(d, p1[0], p1[1], 13 * s, fill=WHITE, w=7 * s); hands.append(p1)
+    for sx in (-1, 1): circ(d, hx + sx * hr * 0.98, hy + hr * 0.08, hr * 0.2, fill=WHITE, w=7 * s)  # ears
     circ(d, hx, hy, hr, fill=WHITE, w=w)
-    d.chord([P(hx - hr), P(hy - hr), P(hx + hr), P(hy + hr)], 196, 344, fill=MHAIR, outline=INK, width=P(8 * s))  # short hair: a cap of the head, no brim
+    def hp(u, v): return (hx + u * hr, hy + v * hr)
+    hair = [hp(-1.0, -0.15), hp(-0.98, -0.55), hp(-0.7, -0.92), hp(-0.2, -1.12), hp(0.25, -1.22), hp(0.6, -1.08),  # quiff on top
+            hp(0.92, -0.72), hp(1.0, -0.2), hp(0.86, -0.42), hp(0.5, -0.62), hp(0.05, -0.52), hp(-0.45, -0.58), hp(-0.82, -0.36)]  # swept fringe
+    poly(d, hair, MHAIR, 7 * s)
+    line(d, [hp(-0.05, -0.62), hp(0.35, -1.0)], 4 * s, (110, 82, 62))  # side part shine
     _eyes_mouth(d, hx, hy, s, face, look, t, lashes=False)
-    return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr)
+    return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr * 1.22)
 
 
 # ---------- timing ----------

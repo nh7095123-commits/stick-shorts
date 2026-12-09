@@ -34,7 +34,7 @@ def banner():
     im, d = burst_bg(W, H, 1280, 720)
     # everything that matters stays inside YouTube's 1546x423 safe area in the middle
     girl(d, 640, 1000, s=1.25, la=-20, ra=150, face='o', look=1, t=1.0)
-    guy(d, 1920, 1000, s=1.25, la=-20, ra=20, face='flat', look=-1, t=1.0)
+    guy(d, 1920, 1000, s=1.25, la=-20, ra=20, face='smile', look=-1, t=1.0)
     title(d, 1280, 640, 120)
     ctext(d, 1280, 880, 'NEW STORY EVERY DAY', 46, WHITE, stroke=3, sc=INK)
     starburst(d, 2060, 470, 0.9, '?!')
