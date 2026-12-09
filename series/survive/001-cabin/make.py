@@ -130,7 +130,7 @@ def card(d, kind, u):
             kk = min(1, pop(u, 0.3 + j * 0.35, 0.25))
             if kk > 0.05: c.text(d, cx, top + 160 + j * 92, l, 44 * kk, INK)
         c.text(d, cx, top + 430, SRC, 30, (120, 120, 130))
-        icon = {'tip_co': '!', 'tip_snow': '!', 'tip_core': '+'}  # first aid; the comic font has no check mark[kind]
+        icon = {'tip_co': '!', 'tip_snow': '!', 'tip_core': '+'}[kind]  # '+' = first aid; the comic font has no check mark
         circ(d, 940, top - 60, 44 * k, fill=YEL, w=6); c.ctext(d, 940, top - 60, icon, 56 * k, INK)
     else:  # end card
         c.ctext(d, cx, top + 40, 'WOULD YOU', 92 * k, INK)
