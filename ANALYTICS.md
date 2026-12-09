@@ -18,12 +18,42 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    has 636 views and 9.4 likes per 100; the three Lights War parts (YouTube description pasted: #shorts, "Part 2 drops later today",
    "Catch parts 1 and 2 on the channel") have 117-137 views and 0.8-5.1 likes per 100. Caveat: those three were also parts posted
    within 2 minutes, so the caption is not the only difference. Recheck when the next story's parts are out.
+   Rechecked 2026-12-09: story 003's parts (TikTok captions, posted ~4 h apart) got 3.0 and 6.9 likes per 100 views vs 0.7-1.3
+   for Lights War Pts 2-3. Supports Lessons 2 and 3 together; still can't separate them.
 
 ## Watching
-- Part 3 holds worst: 44% at second 2 vs 61-63% for Pts 1 and 2, and only 17% of its 35 s watched on average. Its hook
-  ("WE BLEW THE POWER") gives away the ending to someone who has not seen Pts 1-2. One video; check with story 003.
-- Likes fall off after part 1 (Pt 1 5.1, Pts 2-3 under 1 per 100 views). One story so far.
-- YouTube still returns no rows (see below). Parts 1-3 have no `video_id` in meta.json, so they cannot be matched yet.
+- Comic style (004 Pt 1, first comic-style video) holds best so far: 44% of 34 s watched on average, 24% full watch, 41% still
+  there at second 5 and flat after that (21% at the end). Plain-style videos: 16-30% watched. Only 5 hours old (early viewers are
+  warmer; Label Maker fell from 11.3 s to 6.8 s as it spread). Recheck at 24 h and with Pt 2.
+- Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
+  a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
+- Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
+- Full-story cut seam: the Dave's Now cut loses viewers 4x faster at seconds 25-29 (17% -> 9%), where Label Maker's punchline ends
+  and Part 2 begins, than at seconds 10-25. Could be the punchline feeling like an ending, or Part 2's PART tag/hook looking like a new video.
+  One (paid) video; if the next full cut shows the same cliff, trim the hook and PART tag from parts 2-3 when joining.
+- YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
+  video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
+
+## 2026-12-09, midnight review (TikTok; YouTube no data yet)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,022 | 6.8 s (25%) | 12% | 13.0 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 173 | 8.3 s (29%) | 22% | 4.6 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 152 | 7.2 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.4 s (16%) | 8% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 (TikTok 9:06am ET) | 30 s | 134 | 9.0 s (30%) | 12% | 3.0 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 (TikTok 1:20pm ET) | 40 s | 245 | 11.5 s (29%) | 10% | 6.9 | 0 | 0 | 80% / 62% / 41% |
+| 003 full story cut ($12 paid) | 95 s | 1,548 | 11.5 s (12%) | 3% | 6.5 | 35 | 53 | 63% / 42% / 28% |
+| 004 Window Camera Pt 1 (comic; TikTok 6:50pm ET) | 34 s | 324 | 15.2 s (44%) | 24% | 5.2 | 1 | 0 | 73% / 58% / 41% |
+TikTok total 5,741 views (+4,723 since the 12-08 review, which only saw 4 videos), 541 likes, 0 comments, 58 new followers (53 from the paid cut).
+YouTube: connector connected, but YouTube Analytics data ends 2026-12-06, before the first public video.
+Best: Window Camera Pt 1 at holding viewers (44% of its length watched, 24% to the end, organic, 5 hours old): first comic-style episode,
+hook card plus a moving camera close-up in the first seconds, a clear threat ("follows me"), and a 2am cliffhanger.
+Best by reach: Label Maker (3k) and the full cut (1.5k), both paid. Worst: Lights War Pt 3 (16% watched, spoiler hook).
+Rules changed: none (patterns are 1-2 videos; added to Watching). Full-story cut (3b): no new cut; Dave's Now already has one
+(marked `fullcut` in its parts' meta.json tonight), Lights War's parts total 468, below it.
+Look check (12 frames, 004 Pt 1 and 003 Pt 3): 004 Pt 1 clean. 003 Pt 3's first frame (its cover) has the hook card over Dave's eyes;
+that's the retired plain engine. The comic engine puts the hook above the characters and RUNBOOK 4b items 1 and 7 already catch it, so nothing to fix.
 
 ## 2026-12-08, nightly review (TikTok; YouTube no data)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s |
