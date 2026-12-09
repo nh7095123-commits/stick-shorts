@@ -23,11 +23,10 @@ def neighbor(d, M, s, u, t, ep):
 
 SCENES = [
     (0.0, 'pic', 'solar_city', sky, None),
-    (at(ep, 'this', k=-0.2), 'tip', 'TRUE STORY: 1859', ['A solar storm hit Earth', 'Telegraphs threw sparks', 'and set paper on fire'], True),
-    (at(ep, 'so', 50, -0.2), 'pic', 'solar_city', kit, None),
-    (at(ep, 'cash', k=-0.1), 'tip', 'WHAT STILL WORKS', ['Cash (card readers are down)', 'A paper map', 'A hand-crank radio'], False),
-    (at(ep, 'then', 70, -0.2), 'pic', 'solar_city', neighbor, None),
+    (at(ep, "here's", k=-0.2), 'do', 'THE GRID IS DOWN', [(at(ep, 'one'), 'Unplug everything'),
+        (at(ep, 'two'), 'Grab cash'), (at(ep, 'three'), 'Fill every jug with water')]),
+    (at(ep, 'then', k=-0.2), 'pic', 'solar_city', neighbor, None),
     (at(ep, 'would', k=-0.2), 'end', ['WOULD YOU', 'HAVE SURVIVED?'], 'FOLLOW FOR MORE'),
 ]
-BADGES = [(0.0, '9:14 PM')]
+BADGES = [(0.0, 'RIGHT NOW')]
 if __name__ == '__main__': v.run(ep)

@@ -81,14 +81,22 @@ def card(d, ep, sc, u):
         for j, l in enumerate(lines):
             kk = min(1, pop(u, 0.3 + j * 0.35, 0.25))
             if kk > 0.05: c.text(d, cx, top + 160 + j * 92, l, 44 * kk, INK)
-        c.text(d, cx, top + 430, 'Tips: ' + ep.SRC, 30, (120, 120, 130))
         c.circ(d, 940, top - 60, 44 * k, fill=YEL, w=6); c.ctext(d, 940, top - 60, '!' if bad else '+', 56 * k, INK)
+    elif sc[1] == 'do':  # the action list: it's happening now, here's what you do; each step pops in as it's said
+        _, _, title, steps = sc
+        c.ctext(d, cx, top - 30, title, 60 * k, RED)
+        for j, (ts, line_) in enumerate(steps):
+            kk = min(1, pop(u, ts - sc[0], 0.25))
+            if kk <= 0.05: continue
+            y = top + 90 + j * 150
+            c.rrect(d, 70, y - 62, 1010, y + 62, r=24, fill=WHITE, w=7)
+            c.circ(d, 140, y, 44 * kk, fill=RED, w=6); c.ctext(d, 140, y, str(j + 1), 52 * kk, WHITE)
+            for i, l in enumerate(c.wrap(line_, 44, 760, c.tw)): c.text(d, 210, y - 22 * (len(c.wrap(line_, 44, 760, c.tw)) - 1) + i * 46, l, 44 * kk, INK, 'lm')
     else:  # end card
         _, _, lines, follow = sc
         for j, l in enumerate(lines): c.ctext(d, cx, top + 40 + j * 110, l, 92 * k, (INK, RED)[j % 2])
         c.text(d, cx, top + 60 + len(lines) * 110, 'Tell me in the comments', 46, INK)
         c.sign(d, cx, top + 190 + len(lines) * 110, follow, min(1, pop(u, 0.8)), 58)
-        c.text(d, cx, top + 300 + len(lines) * 110, 'Tips: ' + ep.SRC, 30, (120, 120, 130))
 
 def pic(ep, sc, u, dur, t):
     _, _, name, draw, tint = sc
