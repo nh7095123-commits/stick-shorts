@@ -18,8 +18,8 @@ def neighbor(d, M, s, u, t, ep):
     c.cast(d, YOU, *M(600, 790), s=s * 1.4, la=-20, ra=20, look=-1, face='o' if u < 4.5 else 'smug', t=t)
     if u > 4.5:
         k, sw = v.walk(u, 4.5, 6.3)
-        p = c.cast(d, 'walt', *M(80 + 300 * k, 800), s=s * 1.4, la=-20 - sw, ra=120, ll=-6 + sw, rl=6 - sw, look=1, face='smug', t=t)
-        c.sign(d, p['rh'][0] + 40, p['rh'][1] - 70, 'CHARGING $5', 0.45, 40, c.YEL, c.INK)
+        p = c.cast(d, 'walt', *M(80 + 240 * k, 800), s=s * 1.4, la=-20 - sw, ra=120, ll=-6 + sw, rl=6 - sw, look=1, face='smug', t=t)
+        c.sign(d, p['head'][0], p['top'] - 50, 'CHARGING $5', 0.5, 40, c.YEL, c.INK)  # above his own head, clear of Dave's face
 
 SCENES = [
     (0.0, 'pic', 'solar_city', sky, None),
