@@ -76,7 +76,7 @@ def card(d, ep, sc, u):
         green = (40, 150, 90)
         c.rrect(d, 80, top - 60, 1000, top + 470, r=30, fill=WHITE, w=8)
         c.rrect(d, 300, top - 100, 780, top - 20, r=12, fill=RED if bad else green, w=6)
-        c.ctext(d, cx, top - 60, 'SURVIVAL TIP', 46, WHITE)
+        c.ctext(d, cx, top - 60, 'REAL FACT' if title.startswith('TRUE STORY') else 'SURVIVAL TIP', 46, WHITE)
         c.ctext(d, cx, top + 50, title, 56 * k * min(1, 860 / max(1, c.ctw(title, 56))), RED if bad else (30, 120, 70))
         for j, l in enumerate(lines):
             kk = min(1, pop(u, 0.3 + j * 0.35, 0.25))
