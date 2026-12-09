@@ -7,7 +7,7 @@ from comic import P, pop, girl, guy, circ, rrect, line, ctext, starburst, wall_c
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE, LEAD_IN, TAIL = HERE + '/voice/full.wav', 0.3, 2.4  # tail: the FOLLOW card
-PART, HOOK, END_CARD, END_Y = 2, ["HE WASN'T WATCHING", 'ME...'], 'FOLLOW FOR PART 3', 1040
+PART, HOOK, END_CARD, END_Y = 2, ["HE WASN'T WATCHING", 'ME...'], 'FOLLOW FOR PART 3', 440  # card up high, clear of the figure
 SCENES = [
     [('determined', 'So my neighbor was staring at my house at 2 A.M.'), ('determined', "I'd had enough.")],
     [('dramatic', 'I marched over and pounded on his door.')],
@@ -16,7 +16,7 @@ SCENES = [
     [('confused', 'Every night at 2 A.M.,'), ('confused', 'a tall figure in a long coat and a hat'), ('confused', 'climbs up to my balcony and squeezes into my attic vent.')],
     [('gasps', "He wasn't watching me."), ('gasps', 'He was watching my attic.')],
     [('dramatic whisper', 'That night I went up with a flashlight.')],
-    [('dramatic whisper', 'Two eyes looked back at me.'), ('dramatic whisper', 'Then two more.'), ('dramatic whisper', 'Then two more.')],
+    [('dramatic whisper', 'Behind a beam stood a tall figure'), ('dramatic whisper', 'in a trench coat and a fedora,'), ('creeped out', 'with its back to me.')],
 ]
 ONE, TOP, BOT = (26, 60, 1054, 1860), (26, 60, 1054, 1000), (26, 1026, 1054, 1860)
 DOOR = (410, 100, 930, 1180)  # his door slab in his_door_night.png (1080x1920 space)
@@ -53,7 +53,7 @@ def pops(i, T):
     g = T['segs']
     return [lambda: [g[1]['t0']], lambda: [g[0]['words'][4][0], g[0]['words'][7][0]], lambda: [g[0]['words'][1][0], g[1]['t0']],
             lambda: [g[0]['words'][1][0]], lambda: [g[1]['words'][1][0]], lambda: [g[0]['t0'], g[1]['words'][4][0]],
-            lambda: [g[0]['words'][6][0]], lambda: [g[0]['t0'], g[1]['words'][1][0], g[2]['words'][1][0], g[-1]['t1'] + 0.35]][i]()
+            lambda: [g[0]['words'][6][0]], lambda: [g[0]['words'][6][0], g[1]['words'][6][0], g[2]['words'][2][0], g[-1]['t1'] + 0.35]][i]()
 
 
 # ---------- his window (same drawing as part 1: lit, his silhouette staring) ----------
@@ -265,17 +265,40 @@ def scene(d, i, t, T):
         p = girl(d, 230, 1660, s=1.15, la=-20, ra=100, look=1, face=f, t=t, pj=True)
         torch(d, p['rh'])
         if on: starburst(d, 820, 1420, min(1, pop(t, pp[0])) * 0.7, 'CLICK!')
-    else:
+    else:  # the torch finds a tall figure behind a roof beam, its back to her. Cut before it turns.
         hx, hy = HAND
-        beam(d, (hx + 40, hy), (540, 760), 190)
-        for j, ey in enumerate((820, 690, 560)):  # pair by pair, each higher than the last
-            k = min(1, pop(t, pp[j], 0.25))
-            if k <= 0.05 or (t * 1.7 + j) % 3.1 < 0.12: continue
-            for sx in (-36, 36):
-                d.ellipse([P(540 + sx - 22 * k), P(ey - 16 * k), P(540 + sx + 22 * k), P(ey + 16 * k)], fill=(250, 240, 150))
-                circ(d, 540 + sx + 4, ey, 7 * k, fill=INK, outline=None, w=0)
+        k = min(1, max(0, (t - pp[0] + 0.6) / 0.6))  # the beam swings across and lands on it
+        tgt = (560 + 120 * k, 1250)
+        beam(d, (hx + 40, hy), tgt, 300)
+        if k > 0.3: back_figure(d, 690, 1560, 4.2, t, a=min(1, (k - 0.3) / 0.4), tense=t > pp[2])
+        post(d, 600, 70, 1860)  # the roof beam in front of its left side
         p = girl(d, 230, 1660, s=1.15, la=-20, ra=100, look=1, face=f, t=t, pj=True)
         torch(d, p['rh'])
+
+def post(d, x, y0, y1, w=74):
+    """An old wooden roof beam, standing upright."""
+    rrect(d, x - w / 2, y0, x + w / 2, y1, r=4, fill=(104, 72, 44), w=8)
+    for gx, gy0, gy1 in ((-14, 0.1, 0.5), (10, 0.3, 0.8), (-4, 0.55, 0.95)):
+        line(d, [(x + gx, y0 + (y1 - y0) * gy0), (x + gx + 4, y0 + (y1 - y0) * gy1)], 4, (74, 50, 30))
+
+COAT, COAT_D, FEDORA, BAND = (178, 140, 92), (140, 106, 66), (82, 60, 44), (40, 30, 26)
+def back_figure(d, x, y, s, t, a=1.0, tense=False):
+    """The intruder from behind, in torchlight: a tall, lumpy trench coat (belted, collar up) and a fedora. No face: it faces away."""
+    def q(px, py): return (x + px * s, y + py * s)
+    def col(c_): return c_ + (int(255 * a),)
+    br = math.sin(t * 2.4) * 1.4  # breathing: the lumps under the coat shift a little
+    jit = math.sin(t * 40) * 0.8 if tense else 0  # it goes very still... then twitches
+    for lx in (-9, 9): line(d, [q(lx, -16), q(lx, 0)], 6 * s, col(INK))  # trouser legs
+    coat = [(-17, -94), (-23 - br, -76), (-18, -64), (-26 + br, -46), (-21, -30), (-27, -12), (-22, -10),
+            (22, -10), (27, -12), (22, -30), (28 - br, -48), (19, -64), (24 + br, -78), (17, -94)]
+    c.poly(d, [q(px + jit, py) for px, py in coat], col(COAT), 5)
+    line(d, [q(0 + jit, -92), q(0 + jit, -12)], 2.5 * s, col(COAT_D))  # back seam and vent
+    line(d, [q(-24 + jit, -52), q(24 + jit, -52)], 5 * s, col(COAT_D))  # belt
+    for sx in (-1, 1): c.poly(d, [q(sx * 17 + jit, -94), q(sx * 13 + jit, -112), q(sx * 3 + jit, -98)], col(COAT), 4)  # collar up
+    d.ellipse([P(q(-25 + jit, -114)[0]), P(q(0, -118)[1]), P(q(25 + jit, -114)[0]), P(q(0, -108)[1])], fill=col(FEDORA), outline=col(INK), width=P(4))  # brim
+    crown = [(-14, -114), (-13, -128), (-5, -133), (0, -130), (5, -133), (13, -128), (14, -114)]  # pinched fedora crown
+    c.poly(d, [q(px + jit, py) for px, py in crown], col(FEDORA), 4)
+    line(d, [q(-14 + jit, -117), q(14 + jit, -117)], 3 * s, col(BAND))  # hat band
 
 if __name__ == '__main__':
     c.main(sys.modules[__name__], [(0, .05), (0, .8), (1, .3), (1, .9), (2, .4), (2, .9), (3, .9), (4, .5), (4, .95), (5, .9), (6, .9), (7, .5), (7, .99)])
