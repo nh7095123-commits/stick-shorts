@@ -157,7 +157,7 @@ def pic_layer(kind, u, dur, t):
     s = 0.5 * sc / (W / src.width)  # people grow with the zoom
     shiver = math.sin(t * 40) * 2.5
     if kind == 'blizzard':
-        walk = min(1, u / 6.5); sw = math.sin(t * 9) * 16
+        walk = min(1, u / 6.5); sw = math.sin(t * 9) * 16 if walk < 1 else 0  # legs stop when she does
         cast(d, YOU, *M(300 + 520 * walk, 760), s=s, la=-25 - sw, ra=25 + sw, ll=-6 + sw, rl=6 - sw, look=1, face='worried', t=t)
     elif kind == 'oven':
         reach = min(1, u / 1.5)
