@@ -13,15 +13,16 @@ SCENES = [
     [('dramatic', 'I marched over and pounded on his door.')],
     [('dramatic', 'He opened it, looked at me, and said:'), ('serious, low voice', '"Finally. You need to see this."')],
     [('confused', 'He turned his laptop around.')],
-    [('confused', 'Every night at 2 A.M.,'), ('confused', 'a tall figure in a long coat and a hat'), ('confused', 'climbs up my drainpipe and into my attic.')],
-    [('gasps', "He wasn't watching me."), ('gasps', 'He was watching my roof.')],
+    [('confused', 'Every night at 2 A.M.,'), ('confused', 'a tall figure in a long coat and a hat'), ('confused', 'climbs the side of my house and slips in through my attic balcony door.')],
+    [('gasps', "He wasn't watching me."), ('gasps', 'He was watching my balcony.')],
     [('dramatic whisper', 'That night I went up with a flashlight.')],
     [('dramatic whisper', 'Two eyes looked back at me.'), ('dramatic whisper', 'Then two more.'), ('dramatic whisper', 'Then two more.')],
 ]
 ONE, TOP, BOT = (26, 60, 1054, 1860), (26, 60, 1054, 1000), (26, 1026, 1054, 1860)
 DOOR = (410, 100, 930, 1180)  # his door slab in his_door_night.png (1080x1920 space)
 GLASS = [(575, 357), (957, 315), (957, 649), (575, 674)]  # his upstairs window in neighbor_night.png
-PIPE_X, EAVE_Y, VENT = 498, 705, (300, 590)  # her drainpipe, eave and attic vent in street.png
+BAL_DOOR, BAL_Y, BAL_X, WALL_X = (270, 530, 330, 655), 655, (208, 440), 428  # her attic balcony door, balcony floor, balcony ends, wall he climbs (street.png)
+VENT = ((BAL_DOOR[0] + BAL_DOOR[2]) / 2, (BAL_DOOR[1] + BAL_DOOR[3]) / 2)  # what the red circle marks
 NIGHT = (0, 0, 25, 120)
 HAND = (403, 1354)  # girl(230, 1660, s=1.15, ra=100)'s right hand
 
@@ -89,10 +90,16 @@ def footage(crop, w, h):
         b = ImageOps.autocontrast(b, cutoff=2).point(lambda v: int(30 + v * 0.75)).resize((P(w), P(h)), Image.BILINEAR)
         dr = ImageDraw.Draw(b); sx = P(w) / (crop[2] - crop[0])
         def m(x, y): return ((x - crop[0]) * sx, (y - crop[1]) * sx)
-        dr.line([m(PIPE_X, EAVE_Y - 4), m(PIPE_X, crop[3])], fill=150, width=max(2, int(7 * sx)))  # her drainpipe
-        dr.line([m(PIPE_X - 70, EAVE_Y), m(PIPE_X + 8, EAVE_Y)], fill=150, width=max(2, int(8 * sx)))  # gutter
-        vx, vy = m(*VENT); r = 24 * sx
-        dr.ellipse([vx - r, vy - r, vx + r, vy + r], fill=20, outline=120, width=max(2, int(5 * sx)))  # attic vent, open
+        W_ = max(2, int(5 * sx))
+        (dx0, dy0), (dx1, dy1) = m(BAL_DOOR[0], BAL_DOOR[1]), m(BAL_DOOR[2], BAL_DOOR[3])
+        dr.rectangle([dx0 - 6 * sx, dy0 - 6 * sx, dx1 + 6 * sx, dy1], fill=95)  # door frame
+        dr.rectangle([dx0, dy0, dx1, dy1], fill=18)  # left ajar: dark inside
+        dr.polygon([(dx0, dy0), (dx0 + (dx1 - dx0) * 0.38, dy0 + 10 * sx), (dx0 + (dx1 - dx0) * 0.38, dy1 - 4 * sx), (dx0, dy1)], fill=120, outline=60)  # the open door
+        (bx0, by), (bx1, _) = m(BAL_X[0], BAL_Y), m(BAL_X[1], BAL_Y)
+        dr.rectangle([bx0, by, bx1, by + 12 * sx], fill=110, outline=60, width=W_)  # balcony floor
+        dr.line([(bx0, by - 36 * sx), (bx1, by - 36 * sx)], fill=150, width=W_)  # railing
+        for k in range(int((bx1 - bx0) / (16 * sx)) + 1):
+            x_ = bx0 + k * 16 * sx; dr.line([(x_, by - 36 * sx), (x_, by)], fill=140, width=max(1, int(3 * sx)))
         rnd = random.Random(4); out = []
         for k in range(3):
             n = Image.effect_noise(b.size, 40).point(lambda v: v - 128 + 128)
@@ -110,12 +117,22 @@ def paste_footage(d, box, crop, t, hold=False):
     s = (x1 - x0) / (crop[2] - crop[0])
     return lambda x, y: (x0 + (x - crop[0]) * s, y0 + (y - crop[1]) * s), s
 
-def figure(d, x, y, s, t, a=1.0):
-    """The intruder on camera: a tall, lumpy shape in a long coat, collar up, hat low, no face. (x, y) = feet."""
+def figure(d, x, y, s, t, a=1.0, climb=None):
+    """The intruder on camera: a tall, lumpy shape in a long coat, collar up, hat low, no face. (x, y) = feet.
+    climb: None standing; else 0..1 through one reach, seen from behind on the wall, arms and knees taking turns."""
     if a <= 0.02: return
-    col = (18, 18, 20, int(245 * a)); wob = math.sin(t * 7) * 4 * s
+    col = (18, 18, 20, int(245 * a)); wob = math.sin(t * 7) * 4 * s if climb is None else 0
     def q(px, py): return (x + px * s + wob * (-py / 110), y + py * s)
-    for lx in (-9, 9): line(d, [q(lx, -14), q(lx, 0)], 6 * s, col)
+    if climb is None:
+        for lx in (-9, 9): line(d, [q(lx, -14), q(lx, 0)], 6 * s, col)
+    else:
+        sw = math.sin(climb * 2 * math.pi)
+        for lx, k in ((-9, sw), (9, -sw)):  # legs: one knee up, one pushing down
+            knee = q(lx * 1.6, -14 - 12 * max(0, k)); foot = q(lx * 1.2, -2 - 26 * max(0, k))
+            line(d, [q(lx, -20), knee, foot], 6 * s, col)
+        for sx_, k in ((-1, sw), (1, -sw)):  # arms: one reaching high, the other gripping lower
+            sh = q(sx_ * 17, -90); el = q(sx_ * 30, -112 - 14 * max(0, k)); hd = q(sx_ * 24, -140 - 26 * max(0, k))
+            line(d, [sh, el, hd], 6 * s, col); circ(d, hd[0], hd[1], 4.5 * s, fill=col, outline=None, w=0)
     coat = [(-16, -92), (-22, -74), (-17, -62), (-25, -44), (-20, -30), (-26, -12),  # bumpy sides: odd lumps under the coat
             (26, -12), (21, -30), (27, -46), (18, -62), (23, -76), (16, -92)]
     c.poly(d, [q(*p) for p in coat], col, outline=None)
@@ -191,12 +208,18 @@ def scene(d, i, t, T):
         def show(Mf, s):
             if t < pp[0]: return
             climb = min(1, max(0, (t - g2['t0']) / (g2['t1'] - g2['t0'])))
-            if climb < 0.6:  # up the pipe
-                u = climb / 0.6; x, y = PIPE_X + 18, 905 - (905 - EAVE_Y) * u
-            else:  # along the eave to the open vent
-                u = (climb - 0.6) / 0.4; x, y = PIPE_X + 18 + (VENT[0] - PIPE_X - 18) * u, EAVE_Y + (VENT[1] + 30 - EAVE_Y) * u
-            a = min(1, (t - pp[0]) / 0.3) * (1 - max(0, (climb - 0.9) / 0.1))
-            figure(d, *Mf(x, y), s * 1.15, t, a)
+            a = min(1, (t - pp[0]) / 0.3) * (1 - max(0, (climb - 0.92) / 0.08))
+            if climb < 0.6:  # scaling the wall hand over hand: 5 pulls, each a burst then a pause
+                steps = 5; k = climb / 0.6 * steps; j = int(min(k, steps - 1e-6)); f_ = k - j
+                u = (j + (1 - math.cos(math.pi * min(1, f_ * 1.6))) / 2) / steps
+                figure(d, *Mf(WALL_X, 905 - (905 - (BAL_Y + 92)) * u), s * 0.9, t, a, climb=f_)
+            elif climb < 0.74:  # over the railing onto the balcony
+                u = (climb - 0.6) / 0.14
+                x, y = WALL_X - 24 * u, BAL_Y + 92 * (1 - u) - 30 * math.sin(math.pi * u)  # one leg over the rail, then down onto the floor
+                figure(d, *Mf(x, y), s * 0.9, t, a, climb=0.25 if u < 0.6 else None)
+            else:  # across to the door, in
+                u = (climb - 0.74) / 0.26
+                figure(d, *Mf(WALL_X - 20 - (WALL_X - 20 - VENT[0]) * min(1, u * 1.15), BAL_Y), s * 0.9, t, a)
         girl(d, 540, 1720, s=1.0, la=-30, ra=30, look=0, face=f, t=t, pj=True)
         laptop(d, 540, 900, 820, 520, 1, t, (20, 430, 700, 860), show)
     elif i == 5:
