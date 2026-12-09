@@ -15,7 +15,7 @@ SC = [
     (0.0, 0, 'THE OUTBREAK', []),
     (8.4, 1, 'DAY 1', [(10.0, 'VENDING MACHINE WALL', .50, .30)]),
     (15.0, 2, 'DAY 5', [(17.3, 'KIDDIE POOL FARM', .45, .70), (19.7, 'RAIN CATCHERS', .13, .40)]),
-    (23.2, 3, 'DAY 12', [(25.2, 'SOLAR + CAR BATTERIES', .16, .52), (29.7, 'CART WALL', .80, .38)]),
+    (23.2, 3, 'DAY 12', [(25.2, 'SOLAR + CAR BATTERIES', .16, .38), (29.7, 'CART WALL', .80, .38)]),
     (31.8, 4, 'DAY 30', [(34.2, 'ROPE LADDER', .86, .60), (36.2, 'FOOD COURT KITCHEN', .17, .48), (38.4, 'ROPE BRIDGE', .55, .28)]),
     (41.4, 5, 'DAY 60', [(42.5, 'SPIKED CART WALL', .22, .66), (44.1, 'LOOKOUT', .47, .10), (45.7, 'ROOF GARDEN', .80, .30), (46.5, 'SOLAR', .27, .36)]),
     (49.4, 6, 'DAY 100', []),
@@ -55,7 +55,6 @@ def label(fr, d, s, x, y, box, k):
     d.text((px, py), s, font=f, fill='black', anchor='mm')
 
 def caption(d, t):
-    if t > 59.5: return
     cur = [w for w in words if w[1] <= t + .05]
     if not cur: return
     i = len(cur) - 1
@@ -66,6 +65,8 @@ def caption(d, t):
     f = font(84); y = 1440
     s = [re.sub(r'[,]', '', w[0]).upper() for w in chunk]
     total = sum(d.textlength(x, font=f) for x in s) + 24 * (len(s) - 1)
+    if total > 1000:
+        f = font(int(84 * 1000 / total)); total = sum(d.textlength(x, font=f) for x in s) + 24 * (len(s) - 1)
     x = W / 2 - total / 2
     for w, txt in zip(chunk, s):
         col = YEL if w is big else 'white'
@@ -90,16 +91,17 @@ def frame(t):
     d.text((W / 2, 420), day, font=f, fill='white', anchor='mm')
     if t >= 56.3:  # the leaflet
         k2 = ease((t - 56.3) / .35)
-        lw, lh = int(760 * k2) or 1, int(520 * k2) or 1
-        sheet = Image.new('RGB', (760, 520), (250, 246, 232)); sd = ImageDraw.Draw(sheet)
+        lw, lh = int(684 * k2) or 1, int(468 * k2) or 1
+        sheet = Image.new('RGBA', (760, 520), (250, 246, 232, 255)); sd = ImageDraw.Draw(sheet)
         sd.rectangle((0, 0, 759, 519), outline='black', width=8)
         sd.text((380, 110), 'ATTENTION SURVIVORS', font=font(52), fill=RED, anchor='mm')
         sd.text((380, 240), 'THE OUTBREAK', font=font(70), fill='black', anchor='mm')
         sd.text((380, 330), 'IS OVER', font=font(70), fill='black', anchor='mm')
         sd.text((380, 440), 'SINCE: DAY 40', font=font(48), fill=(60, 60, 60), anchor='mm')
-        sheet = sheet.resize((lw, lh)).rotate(-4, expand=True, fillcolor=None)
-        fr.paste(sheet, (int(W / 2 - sheet.width / 2), int(PY + PH / 2 - sheet.height / 2)))
-    if t >= 59.5:
+        sheet = sheet.resize((lw, lh)).rotate(-4, expand=True, resample=Image.BICUBIC)
+        fr.paste(sheet, (int(W / 2 - sheet.width / 2), int(1590 - sheet.height / 2)), sheet)
+    if 56.3 <= t < 59.5: pass
+    elif t >= 59.5:
         k3 = ease((t - 59.5) / .3)
         stroke_text(d, (W / 2, 1450), 'WOULD YOU HAVE', font(int(80 * k3) or 1), 'white', 9)
         stroke_text(d, (W / 2, 1550), 'LEFT SOONER?', font(int(92 * k3) or 1), YEL, 10)
