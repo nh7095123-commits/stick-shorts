@@ -31,5 +31,14 @@
       "#raccoon"
     ]
   },
-  "note": "Narration says 'earbuds' where the story file says 'AirPods' (runbook: no brands)."
+  "note": "Narration says 'earbuds' where the story file says 'AirPods' (runbook: no brands).",
+  "metricool": {
+    "id": 460788852,
+    "uuid": "4205316589597245811",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=4205316589597245811",
+    "post_time": "2026-12-09T14:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
+  }
 }
