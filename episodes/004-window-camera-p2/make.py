@@ -13,16 +13,17 @@ SCENES = [
     [('dramatic', 'I marched over and pounded on his door.')],
     [('dramatic', 'He opened it, looked at me, and said:'), ('serious, low voice', '"Finally. You need to see this."')],
     [('confused', 'He turned his laptop around.')],
-    [('confused', 'Every night at 2 A.M.,'), ('confused', 'a tall figure in a long coat and a hat'), ('confused', 'climbs the side of my house and slips in through my attic balcony door.')],
-    [('gasps', "He wasn't watching me."), ('gasps', 'He was watching my balcony.')],
+    [('confused', 'Every night at 2 A.M.,'), ('confused', 'a tall figure in a long coat and a hat'), ('confused', 'climbs up to my balcony and squeezes into my attic vent.')],
+    [('gasps', "He wasn't watching me."), ('gasps', 'He was watching my attic.')],
     [('dramatic whisper', 'That night I went up with a flashlight.')],
     [('dramatic whisper', 'Two eyes looked back at me.'), ('dramatic whisper', 'Then two more.'), ('dramatic whisper', 'Then two more.')],
 ]
 ONE, TOP, BOT = (26, 60, 1054, 1860), (26, 60, 1054, 1000), (26, 1026, 1054, 1860)
 DOOR = (410, 100, 930, 1180)  # his door slab in his_door_night.png (1080x1920 space)
 GLASS = [(575, 357), (957, 315), (957, 649), (575, 674)]  # his upstairs window in neighbor_night.png
-BAL_DOOR, BAL_Y, BAL_X, WALL_X = (270, 530, 330, 655), 655, (208, 440), 428  # her attic balcony door, balcony floor, balcony ends, wall he climbs (street.png)
-VENT = ((BAL_DOOR[0] + BAL_DOOR[2]) / 2, (BAL_DOOR[1] + BAL_DOOR[3]) / 2)  # what the red circle marks
+BAL_Y, BAL_X, WALL_X = 655, (205, 412), 402  # her balcony floor, balcony ends, the wall he climbs (street.png)
+VENT_BOX = (276, 548, 324, 590)  # her attic vent, just above the balcony; its louvred cover hangs from the top and swings
+VENT = ((VENT_BOX[0] + VENT_BOX[2]) / 2, (VENT_BOX[1] + VENT_BOX[3]) / 2)  # what the red circle marks
 NIGHT = (0, 0, 25, 120)
 HAND = (403, 1354)  # girl(230, 1660, s=1.15, ra=100)'s right hand
 
@@ -91,10 +92,6 @@ def footage(crop, w, h):
         dr = ImageDraw.Draw(b); sx = P(w) / (crop[2] - crop[0])
         def m(x, y): return ((x - crop[0]) * sx, (y - crop[1]) * sx)
         W_ = max(2, int(5 * sx))
-        (dx0, dy0), (dx1, dy1) = m(BAL_DOOR[0], BAL_DOOR[1]), m(BAL_DOOR[2], BAL_DOOR[3])
-        dr.rectangle([dx0 - 6 * sx, dy0 - 6 * sx, dx1 + 6 * sx, dy1], fill=95)  # door frame
-        dr.rectangle([dx0, dy0, dx1, dy1], fill=18)  # left ajar: dark inside
-        dr.polygon([(dx0, dy0), (dx0 + (dx1 - dx0) * 0.38, dy0 + 10 * sx), (dx0 + (dx1 - dx0) * 0.38, dy1 - 4 * sx), (dx0, dy1)], fill=120, outline=60)  # the open door
         (bx0, by), (bx1, _) = m(BAL_X[0], BAL_Y), m(BAL_X[1], BAL_Y)
         dr.rectangle([bx0, by, bx1, by + 12 * sx], fill=110, outline=60, width=W_)  # balcony floor
         dr.line([(bx0, by - 36 * sx), (bx1, by - 36 * sx)], fill=150, width=W_)  # railing
@@ -116,6 +113,18 @@ def paste_footage(d, box, crop, t, hold=False):
     d._image.alpha_composite(im, (P(x0), P(y0)))
     s = (x1 - x0) / (crop[2] - crop[0])
     return lambda x, y: (x0 + (x - crop[0]) * s, y0 + (y - crop[1]) * s), s
+
+def vent(d, Mf, s, k):
+    """Her attic vent in camera grey. k = how far the cover has swung out (0 shut, 1 wide); it is never propped open."""
+    (x0, y0), (x1, y1) = Mf(VENT_BOX[0], VENT_BOX[1]), Mf(VENT_BOX[2], VENT_BOX[3])
+    rrect(d, x0 - 5 * s, y0 - 5 * s, x1 + 5 * s, y1 + 5 * s, r=2, fill=(92, 92, 92), outline=(50, 50, 50), w=3 * s)  # frame
+    d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(14, 14, 14))  # the dark hole behind the cover
+    h = (y1 - y0) * math.cos(k * math.radians(80)); lift = (y1 - y0) * math.sin(k * math.radians(80)) * 0.35
+    cy0, cy1 = y0 - lift, y0 - lift + h  # hinged at the top: swinging out, it foreshortens and rises toward us
+    if cy1 - cy0 > 1:
+        d.rectangle([P(x0 - 2 * s), P(cy0), P(x1 + 2 * s), P(cy1)], fill=(150, 150, 150), outline=(60, 60, 60), width=P(2 * s))
+        for j in range(1, 5):  # louvres
+            yy = cy0 + (cy1 - cy0) * j / 5; d.line([(P(x0 + 3 * s), P(yy)), (P(x1 - 3 * s), P(yy))], fill=(90, 90, 90), width=P(2 * s))
 
 def figure(d, x, y, s, t, a=1.0, climb=None):
     """The intruder on camera: a tall, lumpy shape in a long coat, collar up, hat low, no face. (x, y) = feet.
@@ -141,7 +150,7 @@ def figure(d, x, y, s, t, a=1.0, climb=None):
     d.ellipse([P(q(-24, -112)[0]), P(q(0, -116)[1]), P(q(24, -112)[0]), P(q(0, -106)[1])], fill=col)  # brim
     rrect(d, *q(-13, -132), *q(13, -110), r=4 * s, fill=col, outline=None, w=0)  # crown
 
-def laptop(d, cx, cy, sw, sh, k, t, crop, show=lambda M, s: None):
+def laptop(d, cx, cy, sw, sh, k, t, crop, show=lambda M, s, dd: None):
     """His laptop seen from the front. k<0: we see the back of the lid; k>0: the screen. |k| squashes it while it turns."""
     a = abs(k); w = sw * max(a, 0.02)
     by = cy + sh / 2 + 22
@@ -155,8 +164,12 @@ def laptop(d, cx, cy, sw, sh, k, t, crop, show=lambda M, s: None):
         circ(d, cx, cy, 40 * a, fill=(190, 194, 204), outline=None, w=0)
         return
     if a > 0.97:
-        M, s = paste_footage(d, (cx - sw / 2, cy - sh / 2, cx + sw / 2, cy + sh / 2), crop, t)
-        show(M, s)
+        box = (cx - sw / 2, cy - sh / 2, cx + sw / 2, cy + sh / 2)
+        M, s = paste_footage(d, box, crop, t)
+        lay = Image.new('RGBA', d._image.size, (0, 0, 0, 0))
+        show(M, s, ImageDraw.Draw(lay))  # drawn on its own layer, then cut to the screen: nothing hangs off the laptop
+        mask = Image.new('L', lay.size, 0); ImageDraw.Draw(mask).rectangle([P(v) for v in box], fill=255)
+        lay.putalpha(ImageChops.multiply(lay.getchannel('A'), mask)); d._image.alpha_composite(lay)
         rec(d, cx - sw / 2 + 30, cy - sh / 2 + 34, t, start=(2, 0, 3))
     else:
         rrect(d, cx - w / 2, cy - sh / 2, cx + w / 2, cy + sh / 2, r=4, fill=(70, 70, 76), outline=None, w=0)
@@ -205,26 +218,34 @@ def scene(d, i, t, T):
         if turn >= 1: starburst(d, 860, 1420, min(1, pop(t, pp[0] + 0.7)) * 0.7, '?!', YEL)
     elif i == 4:
         g1, g2 = g[1], g[2]
-        def show(Mf, s):
-            if t < pp[0]: return
-            climb = min(1, max(0, (t - g2['t0']) / (g2['t1'] - g2['t0'])))
-            a = min(1, (t - pp[0]) / 0.3) * (1 - max(0, (climb - 0.92) / 0.08))
-            if climb < 0.6:  # scaling the wall hand over hand: 5 pulls, each a burst then a pause
-                steps = 5; k = climb / 0.6 * steps; j = int(min(k, steps - 1e-6)); f_ = k - j
+        def show(Mf, s, dd):
+            climb = min(1, max(0, (t - g2['t0']) / (g2['t1'] - g2['t0']))) if t >= g2['t0'] else 0
+            # the vent cover: shut, swings out as he reaches it, then falls shut behind him (with a small bounce)
+            vk = 0 if climb < 0.8 else min(1, (climb - 0.8) / 0.04) if climb < 0.95 else max(0, 1 - (climb - 0.95) / 0.04) if climb < 0.99 else 0
+            if t > g2['t1']: vk = max(0, 0.18 * math.sin((t - g2['t1']) * 14) * math.exp(-(t - g2['t1']) * 4))
+            vent(dd, Mf, s, vk)
+            if t < pp[0] or climb >= 0.95: return
+            a = min(1, (t - pp[0]) / 0.3)
+            fs = s * 0.7
+            if climb < 0.55:  # scaling the wall hand over hand: 5 pulls, each a burst then a pause
+                steps = 5; k = climb / 0.55 * steps; j = int(min(k, steps - 1e-6)); f_ = k - j
                 u = (j + (1 - math.cos(math.pi * min(1, f_ * 1.6))) / 2) / steps
-                figure(d, *Mf(WALL_X, 905 - (905 - (BAL_Y + 92)) * u), s * 0.9, t, a, climb=f_)
-            elif climb < 0.74:  # over the railing onto the balcony
-                u = (climb - 0.6) / 0.14
-                x, y = WALL_X - 24 * u, BAL_Y + 92 * (1 - u) - 30 * math.sin(math.pi * u)  # one leg over the rail, then down onto the floor
-                figure(d, *Mf(x, y), s * 0.9, t, a, climb=0.25 if u < 0.6 else None)
-            else:  # across to the door, in
-                u = (climb - 0.74) / 0.26
-                figure(d, *Mf(WALL_X - 20 - (WALL_X - 20 - VENT[0]) * min(1, u * 1.15), BAL_Y), s * 0.9, t, a)
+                figure(dd, *Mf(WALL_X, 850 - (850 - (BAL_Y + 70)) * u), fs, t, a, climb=f_)
+            elif climb < 0.7:  # one leg over the rail, then down onto the balcony
+                u = (climb - 0.55) / 0.15
+                figure(dd, *Mf(WALL_X - 24 * u, BAL_Y + 70 * (1 - u) - 24 * math.sin(math.pi * u)), fs, t, a, climb=0.25 if u < 0.6 else None)
+            elif climb < 0.8:  # across the balcony to stand under the vent
+                u = (climb - 0.7) / 0.1
+                figure(dd, *Mf(WALL_X - 24 - (WALL_X - 24 - VENT[0]) * u, BAL_Y), fs, t, a)
+            else:  # reaches up and squeezes in: rises and vanishes into the hole
+                u = (climb - 0.8) / 0.15
+                figure(dd, *Mf(VENT[0], BAL_Y - 50 * u), fs, t, a * (1 - u), climb=u * 3 % 1)
         girl(d, 540, 1720, s=1.0, la=-30, ra=30, look=0, face=f, t=t, pj=True)
         laptop(d, 540, 900, 820, 520, 1, t, (20, 430, 700, 860), show)
     elif i == 5:
         Mf, s = paste_footage(d, (26, 60, 1054, 1000), (90, 380, 590, 837), t, hold=True)
         rec(d, 70, 330, t, start=(2, 0, 3))
+        vent(d, Mf, s, 0)
         vx, vy = Mf(*VENT)
         k = min(1, pop(t, pp[1], 0.35))
         if k > 0.05:
