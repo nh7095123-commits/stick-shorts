@@ -106,7 +106,7 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
   `ffmpeg -ss <t> -i short.mp4 -frames:v 1 out/qa_<t>.png`. Look at each one at full size with the Read tool, not only the contact sheet.
 - Go through this list on every frame, and fix anything that fails before scheduling:
   1. Faces: every character's face is fully visible. Beams, glows, cones, captions, starbursts and props never cross a face; they go behind characters.
-  2. Fit: anything placed in a window, door, screen or frame sits inside it, follows its angle, and doesn't hang off an edge. Curtains, glass and
+  2. Fit: anything placed in a window, door, screen or frame sits inside it (footage on a screen is cut to the screen's edges), follows its angle, and doesn't hang off an edge. Curtains, glass and
      silhouettes match the opening in both states (lights off and on).
   3. Shapes: people, even in silhouette or far away, are drawn as our characters (`girl()`, `guy()`), not blobs, boxes or bells.
   4. Clues: nothing gives away a later twist by accident (a hat, tail or mask before its reveal).
