@@ -9,7 +9,7 @@ font = lambda s: ImageFont.truetype(F, s)
 YEL, RED = (255, 214, 0), (230, 40, 40)
 FIX = {'Kitty': 'Kiddie', 'Marques': 'Marcus', 'wire': 'wires', 'weld': 'welds'}
 words = [[FIX.get(w, w), a, b] for w, a, b in json.load(open('words.json'))]
-END = 64.0
+END = 62.96
 # (start, image, day badge, [(t, label, x, y)])  x,y = 0..1 in the image
 SC = [
     (0.0, 0, 'THE OUTBREAK', []),
