@@ -52,10 +52,12 @@ def banner():
     im.reduce(S).save(os.path.join(HERE, 'banner.png'))
 
 def avatar():
+    """Two of the cast, shocked by a twist, under a big '?!': reads at thumbnail size, no small text."""
     W = 800
-    im, d = burst_bg(W, W, 400, 330, col=RED, ray=(236, 92, 82))
-    girl(d, 400, 1160, s=2.6, la=-20, ra=20, face='o', look=0, t=1.0)  # her shocked face fills the circle
-    starburst(d, 610, 190, 0.75, '?!')
+    im, d = burst_bg(W, W, 400, 360, col=RED, ray=(236, 92, 82))
+    c.cast(d, 'hale', 540, 1170, s=2.05, la=-20, ra=20, face='o', look=-1, t=1.0)
+    c.cast(d, 'mia', 270, 1150, s=2.05, la=-20, ra=20, face='o', look=1, t=1.0)
+    starburst(d, 405, 150, 1.05, '?!')
     im.reduce(S).save(os.path.join(HERE, 'avatar.png'))
 
 if __name__ == '__main__':
