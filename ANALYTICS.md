@@ -6,6 +6,8 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 0. **Paid boosts skew the numbers.** Episode 001 (Label Maker) had an $8 paid promotion at release (on TikTok, per the owner).
    Its 1.8k night-one views and likes are partly paid, so don't treat it as proof of what works organically.
    Compare organic videos with organic videos; mark any future promoted video here with the date, platform and amount.
+   - 2026-12-08: Label Maker full story cut (95 s, TikTok, posted 2:36pm ET) had a $12 paid promotion (per the owner).
+     Its 1,408 views and 48 new followers by 11pm are partly paid; don't read them as proof that full-story cuts win followers organically.
 1. Hook in the first second. TikTok retention curves: Label Maker lost 53% of viewers by second 1 and 64% by second 2;
    Lights War Pt 1 lost 16% by second 1 and 36% by second 2. Viewers who stay past ~5 s mostly stay to the middle.
    Every episode opens with a big HOOK card and motion from frame one. (Earlier note that Pt 1 "kept viewers 2 s" was an early, tiny sample.)
