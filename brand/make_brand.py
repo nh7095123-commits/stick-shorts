@@ -32,12 +32,13 @@ def title(d, x, y, size):
 def banner():
     W, H = 2560, 1440
     im, d = burst_bg(W, H, 1280, 720)
-    # everything that matters stays inside YouTube's 1546x423 safe area in the middle
-    girl(d, 640, 1000, s=1.25, la=-20, ra=150, face='o', look=1, t=1.0)
-    guy(d, 1920, 1000, s=1.25, la=-20, ra=20, face='smile', look=-1, t=1.0)
-    title(d, 1280, 640, 120)
-    ctext(d, 1280, 880, 'NEW STORY EVERY DAY', 46, WHITE, stroke=3, sc=INK)
-    starburst(d, 2060, 470, 0.9, '?!')
+    # the title sits in YouTube's 1546x423 safe area; the whole cast lines up under it (heads stay in the safe area on phones)
+    faces = ['o', 'big', 'smile', 'smug', 'smile', 'big', 'o', 'smile']
+    for k, n in enumerate(c.CAST):
+        x = 667 + k * 175
+        c.cast(d, n, x, 1010 + (k % 2) * 14, s=0.6, face=faces[k], look=1 if x < 1280 else -1, t=1.0 + k)
+    title(d, 1280, 588, 92)
+    starburst(d, 1720, 520, 0.62, '?!')
     im.reduce(S).save(os.path.join(HERE, 'banner.png'))
 
 def avatar():

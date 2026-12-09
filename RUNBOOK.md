@@ -73,6 +73,11 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   Download it with `get_screenshot` on the returned nodeId with `enableBase64Response: true, maxDimension: 1536` (curl to figma.com is blocked);
   the full 864x1536 PNG is saved under /tmp/claude-tool-results/; copy it to `assets/bg/<name>.png`. At most 3 new backgrounds a run.
   If Figma fails, reuse the closest existing background (a `tint` darkens it to night or evening).
+- **The cast (owner's request, 2026-12-09):** 8 ready-made characters in `CAST` (engine/comic.py), drawn with `c.cast(d, name, x, y, face=..., ...)`:
+  women `mia` (the default narrator), `zoe`, `priya`, `rose` (grandma); men `hale`, `marcus`, `dave`, `walt` (grandpa).
+  Pick per story so it feels fresh: don't use the same lead two stories running, and give every person in a story a different cast member.
+  The narrator matches the voice (female voice: one of the women; male voice: one of the men). Write the picks into the story file's cast
+  list and keep them for all 3 parts. Story 004 keeps Mia and Hale.
 - Keep the cast's look and the settings the same across the 3 parts. Draw new moments for each part: poses, props, close-ups.
 - The narrator's face follows the voice: `face(T, t)` gives the face for the segment being spoken. Don't override it with a cheerful face
   on a worried line.

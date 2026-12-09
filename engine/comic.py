@@ -231,22 +231,43 @@ def _end(p, a, l):
 
 HAIR, SKIRT, TOP = (88, 52, 36), (40, 60, 140), BLUE
 PJ, PJ_DOT = (184, 168, 226), (250, 246, 255)  # lavender pyjamas with white dots
-def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='smile', look=0, t=0, pj=False):
-    """The female narrator: long brown hair, bangs, pink clip, three lash flicks, pearl necklace, fitted top, flared navy skirt. No bust.
-    pj=True: at home at night, in loose lavender pyjamas (top and long trousers), no necklace."""
+SKIN = WHITE  # the narrator and Mr. Hale; other cast members bring their own skin tone
+
+def glasses(d, hx, hy, s, look, col=INK):
+    ex = look * 12 * s
+    for sx in (-28, 28): circ(d, hx + sx * s + ex, hy + 2 * s, 19 * s, fill=None, outline=col, w=5 * s)
+    line(d, [(hx - 9 * s + ex, hy), (hx + 9 * s + ex, hy)], 4 * s, col)
+
+def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='smile', look=0, t=0, pj=False,
+         skin=SKIN, hair='long', hair_col=HAIR, clip=(240, 90, 140), bottom='skirt', bottom_col=SKIRT, pearls=True, specs=False):
+    """A woman. Defaults are the narrator: long brown hair, bangs, pink clip, three lash flicks, pearl necklace, fitted top, flared navy skirt.
+    No bust. pj=True: at home at night, in loose lavender pyjamas (top and long trousers), no necklace.
+    Cast options: hair 'long' | 'curly' (big curls) | 'ponytail' | 'bun'; bottom 'skirt' | 'pants'; specs = glasses; clip None = no clip."""
     leg, body, arm, hr, w = 118 * s, 150 * s, 118 * s, 84 * s, 11 * s
     hip = (x + lean * 0.3, y - leg); neck = (hip[0] + lean, hip[1] - body)
     hx, hy = neck[0] + lean * 0.4, neck[1] - hr * 0.8
     sway = math.sin(t * 3) * 6 * s
     d.ellipse([P(x - 70 * s), P(y - 12 * s), P(x + 70 * s), P(y + 14 * s)], fill=SH[0])
-    poly(d, [(hx - hr * 1.02, hy), (hx - hr + sway, hy + hr * 1.6), (hx + hr + sway, hy + hr * 1.6), (hx + hr * 1.02, hy)], HAIR, 8 * s)
+    if hair == 'long':
+        poly(d, [(hx - hr * 1.02, hy), (hx - hr + sway, hy + hr * 1.6), (hx + hr + sway, hy + hr * 1.6), (hx + hr * 1.02, hy)], hair_col, 8 * s)
+    elif hair == 'curly':  # a big round cloud of curls behind the head
+        for j in range(14):
+            a = math.radians(-200 + j * 17); r = hr * (1.08 + 0.1 * (j % 2))
+            circ(d, hx + r * math.cos(a), hy - hr * 0.1 + r * math.sin(a) * 0.95, hr * 0.42, fill=hair_col, w=6 * s)
+    elif hair == 'ponytail':  # swinging tail with a band, behind the head
+        tx = hx - hr * 0.95; ty = hy - hr * 0.35; sw2 = math.sin(t * 4) * 8 * s
+        d.ellipse([P(tx - hr * 0.55 + sw2), P(ty), P(tx + hr * 0.15 + sw2), P(ty + hr * 1.3)], fill=hair_col, outline=INK, width=P(7 * s))
+        circ(d, tx + 4 * s, ty + 6 * s, 11 * s, fill=(240, 90, 140) if clip else (230, 70, 60), w=5 * s)
+    elif hair == 'bun':
+        circ(d, hx, hy - hr * 1.12, hr * 0.42, fill=hair_col, w=7 * s)
     for sx, ang in ((-16, ll), (16, rl)):
         p0 = (hip[0] + sx * s, hip[1]); p1 = _end(p0, ang, leg)
-        if pj:  # pyjama trousers to the ankle, bare feet
-            line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, PJ)
+        if pj or bottom == 'pants':  # trousers to the ankle
+            line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, PJ if pj else bottom_col)
             line(d, [p1, (p1[0] + (14 if sx > 0 else -14) * s, p1[1])], w)
         else:
             line(d, [p0, p1, (p1[0] + (16 if sx > 0 else -16) * s, p1[1])], w)
+    waist = (neck[0] + (hip[0] - neck[0]) * 0.55, neck[1] + body * 0.55)
     if pj:
         top = [(neck[0] - 38 * s, neck[1] + 6 * s), (neck[0] + 38 * s, neck[1] + 6 * s), (hip[0] + 34 * s, hip[1] + 8 * s), (hip[0] - 34 * s, hip[1] + 8 * s)]
         poly(d, top, PJ, outline=None)
@@ -256,59 +277,125 @@ def girl(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=TOP, lean=0, face='sm
         line(d, top + [top[0]], w)
         line(d, [(neck[0] - 16 * s, neck[1] + 6 * s), (neck[0], neck[1] + 26 * s), (neck[0] + 16 * s, neck[1] + 6 * s)], 6 * s)  # collar
         line(d, [(neck[0], neck[1] + 26 * s), (hip[0], hip[1])], 4 * s)  # button line
-    waist = (neck[0] + (hip[0] - neck[0]) * 0.55, neck[1] + body * 0.55)
-    torso = [(neck[0] - 36 * s, neck[1] + 6 * s), (neck[0] + 36 * s, neck[1] + 6 * s), (waist[0] + 22 * s, waist[1]), (waist[0] - 22 * s, waist[1])]
-    for j in range(0 if pj else 7):  # pearl necklace
+    elif bottom == 'pants':  # a longer fitted top over trousers
+        top = [(neck[0] - 36 * s, neck[1] + 6 * s), (neck[0] + 36 * s, neck[1] + 6 * s), (waist[0] + 24 * s, waist[1]), (hip[0] + 32 * s, hip[1] + 8 * s), (hip[0] - 32 * s, hip[1] + 8 * s), (waist[0] - 24 * s, waist[1])]
+        poly(d, top, shirt, outline=None); line(d, top + [top[0]], w)
+    else:
+        torso = [(neck[0] - 36 * s, neck[1] + 6 * s), (neck[0] + 36 * s, neck[1] + 6 * s), (waist[0] + 22 * s, waist[1]), (waist[0] - 22 * s, waist[1])]
+        skirt = [(waist[0] - 22 * s, waist[1]), (waist[0] + 22 * s, waist[1]), (hip[0] + 78 * s, hip[1] + 34 * s), (hip[0] - 78 * s, hip[1] + 34 * s)]
+        poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
+        poly(d, skirt, bottom_col, outline=None); line(d, skirt + [skirt[0]], w)
+    for j in range(7 if pearls and not pj else 0):  # pearl necklace, over the top
         u = (j - 3) / 3
         px, py = neck[0] + u * 30 * s, neck[1] + 12 * s + (1 - u * u) * 16 * s
         circ(d, px, py, 7.5 * s, fill=(252, 250, 240), w=3 * s)
         circ(d, px - 2.5 * s, py - 2.5 * s, 2.2 * s, fill=WHITE, outline=None, w=0)
-    skirt = [(waist[0] - 22 * s, waist[1]), (waist[0] + 22 * s, waist[1]), (hip[0] + 78 * s, hip[1] + 34 * s), (hip[0] - 78 * s, hip[1] + 34 * s)]
-    if not pj:
-        poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
-        poly(d, skirt, SKIRT, outline=None); line(d, skirt + [skirt[0]], w)
     hands = []
     for sx, ang in ((-34, la), (34, ra)):
         p0 = (neck[0] + sx * s, neck[1] + 22 * s); p1 = _end(p0, ang, arm)
-        line(d, [p0, p1], w * 0.9); circ(d, p1[0], p1[1], 12 * s, fill=WHITE, w=7 * s); hands.append(p1)
-    circ(d, hx, hy, hr, fill=WHITE, w=w)
-    d.chord([P(hx - hr), P(hy - hr * 1.02), P(hx + hr), P(hy + hr * 0.45)], 180, 360, fill=HAIR, outline=INK, width=P(8 * s))
-    circ(d, hx + hr * 0.78, hy - hr * 0.62, 15 * s, fill=(240, 90, 140), w=6 * s)
+        line(d, [p0, p1], w * 0.9); circ(d, p1[0], p1[1], 12 * s, fill=skin, w=7 * s); hands.append(p1)
+    circ(d, hx, hy, hr, fill=skin, w=w)
+    if hair == 'curly':  # curls along the hairline
+        for j in range(6): circ(d, hx - hr * 0.75 + j * hr * 0.3, hy - hr * 0.86 + (j % 2) * 6 * s, hr * 0.26, fill=hair_col, w=5 * s)
+    elif hair == 'bun':
+        d.chord([P(hx - hr), P(hy - hr), P(hx + hr), P(hy + hr)], 192, 348, fill=hair_col, outline=INK, width=P(8 * s))
+    elif hair == 'ponytail':  # pulled back, side-swept fringe
+        d.chord([P(hx - hr), P(hy - hr), P(hx + hr), P(hy + hr)], 188, 352, fill=hair_col, outline=INK, width=P(8 * s))
+        poly(d, [(hx - hr * 0.2, hy - hr * 0.98), (hx + hr * 0.9, hy - hr * 0.55), (hx + hr * 0.2, hy - hr * 0.5)], hair_col, 6 * s)
+    else:
+        d.chord([P(hx - hr), P(hy - hr * 1.02), P(hx + hr), P(hy + hr * 0.45)], 180, 360, fill=hair_col, outline=INK, width=P(8 * s))
+    if clip and hair in ('long', 'curly'): circ(d, hx + hr * 0.78, hy - hr * 0.62, 15 * s, fill=clip, w=6 * s)
     _eyes_mouth(d, hx, hy, s, face, look, t, lashes=True)
+    if specs: glasses(d, hx, hy, s, look)
     return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr)
 
 MHAIR, MSHIRT, PANTS, SHOE = (70, 50, 38), (140, 150, 166), (54, 58, 70), (40, 36, 34)
-def guy(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=MSHIRT, lean=0, face='smile', look=0, t=0):
-    """A man (male voice, or a male character like Mr. Hale): side-swept hair with a little quiff, ears, soft level brows,
-    collared button shirt, trousers and shoes. Friendly by default; his face follows the voice tag like hers."""
+def guy(d, x, y, s=1.0, la=-18, ra=18, ll=-6, rl=6, shirt=MSHIRT, lean=0, face='smile', look=0, t=0,
+        skin=SKIN, hair='swept', hair_col=MHAIR, top='shirt', pants=PANTS, specs=False, mustache=False, freckles=False):
+    """A man. Defaults are Mr. Hale: side-swept hair with a little quiff, ears, soft level brows, collared button shirt, trousers, shoes.
+    Friendly by default; his face follows the voice tag like hers.
+    Cast options: hair 'swept' | 'buzz' | 'curly' | 'bald' (grey sides); top 'shirt' | 'tee' | 'hoodie' | 'sweater';
+    specs = glasses; mustache; freckles."""
     leg, body, arm, hr, w = 124 * s, 156 * s, 124 * s, 84 * s, 11 * s
     hip = (x + lean * 0.3, y - leg); neck = (hip[0] + lean, hip[1] - body)
     hx, hy = neck[0] + lean * 0.4, neck[1] - hr * 0.8
     d.ellipse([P(x - 74 * s), P(y - 12 * s), P(x + 74 * s), P(y + 14 * s)], fill=SH[0])
     for sx, ang in ((-18, ll), (18, rl)):  # trousers and shoes
         p0 = (hip[0] + sx * s, hip[1]); p1 = _end(p0, ang, leg - 8 * s)
-        line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, PANTS)
+        line(d, [p0, p1], 30 * s, INK); line(d, [p0, p1], 18 * s, pants)
         fx = p1[0] + (12 if sx > 0 else -12) * s
         d.ellipse([P(fx - 20 * s), P(p1[1] - 4 * s), P(fx + 20 * s), P(p1[1] + 14 * s)], fill=SHOE, outline=INK, width=P(5 * s))
+    if top == 'hoodie':  # the hood, bunched behind the neck
+        d.ellipse([P(neck[0] - 50 * s), P(neck[1] - 20 * s), P(neck[0] + 50 * s), P(neck[1] + 26 * s)], fill=shirt, outline=INK, width=P(7 * s))
     torso = [(neck[0] - 42 * s, neck[1] + 6 * s), (neck[0] + 42 * s, neck[1] + 6 * s), (hip[0] + 32 * s, hip[1] + 6 * s), (hip[0] - 32 * s, hip[1] + 6 * s)]
     poly(d, torso, shirt, outline=None); line(d, torso + [torso[0]], w)
-    for sx in (-1, 1):  # collar points
-        poly(d, [(neck[0], neck[1] + 8 * s), (neck[0] + sx * 22 * s, neck[1] + 2 * s), (neck[0] + sx * 14 * s, neck[1] + 26 * s)], WHITE, 5 * s)
-    line(d, [(neck[0], neck[1] + 20 * s), (hip[0], hip[1] + 4 * s)], 4 * s)  # placket
-    for j in range(3): circ(d, neck[0] + (hip[0] - neck[0]) * (0.3 + j * 0.25), neck[1] + body * (0.3 + j * 0.25), 3.5 * s, fill=INK, outline=None, w=0)
+    if top == 'shirt':
+        for sx in (-1, 1):  # collar points
+            poly(d, [(neck[0], neck[1] + 8 * s), (neck[0] + sx * 22 * s, neck[1] + 2 * s), (neck[0] + sx * 14 * s, neck[1] + 26 * s)], WHITE, 5 * s)
+        line(d, [(neck[0], neck[1] + 20 * s), (hip[0], hip[1] + 4 * s)], 4 * s)  # placket
+        for j in range(3): circ(d, neck[0] + (hip[0] - neck[0]) * (0.3 + j * 0.25), neck[1] + body * (0.3 + j * 0.25), 3.5 * s, fill=INK, outline=None, w=0)
+    elif top == 'hoodie':
+        for sx in (-1, 1): line(d, [(neck[0] + sx * 10 * s, neck[1] + 14 * s), (neck[0] + sx * 12 * s, neck[1] + 60 * s)], 4 * s, WHITE)  # drawstrings
+        rrect(d, hip[0] - 26 * s, hip[1] - 52 * s, hip[0] + 26 * s, hip[1] - 14 * s, r=8 * s, fill=None, w=5 * s)  # front pocket
+    elif top == 'sweater':
+        d.arc([P(neck[0] - 22 * s), P(neck[1] - 6 * s), P(neck[0] + 22 * s), P(neck[1] + 22 * s)], 0, 180, fill=INK, width=P(5 * s))
+        line(d, [(hip[0] - 32 * s, hip[1] - 6 * s), (hip[0] + 32 * s, hip[1] - 6 * s)], 5 * s)  # ribbed hem
+    else:  # tee
+        d.arc([P(neck[0] - 18 * s), P(neck[1] - 4 * s), P(neck[0] + 18 * s), P(neck[1] + 18 * s)], 0, 180, fill=INK, width=P(5 * s))
     hands = []
     for sx, ang in ((-40, la), (40, ra)):
         p0 = (neck[0] + sx * s, neck[1] + 20 * s); p1 = _end(p0, ang, arm)
-        line(d, [p0, p1], w); circ(d, p1[0], p1[1], 13 * s, fill=WHITE, w=7 * s); hands.append(p1)
-    for sx in (-1, 1): circ(d, hx + sx * hr * 0.98, hy + hr * 0.08, hr * 0.2, fill=WHITE, w=7 * s)  # ears
-    circ(d, hx, hy, hr, fill=WHITE, w=w)
+        line(d, [p0, p1], w); circ(d, p1[0], p1[1], 13 * s, fill=skin, w=7 * s); hands.append(p1)
+    for sx in (-1, 1): circ(d, hx + sx * hr * 0.98, hy + hr * 0.08, hr * 0.2, fill=skin, w=7 * s)  # ears
+    if hair == 'curly':  # curls behind the top of the head
+        for j in range(9):
+            a = math.radians(-180 + j * 22.5); circ(d, hx + hr * 0.92 * math.cos(a), hy + hr * 0.9 * math.sin(a) - 4 * s, hr * 0.32, fill=hair_col, w=6 * s)
+    circ(d, hx, hy, hr, fill=skin, w=w)
     def hp(u, v): return (hx + u * hr, hy + v * hr)
-    hair = [hp(-1.0, -0.15), hp(-0.98, -0.55), hp(-0.7, -0.92), hp(-0.2, -1.12), hp(0.25, -1.22), hp(0.6, -1.08),  # quiff on top
-            hp(0.92, -0.72), hp(1.0, -0.2), hp(0.86, -0.42), hp(0.5, -0.62), hp(0.05, -0.52), hp(-0.45, -0.58), hp(-0.82, -0.36)]  # swept fringe
-    poly(d, hair, MHAIR, 7 * s)
-    line(d, [hp(-0.05, -0.62), hp(0.35, -1.0)], 4 * s, (110, 82, 62))  # side part shine
+    if hair == 'swept':
+        hairpts = [hp(-1.0, -0.15), hp(-0.98, -0.55), hp(-0.7, -0.92), hp(-0.2, -1.12), hp(0.25, -1.22), hp(0.6, -1.08),  # quiff on top
+                   hp(0.92, -0.72), hp(1.0, -0.2), hp(0.86, -0.42), hp(0.5, -0.62), hp(0.05, -0.52), hp(-0.45, -0.58), hp(-0.82, -0.36)]  # swept fringe
+        poly(d, hairpts, hair_col, 7 * s)
+        line(d, [hp(-0.05, -0.62), hp(0.35, -1.0)], 4 * s, (110, 82, 62))  # shine on the side part
+    elif hair == 'buzz':
+        d.chord([P(hx - hr), P(hy - hr), P(hx + hr), P(hy + hr)], 200, 340, fill=hair_col, outline=INK, width=P(6 * s))
+    elif hair == 'curly':
+        for j in range(5): circ(d, hx - hr * 0.6 + j * hr * 0.3, hy - hr * 0.84 + (j % 2) * 5 * s, hr * 0.24, fill=hair_col, w=5 * s)
+    elif hair == 'bald':  # grey tufts above the ears
+        for sx in (-1, 1): d.chord([P(hx + sx * hr * 0.9 - hr * 0.28), P(hy - hr * 0.5), P(hx + sx * hr * 0.9 + hr * 0.28), P(hy + hr * 0.1)], 0, 360, fill=hair_col, outline=INK, width=P(5 * s))
+        d.arc([P(hx - hr * 0.5), P(hy - hr * 0.92), P(hx - hr * 0.1), P(hy - hr * 0.6)], 200, 280, fill=WHITE, width=P(5 * s))  # shine
     _eyes_mouth(d, hx, hy, s, face, look, t, lashes=False)
+    ex = look * 12 * s
+    if freckles:
+        for sx in (-1, 1):
+            for k in range(3): circ(d, hx + ex + sx * (30 + k * 8) * s, hy + (18 + (k % 2) * 6) * s, 2.6 * s, fill=(200, 120, 80), outline=None, w=0)
+    if mustache:
+        for sx in (-1, 1): d.ellipse([P(hx + ex + sx * 2 * s - (20 if sx < 0 else 0) * s), P(hy + 16 * s), P(hx + ex + sx * 2 * s + (20 if sx > 0 else 0) * s), P(hy + 27 * s)], fill=hair_col, outline=INK, width=P(3 * s))
+    if specs: glasses(d, hx, hy, s, look)
     return dict(lh=hands[0], rh=hands[1], head=(hx, hy), top=hy - hr * 1.22)
+
+
+# The cast: mix and match per story. Each entry: drawing function, its options, voice ("f"/"m"), one-line look.
+CAST = {
+    'mia':   (girl, dict(), 'f', 'the narrator: long brown hair, pink clip, pearls, blue top, navy skirt'),
+    'zoe':   (girl, dict(skin=(150, 98, 66), hair='curly', hair_col=(34, 26, 24), clip=(250, 200, 40), shirt=(245, 146, 30), bottom='pants', bottom_col=(60, 90, 150), pearls=False),
+              'f', 'big black curls, yellow clip, orange top, jeans'),
+    'priya': (girl, dict(skin=(214, 160, 120), hair='ponytail', hair_col=(30, 24, 30), shirt=(30, 150, 140), bottom_col=(190, 40, 60), pearls=False, specs=True, clip=None),
+              'f', 'black ponytail, glasses, teal top, red skirt'),
+    'rose':  (girl, dict(hair='bun', hair_col=(200, 200, 205), shirt=(150, 100, 170), bottom_col=(90, 70, 110), pearls=True, specs=True, clip=None),
+              'f', 'grandma: grey bun, glasses, pearls, purple cardigan'),
+    'hale':  (guy, dict(), 'm', 'Mr. Hale: side-swept brown hair, grey collared shirt'),
+    'marcus': (guy, dict(skin=(120, 78, 52), hair='buzz', hair_col=(30, 24, 22), shirt=(214, 50, 50), top='hoodie', pants=(40, 44, 56)),
+               'm', 'buzz cut, red hoodie, dark jeans'),
+    'dave':  (guy, dict(hair='curly', hair_col=(196, 96, 40), shirt=(70, 160, 80), top='tee', pants=(70, 90, 140), freckles=True),
+              'm', 'curly ginger hair, freckles, green tee'),
+    'walt':  (guy, dict(skin=(232, 196, 166), hair='bald', hair_col=(205, 205, 210), shirt=(140, 96, 60), top='sweater', pants=(110, 100, 90), specs=True, mustache=True),
+              'm', 'grandpa: bald with grey sides, glasses, mustache, brown sweater'),
+}
+def cast(d, name, x, y, **kw):
+    """Draw a cast member by name; any option (pose, face, look, t, pj...) passes through."""
+    fn, opts, _, _ = CAST[name]
+    return fn(d, x, y, **{**opts, **kw})
 
 
 # ---------- timing ----------
