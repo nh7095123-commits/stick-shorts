@@ -34,6 +34,28 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
 
+## 2026-12-09, midday review (TikTok; YouTube no data yet)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,022 | 6.8 s (25%) | 12% | 13.0 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 173 | 8.3 s (29%) | 22% | 4.6 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 152 | 7.2 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.4 s (16%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 134 | 9.0 s (30%) | 12% | 3.0 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 246 | 12.0 s (30%) | 11% | 6.9 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,716 | 12.4 s (13%) | 3% | 6.5 | 38 | 57 | 64% / 42% / 28% |
+| 004 Window Camera Pt 1 (comic) | 34 s | 325 | 15.5 s (45%) | 24% | 5.2 | 1 | 0 | 73% / 58% / 42% |
+| 004 Window Camera Pt 2 (comic; TikTok 10:49am) | 36 s | 2 | - | - | - | 0 | 0 | too few views |
+TikTok total 5,913 views (+172 since the midnight review), 553 likes, 0 comments, 62 new followers (57 from the paid cut).
+Windsor's TikTok cache was 23 min old, but the organic videos barely moved overnight (004 Pt 1: 324 -> 325), so the counts may lag TikTok's app.
+YouTube: still 0 rows (Analytics lag; force refresh not on the Windsor plan).
+Best: Window Camera Pt 1 again for hold (45% watched, flat 23-31% from second 13 to 29). It drops from 21% to 14% only in the last second (34 s),
+where the cliffhanger card cuts to black, which is normal end-of-video loss. Best by reach and follows: the paid full cut.
+Worst: Lights War Pt 3 (16% watched).
+Full cut seam rechecked with 168 more views: still 19% at second 24 -> 10% at 29, versus 28% -> 21% over seconds 5-19. Same single (paid) video, so still Watching.
+Rules changed: none (the midnight run changed none, but no new pattern reaches 3 videos or a 2x gap yet; the comic-hold hunch waits for 004 Pt 2 and 005 Pt 1).
+Schedule check: 004 Pt 3 due 2pm and 005 Pt 1 due 7pm today; no TikTok part is missing.
+
 ## 2026-12-09, 11:45am (story 005 Part 1 run)
 | Story | TikTok views | Avg watched | Likes /100 | Follows |
 |---|---|---|---|---|
