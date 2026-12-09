@@ -33,10 +33,20 @@ def banner():
     W, H = 2560, 1440
     im, d = burst_bg(W, H, 1280, 720)
     # the title sits in YouTube's 1546x423 safe area; the whole cast lines up under it (heads stay in the safe area on phones)
-    faces = ['o', 'big', 'smile', 'smug', 'smile', 'big', 'o', 'smile']
+    poses = {  # everyone in their own pose (arms stay clear of heads so every pose reads)
+        'mia':    dict(la=-25, ra=105, face='o', lean=-6),               # startled, one hand flung out
+        'zoe':    dict(la=-100, ra=100, ll=-18, rl=18, face='big'),       # arms wide, ta-da
+        'priya':  dict(la=-20, ra=92, face='smug', lean=8),              # pointing: "I knew it"
+        'rose':   dict(la=-15, ra=125, face='smile', lean=-4),           # a little wave
+        'hale':   dict(la=-20, ra=138, face='smile'),                    # rubbing the back of his head
+        'marcus': dict(la=-125, ra=40, ll=-14, rl=10, face='big'),       # pointing up, mid-laugh
+        'dave':   dict(la=-70, ra=70, face='o', lean=10),                # arms out, shocked
+        'walt':   dict(la=-25, ra=32, ll=-4, rl=4, face='smug', lean=-10),  # leaning on his cane, amused
+    }
     for k, n in enumerate(c.CAST):
         x = 667 + k * 175
-        c.cast(d, n, x, 1010 + (k % 2) * 14, s=0.6, face=faces[k], look=1 if x < 1280 else -1, t=1.0 + k)
+        p = c.cast(d, n, x, 1010 + (k % 2) * 14, s=0.6, look=1 if x < 1280 else -1, t=1.0 + k, **poses[n])
+        if n == 'walt': c.line(d, [p['rh'], (p['rh'][0] + 6, 1010 + (k % 2) * 14)], 9, (120, 80, 50))  # cane
     title(d, 1280, 588, 92)
     starburst(d, 1720, 520, 0.62, '?!')
     im.reduce(S).save(os.path.join(HERE, 'banner.png'))
