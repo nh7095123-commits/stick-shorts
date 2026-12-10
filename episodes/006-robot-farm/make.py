@@ -5,18 +5,20 @@ import comic as c
 from comic import P, pop, circ, rrect, line, ctext, starburst, sign, face, INK, WHITE, RED, YEL
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VOICE, LEAD_IN, TAIL = HERE + '/voice/full.wav', 0.3, 2.6  # tail: the comment prompt
+VOICE, LEAD_IN, TAIL = HERE + '/voice/full.wav', 0.3, 3.0  # tail: the comment prompt
 PART, HOOK, END_CARD, END_Y = 1, ['THE ROBOTS ARE', 'HUNTING US'], 'WOULD YOU LET IT IN?', 700
-TAGS = ['RIGHT NOW', 'DAY 1', 'DAY 7', 'DAY 15', 'DAY 40', 'DAY 100']
+TAGS = ['RIGHT NOW', 'RIGHT NOW', 'DAY 1', 'DAY 7', 'DAY 15', 'DAY 15', 'DAY 40', 'DAY 100', 'DAY 100', 'DAY 100']
 SCENES = [
-    [('scared', 'The robots just turned on us.'), ('scared', 'Anything with a chip is hunting you.'),
-     ('determined', 'So you run to the one place with zero tech.'), ('determined', "Grandpa Walt's farm.")],
-    [('determined', 'Day one.'), ('determined', 'Everything that beeps goes down the well.')],
-    [('determined', 'Day seven.'), ('determined', 'Marcus floods a trench around the farm.'), ('smug', 'Robot wheels hate mud.')],
-    [('determined', 'Day fifteen.'), ('determined', 'Walt hooks the old windmill to a water pump.'), ('warm', 'You plant corn tall enough to hide in.')],
-    [('smug', 'Day forty.'), ('smug', 'Tinfoil scarecrows.'), ('smug', "The drones think they're people.")],
-    [('dramatic', 'Day one hundred.'), ('dramatic', 'A robot walks up to the gate.'), ('dramatic', 'No weapons.'), ('dramatic', 'Just a shovel.'),
-     ('shocked', 'It beeps, "Can I farm with you?"')],
+    [('scared', 'The robots just turned on us.')],
+    [('determined', "So you run to Grandpa Walt's farm.")],
+    [('determined', 'Everything that beeps goes down the well.')],
+    [('determined', 'Marcus floods a trench.'), ('smug', 'Robot wheels hate mud.')],
+    [('determined', 'Walt hooks the windmill to a pump.')],
+    [('warm', 'You plant corn tall enough to hide in.')],
+    [('smug', 'Tinfoil scarecrows.'), ('smug', "The drones think they're people.")],
+    [('dramatic', 'A robot walks up to the gate.'), ('dramatic', 'No weapons.'), ('dramatic', 'Just a shovel.')],
+    [('shocked', 'It beeps,')],
+    [('shocked', '"Can I farm with you?"')],
 ]
 ONE = (26, 60, 1054, 1860)
 GRASS, DIRT, MUD, WOOD, HAY = (120, 180, 90), (150, 110, 70), (110, 76, 50), (150, 104, 70), (236, 196, 90)
@@ -27,12 +29,22 @@ def panels(i, t, T):
 
 def pops(i, T):
     g = T['segs']
-    return [lambda: [g[0]['t0'], g[1]['words'][3][0], g[3]['words'][2][0]],
-            lambda: [g[0]['t0'], g[1]['words'][6][0]],
-            lambda: [g[0]['t0'], g[1]['words'][3][0], g[2]['words'][3][0]],
-            lambda: [g[0]['t0'], g[1]['words'][4][0], g[2]['words'][2][0]],
-            lambda: [g[0]['t0'], g[1]['words'][0][0], g[2]['words'][1][0]],
-            lambda: [g[0]['t0'], g[1]['words'][1][0], g[3]['words'][2][0], g[4]['words'][1][0]]][i]()
+    return [lambda: [g[0]['words'][1][0]],
+            lambda: [g[0]['words'][6][0]],
+            lambda: [g[0]['t0']],
+            lambda: [g[0]['t0']],
+            lambda: [g[0]['t0']],
+            lambda: [g[0]['t0']],
+            lambda: [g[0]['t0'], g[1]['words'][1][0]],
+            lambda: [g[0]['t0']],
+            lambda: [g[0]['t0']],
+            lambda: []][i]()
+
+def sfx(i, T):
+    """Each key action gets its own sound."""
+    g = T['segs']
+    return {2: lambda: [(g[0]['words'][6][0], 'splash')], 3: lambda: [(g[1]['t0'], 'whirr')], 5: lambda: [(g[0]['words'][6][0], 'whoosh')],
+            6: lambda: [(g[1]['words'][1][0], 'whirr')], 8: lambda: [(g[0]['words'][1][0], 'beep')], 9: lambda: [(0.05, 'beep')]}.get(i, list)()
 
 # ---------- sets ----------
 def sky(d, kind, horizon):
@@ -87,12 +99,19 @@ def gadget(d, x, y, kind, ang):
         c.poly(d, [R(-50, -36), R(50, -36), R(50, 36), R(-50, 36)], (40, 40, 48), 5)
         c.poly(d, [R(-40, -27), R(40, -27), R(40, 27), R(-40, 27)], (150, 120, 230), 0, None)
 
-def robot(d, x, y, s=1.0, t=0, eye=(255, 60, 60), shake=0, walk=0.0):
+def robot(d, x, y, s=1.0, t=0, eye=(255, 60, 60), shake=0, walk=0.0, wheels=False):
     """One of the robots: white shell, dark visor, glowing eyes, a blinking antenna. y = feet."""
     x += math.sin(t * 50) * shake
     sw = math.sin(t * 9) * 14 * walk
-    for sx, a in ((-26, sw), (26, -sw)):
-        line(d, [(x + sx * s, y - 120 * s), (x + sx * s + a * s, y - 8 * s)], 26 * s, INK); line(d, [(x + sx * s, y - 120 * s), (x + sx * s + a * s, y - 8 * s)], 14 * s, (220, 224, 232))
+    if wheels:  # two spinning wheels instead of legs
+        for sx in (-60, 60):
+            circ(d, x + sx * s, y - 60 * s, 60 * s, fill=(40, 40, 48), w=6 * s)
+            for k in range(3):
+                a = t * 14 + k * 2.1
+                line(d, [(x + sx * s, y - 60 * s), (x + sx * s + 44 * s * math.cos(a), y - 60 * s + 44 * s * math.sin(a))], 6 * s, (150, 150, 160))
+    else:
+        for sx, a in ((-26, sw), (26, -sw)):
+            line(d, [(x + sx * s, y - 120 * s), (x + sx * s + a * s, y - 8 * s)], 26 * s, INK); line(d, [(x + sx * s, y - 120 * s), (x + sx * s + a * s, y - 8 * s)], 14 * s, (220, 224, 232))
     rrect(d, x - 70 * s, y - 280 * s, x + 70 * s, y - 110 * s, r=30 * s, fill=(240, 242, 246), w=8 * s)
     circ(d, x, y - 200 * s, 18 * s, fill=eye, w=5 * s)  # chest light
     rrect(d, x - 60 * s, y - 400 * s, x + 60 * s, y - 290 * s, r=34 * s, fill=(240, 242, 246), w=8 * s)
@@ -105,7 +124,7 @@ def robot(d, x, y, s=1.0, t=0, eye=(255, 60, 60), shake=0, walk=0.0):
 def drone(d, x, y, s=1.0, t=0, beam=None):
     if beam:  # a red scanning cone down to the ground point, drawn behind the drone
         bx, by = beam
-        c.poly(d, [(x - 14 * s, y + 20 * s), (x + 14 * s, y + 20 * s), (bx + 90, by), (bx - 90, by)], (255, 170, 170, 70), 0, None)
+        c.poly(d, [(x - 14 * s, y + 20 * s), (x + 14 * s, y + 20 * s), (bx + 90, by), (bx - 90, by)], (255, 214, 205), 0, None)
     for sx in (-1, 1):
         line(d, [(x, y), (x + sx * 70 * s, y - 16 * s)], 10 * s)
         w = 46 * s * abs(math.sin(t * 40 + sx))  # spinning rotors
@@ -164,7 +183,7 @@ def hay_wall(d, x0, x1, y, rows=3):
             for j in range(3): line(d, [(max(x0, bx) + 14, y - r * 90 - 24 - j * 22), (min(x1, bx + 126) - 14, y - r * 90 - 24 - j * 22)], 3, (200, 160, 60))
 
 def gate(d, x0, x1, y0, y1):
-    for bx in range(int(x0), int(x1), 70): rrect(d, bx, y0 + (10 if (bx // 70) % 2 else 0), bx + 66, y1, r=4, fill=WOOD, w=6)
+    for bx in range(int(x0), int(x1) - 30, 70): rrect(d, bx, y0 + (10 if (bx // 70) % 2 else 0), min(x1, bx + 66), y1, r=4, fill=WOOD, w=6)
     line(d, [(x0, y0 + 60), (x1, y0 + 60)], 16, (120, 80, 52)); line(d, [(x0, y1 - 60), (x1, y1 - 60)], 16, (120, 80, 52))
     line(d, [(x0 + 10, y1 - 60), (x1 - 10, y0 + 60)], 14, (120, 80, 52))
 
@@ -181,100 +200,112 @@ def run(u, k):
 def scene(d, i, t, T):
     g, pp, f = T['segs'], pops(i, T), face(T, t)
     if i == 0:
-        # dusk: the street, robots and drones chasing, the three of them sprinting toward the farm on the hill
-        sky(d, 'dusk', 1060)
-        for hx, hw, hh in ((60, 150, 140), (260, 170, 190), (470, 140, 150)):  # houses on the street, dark against the sunset
-            c.poly(d, [(hx, 1060), (hx, 1060 - hh), (hx + hw / 2, 1060 - hh - 70), (hx + hw, 1060 - hh), (hx + hw, 1060)], (60, 44, 80), 0, None)
-        d.chord([P(600), P(900), P(1300), P(1240)], 180, 360, fill=(70, 110, 70))  # the farm hill
-        farmhouse(d, 860, 1020, 0.28); windmill(d, 990, 1060, 0.22, t)
-        ground(d, 1060, (110, 110, 120))
-        c.poly(d, [(26, 1860), (430, 1060), (560, 1060), (1054, 1860)], (80, 82, 92), 0, None)  # the road
-        for j in range(5): line(d, [(495 + (j * 0.25) * 40, 1100 + j * 160), (497 + (j * 0.25) * 50, 1160 + j * 160)], 8 + 3 * j, YEL)
-        for j, (dx, dy) in enumerate(((160, 470), (420, 400), (700, 520))):
-            drone(d, dx + 60 * math.sin(t * 1.4 + j), dy + 20 * math.sin(t * 2 + j), 0.8 + 0.2 * j, t)
-        robot(d, 90 + 12 * t, 1460, 0.75, t, walk=1)
-        robot(d, 300 + 12 * t, 1360, 0.55, t + 0.4, walk=1)
-        k = 1
-        c.cast(d, 'walt', 560 + 6 * t, 1600, s=0.95, la=-70, ra=60, ll=-6 + run(t, k), rl=6 - run(t, k), lean=12, look=1, face='scared', t=t)
-        c.cast(d, 'marcus', 840 + 6 * t, 1700, s=1.05, la=-70, ra=60, ll=-6 + run(t + 0.5, k), rl=6 - run(t + 0.5, k), lean=12, look=1, face='scared', t=t)
-        c.cast(d, 'priya', 300 + 6 * t, 1780, s=1.05, la=-70, ra=60, ll=-6 + run(t + 1, k), rl=6 - run(t + 1, k), lean=12, look=1, face=f, t=t)
-        starburst(d, 300, 760, min(1, pop(t, pp[1])) * 0.6, 'BZZT!')
-        if t > pp[2]: sign(d, 820, 820, "WALT'S FARM", min(1, pop(t, pp[2])), 46, YEL, INK)
+        # close-up: a hunting drone sweeps its red scanner; robots on the street below
+        sky(d, 'dusk', 1300); ground(d, 1300, (110, 110, 120))
+        for hx, hw, hh in ((60, 180, 160), (330, 200, 210), (640, 170, 170)):
+            c.poly(d, [(hx, 1300), (hx, 1300 - hh), (hx + hw / 2, 1300 - hh - 80), (hx + hw, 1300 - hh), (hx + hw, 1300)], (60, 44, 80), 0, None)
+        sweep = 540 + 300 * math.sin(t * 1.6)
+        drone(d, 540 + 40 * math.sin(t * 2), 800 + 20 * math.sin(t * 3), 3.0, t, beam=(sweep, 1700))
+        robot(d, 200, 1640, 0.8, t, walk=1); robot(d, 820, 1600, 0.7, t + 0.3, walk=1)  # in front of the beam
+        starburst(d, 830, 560, min(1, pop(t, pp[0])) * 0.6, 'BZZT!')
     elif i == 1:
-        # day one: everything that beeps flies into the well
-        sky(d, 'day', 1150); ground(d, 1150)
-        farmhouse(d, 230, 1200, 0.9)
-        well(d, 640, 1620, 1.0)
-        mp = c.cast(d, 'marcus', 380, 1720, s=1.05, la=-20, ra=-150, look=1, face='big', t=t)
-        c.cast(d, 'walt', 900, 1720, s=1.0, la=-20, ra=-160, look=-1, face='smile', t=t)  # thumbs up
-        p = c.cast(d, 'priya', 140, 1760, s=0.95, la=-20, ra=60, look=1, face=f, t=t)
-        for j in range(4): line(d, [(p['rh'][0] + 10 * j, p['rh'][1]), (p['rh'][0] + 40 + 14 * j, p['rh'][1] + 60 + 20 * math.sin(t * 4 + j))], 6, (60, 60, 70))  # yanked wires
-        sx, sy = mp['rh']
-        for j in range(3):  # gadgets arc from his hand into the well, one after another
-            u = ((t - 0.3 * j) % 1.2) / 1.2
-            if t < 0.3 * j: continue
-            gx, gy = sx + (640 - sx) * u, sy + (1530 - sy) * u - 260 * math.sin(u * math.pi)
-            if u < 0.95: gadget(d, gx, gy, j, u * 6)
-        if t > pp[1]: sign(d, 640, 1110, 'INTO THE WELL', min(1, pop(t, pp[1])), 46, YEL, INK)
-        starburst(d, 880, 1060, min(1, pop(t, pp[1] + 0.4)) * 0.55, 'PLOOSH')
+        # the three of them sprint up the road to the farm on the hill
+        sky(d, 'dusk', 1060)
+        d.chord([P(200), P(820), P(1300), P(1300)], 180, 360, fill=(70, 110, 70))
+        farmhouse(d, 760, 1060, 0.55); windmill(d, 960, 1080, 0.35, t)
+        ground(d, 1060, (110, 110, 120))
+        c.poly(d, [(26, 1860), (600, 1060), (720, 1060), (1054, 1860)], (80, 82, 92), 0, None)
+        go = min(1, t / max(0.5, T['dur'])); k = 1
+        c.cast(d, 'walt', 480 + 40 * go, 1560, s=0.85, la=-70, ra=60, ll=-6 + run(t, k), rl=6 - run(t, k), lean=12, look=1, face='scared', t=t)
+        c.cast(d, 'marcus', 820 + 40 * go, 1660, s=1.0, la=-70, ra=60, ll=-6 + run(t + 0.5, k), rl=6 - run(t + 0.5, k), lean=12, look=1, face='annoyed', t=t)
+        c.cast(d, 'priya', 230 + 40 * go, 1760, s=1.05, la=-70, ra=60, ll=-6 + run(t + 1, k), rl=6 - run(t + 1, k), lean=12, look=1, face=f, t=t)
+        sign(d, 760, 640, "WALT'S FARM", min(1, pop(t, pp[0])), 52, YEL, INK)
     elif i == 2:
-        # day seven: the mud moat; a robot sinks in it
-        sky(d, 'day', 1100); ground(d, 1100)
-        farmhouse(d, 760, 1130, 0.6)
-        c.poly(d, [(26, 1380), (1054, 1320), (1054, 1520), (26, 1580)], MUD, 8)  # the trench
-        for j in range(5): d.arc([P(120 + j * 190), P(1420 - j * 12), P(220 + j * 190), P(1460 - j * 12)], 200, 340, fill=(150, 110, 80), width=P(5))
-        sink = min(1, max(0, (t - pp[2] + 1.0) / 2.0))
-        robot(d, 820, 1520 + 120 * sink, 0.7, t, shake=4 if t > pp[2] else 0)
-        c.poly(d, [(560, 1500), (1054, 1460), (1054, 1520), (560, 1560)], MUD, 0, None)  # mud in front of its legs
-        p = c.cast(d, 'marcus', 220, 1840, s=1.1, la=-20, ra=60, look=1, face=f if t > pp[2] else 'flat', t=t)
-        dig = 30 * math.sin(t * 5)
-        line(d, [(p['rh'][0] - 10, p['rh'][1] - 120), (p['rh'][0] + 60, p['rh'][1] + 150 + dig)], 10, WOOD)  # the shovel, digging
-        c.poly(d, [(p['rh'][0] + 40, p['rh'][1] + 140 + dig), (p['rh'][0] + 90, p['rh'][1] + 140 + dig), (p['rh'][0] + 80, p['rh'][1] + 200 + dig), (p['rh'][0] + 50, p['rh'][1] + 200 + dig)], (150, 150, 160), 5)
-        if t > pp[1]: sign(d, 560, 1120, 'MUD MOAT', min(1, pop(t, pp[1])), 50, YEL, INK)
-        if t > pp[2]: starburst(d, 820, 1000, min(1, pop(t, pp[2])) * 0.6, 'SPLORK!')
+        # close-up: one phone tumbles from Marcus's hand straight into the well: SPLASH
+        sky(d, 'day', 1050); ground(d, 1050)
+        well(d, 640, 1760, 1.7)
+        land = g[0]['words'][6][0]
+        mp = c.cast(d, 'marcus', 190, 1800, s=1.05, la=-20, ra=-150 if t < land - 0.6 else -60, look=1, face='big', t=t)
+        u = min(1, max(0, (t - (land - 0.9)) / 0.9))
+        if u < 1:
+            sx, sy = mp['rh']
+            gadget(d, sx + (640 - sx) * u, sy + (1560 - sy) * u - 380 * math.sin(u * math.pi), 0, u * 8 if u > 0 else 0)
+            if u == 0: gadget(d, sx, sy - 40, 0, 0.3)
+        if t > land:
+            k = min(1, pop(t, land))
+            for j in range(7):  # water droplets jumping out of the well
+                a = math.pi * (0.15 + 0.7 * j / 6); r = 260 * k
+                circ(d, 640 + r * math.cos(a) * -1, 1560 - r * math.sin(a), 14, fill=(120, 190, 250), w=4)
+            starburst(d, 640, 1180, k * 0.8, 'SPLASH!')
     elif i == 3:
-        # day fifteen: the windmill pumps water; the corn shoots up
-        sky(d, 'day', 1150); ground(d, 1150)
-        windmill(d, 300, 1460, 0.9, t)
-        pump(d, 410, 1560, t, min(1, pop(t, pp[1])))
-        c.cast(d, 'walt', 380, 1800, s=1.0, la=-150, ra=20, look=1, face='smile', t=t)
-        grow = min(1, max(0, (t - pp[2]) / 1.5))
-        for j, cx in enumerate((660, 750, 840, 930)):
-            corn(d, cx, 1600, 120 + 420 * grow * (0.8 + 0.2 * (j % 2)), t)
-        c.cast(d, 'priya', 820, 1800, s=1.0, la=-20, ra=60, look=-1, face=f, t=t)
-        for j, cx in enumerate((740, 910)): corn(d, cx, 1860, 80 + 260 * grow, t + j)  # front row, low: her face stays clear
-        if t > pp[1]: sign(d, 560, 820, 'WINDMILL PUMP', min(1, pop(t, pp[1])), 44, YEL, INK)
-        if t > pp[2]: sign(d, 800, 1000, 'CORN TO HIDE IN', min(1, pop(t, pp[2] + 0.4)), 44, YEL, INK)
+        # close-up: a robot's wheels spin uselessly in the mud
+        sky(d, 'day', 1000); ground(d, 1000)
+        farmhouse(d, 860, 1040, 0.45)
+        c.poly(d, [(26, 1300), (1054, 1260), (1054, 1860), (26, 1860)], MUD, 8)
+        stuck = t > g[1]['t0'] - 0.2
+        r = robot(d, 640, 1560, 1.5, t, shake=5 if stuck else 0, wheels=True)
+        if stuck:  # mud flying off the spinning wheels
+            for j in range(6):
+                v = ((t * 3 + j / 6) % 1)
+                circ(d, 640 + (-1) ** j * (120 + 260 * v), 1560 - 300 * v + 380 * v * v, 16 * (1 - v) + 4, fill=MUD, w=3)
+            starburst(d, 880, 880, min(1, pop(t, g[1]['t0'])) * 0.6, 'WHRRR')
+        c.poly(d, [(26, 1560), (1054, 1520), (1054, 1860), (26, 1860)], MUD, 0, None)  # mud swallows the wheels
+        p = c.cast(d, 'marcus', 160, 1700, s=1.0, la=-20, ra=-150, look=1, face='smug' if stuck else f, t=t)
     elif i == 4:
-        # day forty, night: tinfoil scarecrows; drones scan them; she grins from the corn
-        sky(d, 'night', 1250); circ(d, 880, 260 + 160, 60, fill=(250, 246, 220), w=6)
+        # the windmill turns; the pump spills water into the trough
+        sky(d, 'day', 1150); ground(d, 1150)
+        windmill(d, 300, 1500, 1.0, t)
+        pump(d, 540, 1600, t, min(1, pop(t, g[0]['words'][6][0])))
+        c.cast(d, 'walt', 820, 1760, s=1.1, la=-20, ra=-150, look=-1, face='smile', t=t)
+        sign(d, 600, 700, 'WINDMILL PUMP', min(1, pop(t, pp[0] + 0.3)), 52, YEL, INK)
+    elif i == 5:
+        # she plants, the corn shoots up, and she ducks out of sight behind it
+        sky(d, 'day', 1150); ground(d, 1150)
+        duck = min(1, max(0, (t - g[0]['words'][6][0]) / 0.3))
+        c.cast(d, 'priya', 540, 1720 + 130 * duck, s=1.15, la=-20, ra=60, look=1, face=f, t=t)
+        grow = min(1, max(0, (t - 0.4) / 1.4))
+        for cx in range(80, 1054, 95): corn(d, cx, 1860, 120 + 620 * grow * (0.9 + 0.1 * (cx % 2)), t + cx)
+        if duck > 0: starburst(d, 780, 860, min(1, pop(t, g[0]['words'][6][0])) * 0.6, 'GONE!')
+    elif i == 6:
+        # night: one drone's spotlight lands on a tinfoil scarecrow; she grins from the corn
+        sky(d, 'night', 1250); circ(d, 880, 420, 60, fill=(250, 246, 220), w=6)
         ground(d, 1250, (40, 70, 50))
         for cx in range(60, 1054, 90): corn(d, cx, 1330, 220, t)
-        targets = [(250, 1500), (560, 1460), (870, 1500)]
-        scan = min(1, pop(t, pp[2]))
-        for j, (dx, dy) in enumerate(((240, 560), (560, 480), (860, 560))):
-            tx, ty = targets[j]
-            drone(d, dx + 40 * math.sin(t * 1.2 + j), dy + 15 * math.sin(t * 2 + j), 0.9, t, beam=(tx, ty - 200) if t > pp[1] else None)
-        for j, (tx, ty) in enumerate(targets):
-            scarecrow(d, tx, ty, 0.9, t, hit=0.5 if t > pp[1] else 0)
-        c.cast(d, 'priya', 170, 1830, s=1.05, la=-150, ra=-20, look=1, face=f, t=t)
-        for cx in (60, 150, 260, 350): corn(d, cx, 1860, 260, t + cx)  # front corn hides her body, not her face
-        if t > pp[1]: sign(d, 600, 860, 'TINFOIL SCARECROWS', min(1, pop(t, pp[1])), 44, YEL, INK)
-        if t > pp[2]:
-            for j, (dx, dy) in enumerate(((240, 470), (560, 390), (860, 470))): starburst(d, dx, dy, scan * 0.35, '?')
-    else:
-        # day one hundred: the gate; a friendly robot with a shovel and a seedling
+        follow = min(1, max(0, (t - 0.3) / 1.6))
+        tx = 860 - 330 * follow
+        drone(d, tx + 20 * math.sin(t * 2), 640 + 10 * math.sin(t * 3), 1.4, t, beam=(tx, 1400))
+        scarecrow(d, 530, 1640, 1.1, t, hit=1 if follow == 1 else 0)
+        c.cast(d, 'priya', 190, 1830, s=1.05, la=-150, ra=-20, look=1, face=f, t=t)
+        for cx in (60, 150, 260, 350): corn(d, cx, 1860, 260, t + cx)
+        sign(d, 560, 1060, 'TINFOIL SCARECROW', min(1, pop(t, pp[0])), 50, YEL, INK)
+        if t > pp[1]: starburst(d, 760, 470, min(1, pop(t, pp[1])) * 0.5, '???')
+    elif i == 7:
+        # day one hundred: a robot walks across the field toward the gate
         sky(d, 'day', 1150); ground(d, 1150)
-        hay_wall(d, 640, 1054, 1560)
-        walk = min(1, max(0, (t - pp[1] + 0.6) / 2.2))
-        r = robot(d, 975 - 105 * walk, 1760, 1.0, t, eye=(90, 190, 255), walk=1 if 0 < walk < 1 else 0)
-        line(d, [(r['rh'][0] + 20, r['rh'][1] - 120), (r['rh'][0] + 20, r['rh'][1] + 240)], 10, WOOD)  # the shovel, held upright
-        c.poly(d, [(r['rh'][0] - 10, r['rh'][1] + 230), (r['rh'][0] + 50, r['rh'][1] + 230), (r['rh'][0] + 40, r['rh'][1] + 310), (r['rh'][0], r['rh'][1] + 310)], (150, 150, 160), 5)
+        hay_wall(d, 26, 1054, 1420)
+        gate(d, 380, 700, 1150, 1420)
+        walk = min(1, t / max(0.5, T['dur'] - 0.4))
+        r = robot(d, 1000 - 380 * walk, 1800, 1.2, t, eye=(90, 190, 255), walk=1 if walk < 1 else 0)
+        line(d, [(r['rh'][0] + 20, r['rh'][1] - 140), (r['rh'][0] + 20, r['rh'][1] + 280)], 12, WOOD)
+        c.poly(d, [(r['rh'][0] - 10, r['rh'][1] + 270), (r['rh'][0] + 50, r['rh'][1] + 270), (r['rh'][0] + 40, r['rh'][1] + 350), (r['rh'][0], r['rh'][1] + 350)], (150, 150, 160), 5)
         seedling(d, r['lh'][0] - 10, r['lh'][1] + 10)
-        for name, x, look in (('priya', 140, 1), ('marcus', 330, 1), ('walt', 520, 1)):  # peeking over the gate
-            c.cast(d, name, x, 1640, s=1.0, la=-150, ra=150, look=look, face='o' if t > pp[3] else 'worried', t=t)
-        gate(d, 40, 640, 1420, 1860)
-        if t > pp[3]: starburst(d, 870, 1060, min(1, pop(t, pp[3])) * 0.6, 'BEEP?')
+    elif i == 8:
+        # their reaction: three faces over the gate
+        sky(d, 'day', 1150); ground(d, 1150)
+        for name, x in (('priya', 220), ('marcus', 540), ('walt', 860)):
+            c.cast(d, name, x, 1680, s=1.5, la=-150, ra=150, look=1, face='o', t=t)
+        gate(d, 26, 1054, 1300, 1860)
+        starburst(d, 540, 760, min(1, pop(t, g[0]['words'][1][0])) * 0.8, 'BEEP?!')
+    else:
+        # punch in: the robot holds up its seedling
+        sky(d, 'day', 1150); ground(d, 1150); hay_wall(d, 26, 1054, 1300)
+        r = robot(d, 540, 1850, 2.0, t, eye=(90, 190, 255))
+        seedling(d, r['lh'][0] + 40, r['lh'][1] + 60)
+        line(d, [(r['rh'][0] - 10, r['rh'][1] - 200), (r['rh'][0] - 10, 1860)], 14, WOOD)
+        for j in range(2):  # a little heart floats up
+            v = (t * 0.6 + j / 2) % 1
+            hx, hy = 820 + 30 * math.sin(t * 3 + j), 1000 - 260 * v
+            c.poly(d, [(hx, hy + 30), (hx - 34, hy - 6), (hx - 18, hy - 26), (hx, hy - 12), (hx + 18, hy - 26), (hx + 34, hy - 6)], (240, 90, 120), 4)
 
 if __name__ == '__main__':
-    c.main(sys.modules[__name__], [(0, .1), (0, .9), (1, .8), (2, .9), (3, .9), (4, .9), (5, .5), (5, .97)])
+    c.main(sys.modules[__name__], [(0, .5), (1, .8), (2, .7), (3, .8), (4, .8), (5, .9), (6, .9), (7, .8), (8, .8), (9, .5), (9, .97)])

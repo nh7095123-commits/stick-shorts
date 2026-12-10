@@ -459,7 +459,8 @@ def frame(ep, i, t, T):
     ov = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     sg = seg_at(T, t)
     cy = getattr(ep, 'CAPTION_Y', {}).get(i, 232)
-    if t >= T['segs'][0]['t0'] - 0.15 or i > 0:
+    ending = i == len(ep.SCENES) - 1 and ep.END_CARD and t > T['segs'][-1]['t1'] + 0.35  # the end card stands alone
+    if (t >= T['segs'][0]['t0'] - 0.15 or i > 0) and not ending:
         caption_box(d, 52, cy, wrap(sg["cap"].upper(), 44, 700))
     tag = ep.TAGS[i] if hasattr(ep, 'TAGS') else f'PART {ep.PART}'  # one-off stories show a per-scene badge (DAY 1...)
     rrect(d, W - 60 - ctw(tag, 36) - 36, cy, W - 60, cy + 62, r=8, fill=RED, w=6)
@@ -492,6 +493,15 @@ def preview(ep, timing, picks):
     for k, im in enumerate(ims): sheet.paste(im, (360 * k, 0))
     sheet.save(ep.HERE + '/out/preview.png')
 
+SFX = {'splash': "anoisesrc=d=0.6:c=pink:a=0.5,lowpass=f=1500,afade=t=out:st=0:d=0.6",
+       'whirr': "aevalsrc='0.22*sin(2*PI*(110+50*sin(2*PI*7*t))*t)':d=1.2:s=44100,afade=t=out:st=0.8:d=0.4",
+       'beep': "aevalsrc='0.2*sin(2*PI*1320*t)*lt(mod(t\\,0.2)\\,0.12)':d=0.42:s=44100",
+       'whoosh': "anoisesrc=d=0.5:c=white:a=0.3,bandpass=f=900:w=600,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.3"}
+def sfx_file(out, kind):
+    f = f'{out}/sfx_{kind}.wav'
+    if not os.path.exists(f): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', SFX[kind], '-ac', '2', '-ar', '44100', f], check=True)
+    return f
+
 def render(ep, timing):
     OUT = ep.HERE + '/out'; os.makedirs(OUT, exist_ok=True)
     parts = []
@@ -514,6 +524,9 @@ def render(ep, timing):
     for i, T in enumerate(timing):
         for tp in ep.pops(i, T):
             ins += ['-i', pw]
+            filt.append(f"[{n + 1}:a]adelay={int((T['start'] + tp) * 1000)}:all=1[a{n}]"); n += 1
+        for tp, kind in getattr(ep, 'sfx', lambda i, T: [])(i, T):  # optional sound effects: (time in scene, kind)
+            ins += ['-i', sfx_file(OUT, kind)]
             filt.append(f"[{n + 1}:a]adelay={int((T['start'] + tp) * 1000)}:all=1[a{n}]"); n += 1
     off = timing[-1]['start'] + timing[-1]['dur']
     fc = ';'.join(filt) + ';' + ''.join(f'[a{k}]' for k in range(n)) + f'amix=inputs={n}:normalize=0,apad=whole_dur={off}[a]'
