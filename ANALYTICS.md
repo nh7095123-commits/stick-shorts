@@ -24,6 +24,8 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 45% watched, 005 Pt 1 36% (of 48 s), both 41% still there at second 5; plain Part 1s
   25-29%. Two comic Part 1s; the comic engine is already the default, so nothing to change. But comic Parts 2-3 (004) did not hold (below).
+- Update 2026-12-10 midnight: with ~2x the views, 004 Pt 2 recovered to 29% at second 5 (29% watched) and Pt 3 sits at 28% (14% watched).
+  Still well under 005 Pt 1's 45%, so the gap shrank from ~4x to ~1.5x. Keep waiting on the 005 Pts 2-3 test.
 - Later parts lose cold viewers fast: 004 Pt 2 kept 10% at second 5 (22% watched), 004 Pt 3 24% at second 5 and 7% by second 9 (12% watched),
   versus 41% at second 5 for both comic Part 1s and for Dave's Now Pt 3. Lights War fell the same way (29% -> 25% -> 16% watched).
   TikTok also showed 004's later parts to few people (58 and 60 views vs 327 for Pt 1). Hunch: Part 2/3 openings that need Part 1
@@ -39,6 +41,31 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   One (paid) video; if the next full cut shows the same cliff, trim the hook and PART tag from parts 2-3 when joining.
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
+
+## 2026-12-10, midnight review (12:05am ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,023 | 6.8 s (25%) | 12% | 13.0 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 174 | 8.3 s (29%) | 22% | 4.6 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 135 | 8.8 s (30%) | 12% | 3.0 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 247 | 12.0 s (30%) | 10% | 6.9 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,718 | 12.3 s (13%) | 3% | 6.6 | 38 | 58 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 328 | 15.6 s (46%) | 24% | 5.2 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 126 | 10.6 s (29%) | 14% | 0.8 | 0 | 0 | 75% / 48% / 29% |
+| 004 Window Camera Pt 3 (comic) | 48 s | 109 | 6.5 s (14%) | 1% | 2.8 | 0 | 0 | 83% / 62% / 28% |
+| 005 Night Shift Pt 1 (comic; TikTok 8:00pm) | 48 s | 565 | 19.8 s (41%) | 19% | 9.0 | 0 | 0 | 77% / 59% / 45% |
+TikTok total 6,721 views (+515 since the 9pm review), 609 likes, 0 comments, 63 new followers (58 from the paid cut).
+Windsor's normal read was a 3-hour-old cache (identical to 9pm); a force-refresh read returned newer counts, used above.
+YouTube: still one row, Label Maker (iVZc3FJsH7c) 1 view; Analytics lag, nothing to compare.
+Best: Night Shift Pt 1, by far the best organic video yet: 565 views in 4 hours (3.4x in the last 3), 41% of 48 s watched,
+45% still there at second 5, 9.0 likes per 100 (best organic), curve slides slowly from 33% at 16 s to 19% at 40 s, no cliff.
+Office mystery with a supernatural-sounding promise ("signed by a man who retired two years ago") and comic style.
+Worst: Window Camera Pt 3 (14% watched, 1% to the end): halves from 62% to 28% between seconds 2 and 5, then 13% by second 10.
+Rules changed: none. Comic Part 1s are 2 for 2 (004, 005), and the later-parts gap shrank to ~1.5x as 004 Pts 2-3 got more views; neither meets
+the 3-video / 2x bar. Watching updated. Full-story cut (3b): 004's parts total 563, below Dave's Now; no cut.
+Look check: nothing has gone out yet on 12-10 (005 Pt 1 was checked at 9pm). Schedule: 005 Pts 2-3 due today; no TikTok part missing.
 
 ## 2026-12-09, evening review (run by hand, 9pm ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
