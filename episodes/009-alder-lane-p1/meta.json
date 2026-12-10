@@ -32,5 +32,13 @@
       "#gpsstory"
     ]
   },
-  "metricool": null
+  "metricool": {
+    "id": 462641726,
+    "uuid": "-7654978442954519039",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-7654978442954519039",
+    "post_time": "2026-12-10T19:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
+  }
 }
