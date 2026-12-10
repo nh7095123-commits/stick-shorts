@@ -46,6 +46,33 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   One (paid) video; if the next full cut shows the same cliff, trim the hook and PART tag from parts 2-3 when joining.
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
+- TikTok counts stalled overnight (2026-12-10 midday): Night Shift Pt 1 went 565 -> 574 in 12 hours after 565 in its first 4, and 005 Pt 2
+  shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
+  (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
+
+## 2026-12-10, midday review (12:05pm ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,025 | 6.8 s (25%) | 12% | 13.0 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 174 | 8.3 s (29%) | 22% | 4.6 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.8 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 248 | 11.9 s (30%) | 10% | 6.9 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,719 | 12.3 s (13%) | 3% | 6.6 | 38 | 58 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 328 | 15.6 s (45%) | 23% | 5.2 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 171 | 10.8 s (30%) | 14% | 1.2 | 0 | 0 | - |
+| 004 Window Camera Pt 3 (comic) | 48 s | 117 | 7.2 s (15%) | 2% | 2.6 | 0 | 0 | 82% / 61% / 29% |
+| 005 Night Shift Pt 1 (comic) | 48 s | 574 | 19.5 s (40%) | 19% | 8.9 | 1 | 0 | 76% / 58% / 45% |
+| 005 Night Shift Pt 2 (comic; TikTok 9:00am) | 50 s | 0 (~4 in curve) | - | - | - | 0 | 0 | too few views |
+TikTok total 6,788 views (+67 since midnight), 611 likes, 0 comments, 63 new followers (58 from the paid cut). Read from Windsor's cache (no force refresh on the plan).
+YouTube: still one row, Label Maker (iVZc3FJsH7c) 1 view; Analytics lag, nothing to compare.
+Best: Night Shift Pt 1 again (40% of 48 s watched, 45% still there at second 5, slow slide to 17% by 46 s, 8.9 likes per 100, best organic).
+Worst: Window Camera Pt 3 (15% watched, 2% to the end): same cliff as before, 61% -> 29% between seconds 2 and 5, 15% by 9; the attic opening loses cold viewers.
+Rules changed: none. The 005 Pt 2 test (recap opening) has ~4 viewers so far; nothing new reaches the 3-video / 2x bar.
+Full-story cut (3b): 004's parts total 616, below Dave's Now (already cut); 005 isn't finished. No cut.
+**Schedule problem: 005 Night Shift Pt 3 was rendered (short.mp4, 7:24am) but never scheduled (`metricool: null`), while Pt 2 went out at 9am
+saying "FOLLOW for Part 3: the ending".** This review doesn't publish; flagged to the owner.
 
 ## 2026-12-10, midnight review (12:05am ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
