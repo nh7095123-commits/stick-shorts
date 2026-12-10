@@ -181,3 +181,6 @@ On part 1 runs, add 2 or 3 lines from today's `ANALYTICS.md` section: the best s
 - Windsor.ai is now only for analytics (RUNBOOK 1a, REVIEW.md); never upload through it.
 
 shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release assets or delete uploaded ones.
+
+## Owner rule (Dec 9)
+- Do NOT use Higgsfield. The owner prefers our own comic engine style. series/build/ is a rejected experiment; do not reuse it.
