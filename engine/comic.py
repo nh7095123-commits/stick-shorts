@@ -459,7 +459,7 @@ def frame(ep, i, t, T):
     ov = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     sg = seg_at(T, t)
     cy = getattr(ep, 'CAPTION_Y', {}).get(i, 232)
-    ending = i == len(ep.SCENES) - 1 and ep.END_CARD and t > T['segs'][-1]['t1'] + 0.35  # the end card stands alone
+    ending = i == len(ep.SCENES) - 1 and ep.END_CARD and t > T['segs'][-1]['t1'] + getattr(ep, 'END_DELAY', 0.35)  # the end card stands alone
     if (t >= T['segs'][0]['t0'] - 0.15 or i > 0) and not ending:
         caption_box(d, 52, cy, wrap(sg["cap"].upper(), 44, 700))
     tag = ep.TAGS[i] if hasattr(ep, 'TAGS') else f'PART {ep.PART}'  # one-off stories show a per-scene badge (DAY 1...)
@@ -468,7 +468,7 @@ def frame(ep, i, t, T):
     last = len(ep.SCENES) - 1
     if i == last and ep.END_CARD:
         ty = getattr(ep, 'END_Y', 960)
-        sign(d, 540, ty, ep.END_CARD, pop(t, T['segs'][-1]['t1'] + 0.35), 66)
+        sign(d, 540, ty, ep.END_CARD, pop(t, T['segs'][-1]['t1'] + getattr(ep, 'END_DELAY', 0.35)), 66)
     if i == 0 and t < 1.8 and ep.HOOK:
         k = pop(t, -0.25, 0.25) * min(1, (1.8 - t) / 0.25) * (1 + 0.03 * math.sin(t * 18))
         if k > 0.05:
@@ -538,7 +538,7 @@ def main(ep, picks=None):
     timing = synth(ep)
     assert all(T['segs'][-1]['t1'] <= T['dur'] for T in timing)
     total = sum(T['dur'] for T in timing)
-    assert total < 60, total
+    assert total < getattr(ep, 'MAX_SECONDS', 60), total  # Shorts default; long one-offs raise it
     print('scene seconds:', [round(T['dur'], 2) for T in timing], 'total', round(total, 2))
     if sys.argv[1] == 'preview':
         preview(ep, timing, picks or [(i, u) for i in range(len(timing)) for u in (0.3, 0.9)])
