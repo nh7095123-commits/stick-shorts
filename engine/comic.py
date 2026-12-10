@@ -461,7 +461,7 @@ def frame(ep, i, t, T):
     cy = getattr(ep, 'CAPTION_Y', {}).get(i, 232)
     if t >= T['segs'][0]['t0'] - 0.15 or i > 0:
         caption_box(d, 52, cy, wrap(sg["cap"].upper(), 44, 700))
-    tag = f'PART {ep.PART}'
+    tag = ep.TAGS[i] if hasattr(ep, 'TAGS') else f'PART {ep.PART}'  # one-off stories show a per-scene badge (DAY 1...)
     rrect(d, W - 60 - ctw(tag, 36) - 36, cy, W - 60, cy + 62, r=8, fill=RED, w=6)
     ctext(d, W - 60 - (ctw(tag, 36) + 36) / 2, cy + 31, tag, 36, WHITE)
     last = len(ep.SCENES) - 1
