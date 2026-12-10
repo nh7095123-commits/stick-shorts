@@ -23,6 +23,8 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 
 4. **Owner verdict 2026-12-10: the low-poly style and The Shoe Drop (007) were pulled before posting** as "not engaging, bored in the
    first two seconds". Back to the comic style; open every Part 1 on action plus suspense (see RUNBOOK "Style").
+   Same day the owner also pulled 008 (Grandma's attic, cosy-creepy with a funny streamer twist) as "not suspenseful enough",
+   and picked 009 (a GPS that keeps routing to a stranger's house) from three suspense pitches. Lean suspense: real stakes, dread that builds.
 
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 45% watched, 005 Pt 1 36% (of 48 s), both 41% still there at second 5; plain Part 1s

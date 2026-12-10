@@ -40,5 +40,7 @@
     "networks": [
       "youtube"
     ]
-  }
+  },
+  "skipped": true,
+  "skip_note": "Pulled by the owner 2026-12-10 (\"not a big fan, more suspenseful\"); Metricool post set to draft."
 }

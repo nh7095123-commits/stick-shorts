@@ -1,3 +1,5 @@
+**Pulled by the owner 2026-12-10 (wanted more suspense): not made further. Part 1 set to draft in Metricool; no Parts 2-3.**
+
 # The Footsteps in Grandma's Attic
 
 Category: family (new category; 005 was work, 007 neighbours and was pulled by the owner on 2026-12-10 as "not engaging, bored in the first two seconds").
