@@ -94,7 +94,7 @@ def shot_b(t, u):  # low close-up: one red sneaker
 def shot_c(t, u):  # she holds it up: not mine
     tris = []; porch(tris)
     l, r = person(tris, MIA_DOOR, 'mia', mix(pose('look_down'), pose('hold'), u / 0.4), 'worried', t)
-    shoe(tris, r @ T(0, -0.02, 0.05) @ Rx(-0.4), 'sneaker')
+    shoe(tris, T(*L.pos(r)) @ T(0, -0.08, 0.05) @ Ry(1.2), 'sneaker')  # held upright, side-on, so the red shows
     return tris, (0.1, 1.5, 1.7), (0, 1.35, -0.4), SKY_DAY
 
 def shot_d(t, u):  # next morning: a boot
@@ -103,7 +103,7 @@ def shot_d(t, u):  # next morning: a boot
     shoe(tris, T(-0.1, 0.32, -0.15) @ Ry(-0.3), 'boot')
     return tris, (-1.6, 1.6, 4.0), (0, 1.0, -0.3), SKY_DAY
 
-ROW = [('sneaker', -1.0, 0), ('boot', -0.5, 0), ('slipper', 0.0, 26), ('heel', 0.5, 28), ('baby', 0.95, 32)]
+ROW = [('sneaker', -0.46, 0), ('boot', -0.23, 0), ('slipper', 0.0, 26), ('heel', 0.23, 28), ('baby', 0.44, 32)]
 
 def shoe_row(tris, t, y=0.32, z=0.6):
     for kind, x, wi in ROW:
@@ -113,7 +113,7 @@ def shoe_row(tris, t, y=0.32, z=0.6):
 
 def shot_e(t, u):  # the shoes pile up one by one
     tris = []; porch(tris); shoe_row(tris, t)
-    return tris, (1.6 - 0.6 * u / 5, 0.9, 2.1), (0, 0.35, 0.5), SKY_DAY
+    return tris, (0.25 - 0.15 * u / 5, 1.0, 2.5), (0, 0.35, 0.5), SKY_DAY
 
 def shot_f(t, u):  # she sits on the step next to the odd shoes
     tris = []; porch(tris)
@@ -163,12 +163,12 @@ def shot_l(t, u):  # her face, looking up
     return tris, (0.1, 1.45, 1.2), (0, 1.6, -0.6), SKY_NIGHT
 
 SHOTS = [(0.0, shot_a), (at(10) - 0.1, shot_b), (at(12) - 0.1, shot_c), (at(17) - 0.1, shot_d), (at(24) - 0.1, shot_e),
-         (at(34) - 0.1, shot_f), (at(39) - 0.1, shot_g), (at(48) - 0.1, shot_h), (at(56) - 0.1, shot_i), (at(65) - 0.1, shot_j),
+         (at(34) - 0.1, shot_f), (at(39) - 0.1, shot_g), (at(48) - 0.1, shot_h), (at(56) - 0.1, shot_i),
          (at(71) - 0.1, shot_k), (at(73) - 0.05, shot_l)]
 
 def overlay(img, t):
     """CCTV look for the camera shots: green-grey, scanlines, REC and a timestamp."""
-    if not (SHOTS[8][0] <= t < SHOTS[10][0]): return img
+    if not (SHOTS[8][0] <= t < SHOTS[9][0]): return img
     a = np.asarray(img, float).mean(axis=2, keepdims=True)
     a = np.concatenate([a * 0.9, a * 1.25, a * 0.9], axis=2) + 20
     a[::8] *= 0.75
