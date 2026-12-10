@@ -33,5 +33,13 @@
       "#crowstory"
     ]
   },
-  "metricool": null
+  "metricool": {
+    "id": 462371400,
+    "uuid": "9039882946773140543",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=9039882946773140543",
+    "post_time": "2026-12-11T09:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
+  }
 }
