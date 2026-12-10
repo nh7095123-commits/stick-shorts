@@ -184,3 +184,7 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
 
 ## Owner rule (Dec 9)
 - Do NOT use Higgsfield. The owner prefers our own comic engine style. series/build/ is a rejected experiment; do not reuse it.
+
+## Style (Dec 10)
+- New stories use the low-poly 3D style: engine/lowpoly.py (cast in 3D, one big word per caption, END_CARD lines). Example: episodes/007-shoe-drop-p1/make.py.
+- Keep stories tight; no over-explaining. Same 3-part twist format, caption follow lines and hashtags as before.
