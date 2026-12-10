@@ -22,9 +22,15 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    for Lights War Pts 2-3. Supports Lessons 2 and 3 together; still can't separate them.
 
 ## Watching
-- Comic style (004 Pt 1, first comic-style video) holds best so far: 44% of 34 s watched on average, 24% full watch, 41% still
-  there at second 5 and flat after that (21% at the end). Plain-style videos: 16-30% watched. Only 5 hours old (early viewers are
-  warmer; Label Maker fell from 11.3 s to 6.8 s as it spread). Recheck at 24 h and with Pt 2.
+- Comic style holds best on Part 1s: 004 Pt 1 45% watched, 005 Pt 1 36% (of 48 s), both 41% still there at second 5; plain Part 1s
+  25-29%. Two comic Part 1s; the comic engine is already the default, so nothing to change. But comic Parts 2-3 (004) did not hold (below).
+- Later parts lose cold viewers fast: 004 Pt 2 kept 10% at second 5 (22% watched), 004 Pt 3 24% at second 5 and 7% by second 9 (12% watched),
+  versus 41% at second 5 for both comic Part 1s and for Dave's Now Pt 3. Lights War fell the same way (29% -> 25% -> 16% watched).
+  TikTok also showed 004's later parts to few people (58 and 60 views vs 327 for Pt 1). Hunch: Part 2/3 openings that need Part 1
+  ("HE WASN'T WATCHING ME...", "So there it was, behind the beam") lose For You viewers who never saw it; Dave's Pt 3 ("I CAUGHT HIM AT 2AM",
+  "I caught Dave at 2am holding my hoodie") held. Only ~60 views each, hours old. Test: 005 Pts 2-3 open with plain recaps naming the setup
+  ("So someone was logged into my work computer at 11:52 P.M."). If they hold ~40% at second 5 and 004's don't recover, make it a rule:
+  Part 2/3 hook and first line must make sense to someone who never saw Part 1.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -33,6 +39,31 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   One (paid) video; if the next full cut shows the same cliff, trim the hook and PART tag from parts 2-3 when joining.
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
+
+## 2026-12-09, evening review (run by hand, 9pm ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,023 | 6.8 s (25%) | 12% | 13.0 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 174 | 8.3 s (29%) | 22% | 4.6 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 135 | 8.9 s (30%) | 12% | 3.0 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 247 | 12.0 s (30%) | 11% | 6.9 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,718 | 12.4 s (13%) | 3% | 6.6 | 38 | 58 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 327 | 15.4 s (45%) | 23% | 5.2 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic; TikTok 10:49am) | 36 s | 58 | 7.8 s (22%) | 14% | 0 | 0 | 0 | 72% / 28% / 10% |
+| 004 Window Camera Pt 3 (comic; TikTok 1:59pm) | 48 s | 60 | 5.7 s (12%) | 0% | 5.0 | 0 | 0 | 82% / 60% / 24% |
+| 005 Night Shift Pt 1 (comic; TikTok 8:00pm) | 48 s | 168 | 17.2 s (36%) | 21% | 4.8 | 0 | 0 | 73% / 53% / 41% |
+TikTok total 6,206 views (+293 since midday), 565 likes, 0 comments, 63 new followers (58 from the paid cut).
+YouTube: first row at last: Label Maker (iVZc3FJsH7c) 1 view in the 28-day window; Analytics is still days behind, nothing to compare yet.
+Best: Night Shift Pt 1 (168 views in its first hour, 36% of 48 s watched, 21% to the end, flat 18-20% from second 35 to the end card).
+Comic style, a mystery promise in the hook ("SOMEONE DOES MY JOB AT NIGHT") and a fast first scene. Worst: Window Camera Pt 3 (12% watched,
+nobody to the end): it opens mid-scene in a dark attic ("So there it was, behind the beam") and loses 76% by second 5.
+Rules changed: none. The later-parts drop is a 2-4x gap but on ~60 views each, a few hours old; added to Watching with a test (005 Pts 2-3).
+Full-story cut (3b): story 004 is finished but its parts total 445 TikTok views, below Dave's Now (already cut). No cut.
+Look check (004 Pts 2-3, 005 Pt 1; 6 frames each plus 004 Pt 3's last 8 s): clean. Faces clear, captions inside the safe lines,
+the phone text on 004 Pt 3's end arrives before the end card. Nothing to fix.
+Schedule: no TikTok part missing; 005 Pt 2 and Pt 3 are rendered for tomorrow.
 
 ## 2026-12-09, midday review (TikTok; YouTube no data yet)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
