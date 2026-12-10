@@ -1,3 +1,5 @@
+**Pulled by the owner 2026-12-10: not made further. Parts 1-2 set to draft in Metricool; no Part 3.**
+
 # The Shoe Drop
 
 Category: neighbours / mystery (Part 1 made 2026-12-10 07:34 by an earlier session, which left no story file; this file was written by the 07:41 run from Part 1's narration).

@@ -21,6 +21,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Rechecked 2026-12-09: story 003's parts (TikTok captions, posted ~4 h apart) got 3.0 and 6.9 likes per 100 views vs 0.7-1.3
    for Lights War Pts 2-3. Supports Lessons 2 and 3 together; still can't separate them.
 
+4. **Owner verdict 2026-12-10: the low-poly style and The Shoe Drop (007) were pulled before posting** as "not engaging, bored in the
+   first two seconds". Back to the comic style; open every Part 1 on action plus suspense (see RUNBOOK "Style").
+
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 45% watched, 005 Pt 1 36% (of 48 s), both 41% still there at second 5; plain Part 1s
   25-29%. Two comic Part 1s; the comic engine is already the default, so nothing to change. But comic Parts 2-3 (004) did not hold (below).

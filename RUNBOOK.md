@@ -185,6 +185,8 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
 ## Owner rule (Dec 9)
 - Do NOT use Higgsfield. The owner prefers our own comic engine style. series/build/ is a rejected experiment; do not reuse it.
 
-## Style (Dec 10)
-- New stories use the low-poly 3D style: engine/lowpoly.py (cast in 3D, one big word per caption, END_CARD lines). Example: episodes/007-shoe-drop-p1/make.py.
-- Keep stories tight; no over-explaining. Same 3-part twist format, caption follow lines and hashtags as before.
+## Style (Dec 10, owner's decision)
+- Comic style (engine/comic.py) is the channel's style. The low-poly 3D style (engine/lowpoly.py, story 007 The Shoe Drop) was tried on Dec 10 and
+  rejected by the owner: "not really engaging, bored in the first two seconds". Do not use lowpoly for new stories.
+- Every Part 1 must grab in the first two seconds: hook card plus a character reacting to something happening on screen from frame one
+  (e.g. 008: Zoe bolts up in bed as footsteps creak across the ceiling), and a mystery with real stakes, not a slow walk-up.
