@@ -190,3 +190,7 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
   rejected by the owner: "not really engaging, bored in the first two seconds". Do not use lowpoly for new stories.
 - Every Part 1 must grab in the first two seconds: hook card plus a character reacting to something happening on screen from frame one
   (e.g. 008: Zoe bolts up in bed as footsteps creak across the ceiling), and a mystery with real stakes, not a slow walk-up.
+
+## Characters (Dec 10, owner rule)
+- Only two recurring leads: Mia (female narrator, Veda voice) and Hale (male narrator, Logan voice). The lead's gender matches the voice.
+- Every side character is a NEW random extra per story: `lowpoly.extra(seed)` (new seed each story). Don't reuse Zoe, Dave, Walt, Priya, Marcus or Rose as side characters, so stories don't feel repetitive.

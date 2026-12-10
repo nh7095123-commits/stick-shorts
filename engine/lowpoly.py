@@ -74,6 +74,23 @@ CAST = {
     'dave':   dict(skin=PEACH, hair='curly', hair_col=(196, 96, 40), top=(70, 160, 80), bottom='pants', bottom_col=(70, 90, 140)),
     'walt':   dict(skin=(232, 196, 166), hair='bald', hair_col=(205, 205, 210), top=(140, 96, 60), bottom='pants', bottom_col=(110, 100, 90), specs=True, mustache=True),
 }
+MAINS = ('mia', 'hale')  # the recurring leads; everyone else is a one-off extra
+
+def extra(seed, sex=None):
+    """A random one-off side character (same seed -> same look). Registers it in CAST and returns its key."""
+    import random
+    r = random.Random(seed)
+    sex = sex or r.choice('fm')
+    key = f'extra{seed}'
+    skins = [PEACH, (232, 190, 160), (214, 160, 120), (176, 120, 84), (150, 98, 66), (110, 72, 48)]
+    hairs = [(30, 24, 22), (70, 46, 30), (120, 80, 44), (196, 96, 40), (220, 190, 120), (200, 200, 205)]
+    tops = [(214, 50, 50), (60, 130, 220), (70, 160, 80), (245, 146, 30), (150, 100, 170), (40, 40, 48), (240, 240, 236), (230, 200, 60)]
+    CAST[key] = dict(skin=r.choice(skins), hair=r.choice(['long', 'curly', 'ponytail', 'bun'] if sex == 'f' else ['swept', 'buzz', 'curly', 'bald']),
+                     hair_col=r.choice(hairs), top=r.choice(tops), bottom=r.choice(['skirt', 'pants']) if sex == 'f' else 'pants',
+                     bottom_col=r.choice([(40, 60, 140), (54, 58, 70), (110, 100, 90), (90, 70, 110), (60, 90, 150)]),
+                     specs=r.random() < 0.25, mustache=sex == 'm' and r.random() < 0.2)
+    return key
+
 POSE0 = dict(aL=0.12, aR=0.12, fL=0.0, fR=0.0, bend=0.0, head=0.0, turn=0.0, sit=0.0)
 POSES = {
     'stand': {}, 'wave': dict(aR=2.6, head=-0.1), 'shrug': dict(aL=0.7, aR=0.7, fL=0.9, fR=0.9, head=0.1),
