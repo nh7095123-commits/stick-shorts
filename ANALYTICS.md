@@ -37,6 +37,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
 - Lesson 5 check: 009 Pt 3's first line ("So twenty pairs of glowing eyes were coming at me in the dark") doesn't name the GPS / dead-end house setup
   (it was made before the rule). If it holds under ~30% at second 5 while 009 Pt 2 ("So my used car's GPS had led me to a house...") holds ~40%+, that confirms Lesson 5.
+  12-11 midday: 009 Pt 2 held 46% at second 5 (186 views), the third setup-naming later part at 37-48%. Pt 3 (TikTok due 2pm) is the other half of the test.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -48,6 +49,35 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - TikTok counts stalled overnight (2026-12-10 midday): Night Shift Pt 1 went 565 -> 574 in 12 hours after 565 in its first 4, and 005 Pt 2
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
+  12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-11, midday review (12:05pm ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,028 | 6.8 s (25%) | 12% | 12.9 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 177 | 8.2 s (29%) | 22% | 4.5 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.7 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 249 | 11.9 s (30%) | 10% | 6.8 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,722 | 12.3 s (13%) | 3% | 6.6 | 38 | 60 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 331 | 15.3 s (45%) | 23% | 5.1 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 194 | 10.0 s (27%) | 13% | 1.0 | 0 | 0 | - |
+| 004 Window Camera Pt 3 (comic) | 48 s | 117 | 7.2 s (15%) | 2% | 2.6 | 0 | 0 | - |
+| 005 Night Shift Pt 1 (comic) | 48 s | 577 | 19.4 s (40%) | 19% | 8.8 | 1 | 0 | - |
+| 005 Night Shift Pt 2 (comic) | 50 s | 217 | 19.7 s (40%) | 22% | 5.5 | 0 | 0 | - |
+| 005 Night Shift Pt 3 (comic) | 48 s | 130 | 12.2 s (26%) | 14% | 6.2 | 0 | 0 | 79% / 60% / 37% |
+| 009 Alder Lane Pt 1 (comic) | 45 s | 208 | 17.2 s (39%) | 18% | 2.9 | 2 | 0 | 77% / 62% / 43% |
+| 009 Alder Lane Pt 2 (comic; TikTok 9:00am) | 40 s | 186 | 13.5 s (34%) | 13% | 3.8 | 0 | 0 | 83% / 72% / 46% |
+TikTok total 7,568 views (+236 since midnight), 644 likes, 0 comments, 65 new followers (60 from the paid cut). Live read (no cache age).
+YouTube: unchanged, 4 rows, 7 views in 28 days (mnAiDko1044 4, iVZc3FJsH7c 2, bgq1oTqPHs4 1, pVo_NAolCdU 0). Analytics lag; most parts still `video_id: null`.
+Best: 009 Alder Lane Pt 2: 186 views in 3 hours (the fastest later part yet; 005 Pt 2 had ~4 at the same point), 46% still there at second 5,
+34% of 40 s watched. It opens by naming the setup ("So my used car's GPS had led me to a house..."), as Lesson 5 asks. Its curve slides
+from 72% at 2 s to 46% at 5 s, then flattens (28-31% from 9 s to 15 s); no cliff.
+Worst: 004 Window Camera Pt 2 / Pt 3 (1.0 and 2.6 likes per 100; Pt 3 15% watched), no change.
+009 Pt 1 likes stay low (2.9 per 100 vs 8.8 for 005 Pt 1) despite the same hold: suspense holds viewers but earns fewer likes than the office mystery. One story; watching.
+Rules changed: none (the midnight run changed Lesson 5 today). Full-story cut (3b): 009 isn't finished on TikTok; 005 qualifies but this review never makes videos (flagged at midnight).
+Look check: nightly only. Schedule: 009 Pt 3 TikTok due 2pm, 010 Extra Floor Pt 1 at 7pm. 0 comments to reply to.
 
 ## 2026-12-11, 7:41am part 1 run
 Numbers barely moved since midnight (TikTok cache): 009 Alder Lane Pt 1 205 views (+4), 005 Pt 1 576. No new rule.
