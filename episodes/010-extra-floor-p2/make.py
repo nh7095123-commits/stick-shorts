@@ -26,7 +26,7 @@ JACKET, MHAIR, SKIN = c.MSHIRT, c.MHAIR, (246, 236, 226)
 
 def panels(i, t, T):
     if i == 0: return [(TOP, 'speed', (14, 14, 18), (24, 24, 30)), (BOT, 'speed', p1.STEEL3, p1.STEEL)]
-    if i in (1, 2, 4, 6): return [(ONE, 'office', (540, 900), EERIE)]
+    if i in (1, 2, 4, 6, 7): return [(ONE, 'office', (540, 900), EERIE)]
     if i == 3: return [(ONE, 'speed', (40, 60, 52), (52, 76, 66))]
     if i == 5: return [(TOP, 'office', (540, 900), EERIE), (BOT, 'speed', (40, 60, 52), (52, 76, 66))]
     return [(ONE, 'speed', (10, 30, 24), (16, 42, 34))]
@@ -66,8 +66,8 @@ def desk_back(d, x, y, t, s=1.0, typing=True, turn=0.0):
     rrect(d, x - 150 * s * sq, y - 330 * s, x + 150 * s * sq, y + 120 * s, r=30, fill=(40, 40, 46), w=8)  # chair back
     rrect(d, x - 130 * s * sq, y - 300 * s, x + 130 * s * sq, y + 40 * s, r=40, fill=JACKET, w=8)  # shoulders
     hy = y - 360 * s
-    d.ellipse([P(x - 84 * s * sq), P(hy - 96 * s), P(x + 84 * s * sq), P(hy + 84 * s)], fill=MHAIR, outline=INK, width=P(8))
-    for sx in (-1, 1): circ(d, x + sx * 88 * s * sq, hy, 18 * s, fill=SKIN, w=6)  # ears
+    d.ellipse([P(x - 84 * s), P(hy - 96 * s), P(x + 84 * s), P(hy + 84 * s)], fill=MHAIR, outline=INK, width=P(8))
+    for sx in (-1, 1): circ(d, x + sx * 88 * s * (1 if sx < 0 else 1 - 1.2 * (1 - sq)), hy, 18 * s, fill=SKIN, w=6)  # ears; the right one slides in as he turns
     if typing:
         for sx in (-1, 1):
             k = math.sin(t * 22 + sx) * 6
@@ -117,6 +117,10 @@ def scene(d, i, t, T):
         desk_back(d, 540, 1620, t, 1.25, typing=t < pp[0], turn=turn * 0.5)
     else:
         # the double's face, smiling: it's Hale
+        # the double, turned round in Hale's chair at Hale's desk, smiling
+        rrect(d, 120, 820, 960, 1240, r=12, fill=(30, 34, 40), w=8)  # his monitor behind him
+        rrect(d, 140, 840, 940, 1220, r=6, fill=(150, 220, 200), w=0, outline=None)
+        rrect(d, 330, 1040, 750, 1700, r=40, fill=(40, 40, 46), w=8)  # chair back
         c.cast(d, 'hale', 540, 1850, s=2.0, la=-20, ra=-20, look=0, face='smile', t=t)  # a calm smile is creepier than a scowl
 
 if __name__ == '__main__':
