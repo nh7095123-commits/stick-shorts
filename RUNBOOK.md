@@ -44,6 +44,8 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 - Split it into 3 parts of **35 to 50 seconds spoken** each (about 90 to 130 words). Each part must stand on its own:
   - Part 1: hook in the first line, ends on a cliffhanger.
   - Parts 2 and 3: open with a one-line recap ("So my neighbour had stolen my parking spot..."), then move the story on.
+    The HOOK card and the first line must make sense to someone who never saw Part 1 (ANALYTICS Lesson 5): name the setup in plain words
+    ("So someone was logged into my work computer at 11:52 P.M."), no bare "he/it/there" that points back to Part 1 ("HE WASN'T WATCHING ME...", "So there it was, behind the beam").
   - Parts 1 and 2 end on a cliffhanger; part 3 ends on the payoff.
 - **The narrator matches the voice (owner's rule, 2026-12-08).** A female voice (Veda) gets a woman narrator and a story told from her side;
   a male voice gets a man narrator (draw him with `guy()`). Write the story around that person, not a gender-swapped copy.

@@ -26,18 +26,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Same day the owner also pulled 008 (Grandma's attic, cosy-creepy with a funny streamer twist) as "not suspenseful enough",
    and picked 009 (a GPS that keeps routing to a stranger's house) from three suspense pitches. Lean suspense: real stakes, dread that builds.
 
+5. **Parts 2 and 3 must make sense to someone who never saw Part 1** (rule since 2026-12-11). TikTok shows later parts to cold For You viewers.
+   Openings that name the setup held 37-48% at second 5: 005 Pt 2 ("MY CURSOR WAS MOVING BY ITSELF" + "So someone was logged into my work
+   computer at 11:52 P.M.") 48%, 005 Pt 3 ("So the man who retired two years ago...") 37%, Dave's Now Pt 3 ("I caught Dave at 2am holding my hoodie") 41%.
+   Openings that lean on Part 1 held 29%: 004 Pt 2 ("HE WASN'T WATCHING ME...") and 004 Pt 3 ("So there it was, behind the beam"), unchanged with 3x the views.
+   005 Pt 2 also watched 38% of 50 s vs 29% / 15% for 004 Pts 2-3. See RUNBOOK step 2 (parts 2 and 3).
+
 ## Watching
-- Comic style holds best on Part 1s: 004 Pt 1 45% watched, 005 Pt 1 36% (of 48 s), both 41% still there at second 5; plain Part 1s
-  25-29%. Two comic Part 1s; the comic engine is already the default, so nothing to change. But comic Parts 2-3 (004) did not hold (below).
-- Update 2026-12-10 midnight: with ~2x the views, 004 Pt 2 recovered to 29% at second 5 (29% watched) and Pt 3 sits at 28% (14% watched).
-  Still well under 005 Pt 1's 45%, so the gap shrank from ~4x to ~1.5x. Keep waiting on the 005 Pts 2-3 test.
-- Later parts lose cold viewers fast: 004 Pt 2 kept 10% at second 5 (22% watched), 004 Pt 3 24% at second 5 and 7% by second 9 (12% watched),
-  versus 41% at second 5 for both comic Part 1s and for Dave's Now Pt 3. Lights War fell the same way (29% -> 25% -> 16% watched).
-  TikTok also showed 004's later parts to few people (58 and 60 views vs 327 for Pt 1). Hunch: Part 2/3 openings that need Part 1
-  ("HE WASN'T WATCHING ME...", "So there it was, behind the beam") lose For You viewers who never saw it; Dave's Pt 3 ("I CAUGHT HIM AT 2AM",
-  "I caught Dave at 2am holding my hoodie") held. Only ~60 views each, hours old. Test: 005 Pts 2-3 open with plain recaps naming the setup
-  ("So someone was logged into my work computer at 11:52 P.M."). If they hold ~40% at second 5 and 004's don't recover, make it a rule:
-  Part 2/3 hook and first line must make sense to someone who never saw Part 1.
+- Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
+  Three comic Part 1s now; the comic engine is already the default, so nothing to change.
+- Lesson 5 check: 009 Pt 3's first line ("So twenty pairs of glowing eyes were coming at me in the dark") doesn't name the GPS / dead-end house setup
+  (it was made before the rule). If it holds under ~30% at second 5 while 009 Pt 2 ("So my used car's GPS had led me to a house...") holds ~40%+, that confirms Lesson 5.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -49,6 +48,36 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - TikTok counts stalled overnight (2026-12-10 midday): Night Shift Pt 1 went 565 -> 574 in 12 hours after 565 in its first 4, and 005 Pt 2
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
+
+## 2026-12-11, midnight review (12:05am ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,028 | 6.8 s (25%) | 12% | 12.9 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 177 | 8.2 s (29%) | 22% | 4.5 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.7 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 249 | 11.9 s (30%) | 10% | 6.8 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,722 | 12.3 s (13%) | 3% | 6.6 | 38 | 60 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 330 | 15.4 s (45%) | 23% | 5.2 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 180 | 10.5 s (29%) | 14% | 1.1 | 0 | 0 | 69% / 45% / 29% |
+| 004 Window Camera Pt 3 (comic) | 48 s | 117 | 7.2 s (15%) | 2% | 2.6 | 0 | 0 | 82% / 61% / 29% |
+| 005 Night Shift Pt 1 (comic) | 48 s | 575 | 19.4 s (40%) | 19% | 8.9 | 1 | 0 | - |
+| 005 Night Shift Pt 2 (comic; TikTok 9:00am) | 50 s | 193 | 18.8 s (38%) | 21% | 6.2 | 0 | 0 | 78% / 68% / 48% |
+| 005 Night Shift Pt 3 (comic; TikTok 2:00pm) | 48 s | 128 | 12.1 s (25%) | 15% | 6.3 | 0 | 0 | 78% / 60% / 37% |
+| 009 Alder Lane Pt 1 (comic; TikTok 7:00pm) | 45 s | 201 | 17.6 s (39%) | 18% | 3.0 | 2 | 0 | 78% / 62% / 42% |
+TikTok total 7,332 views (+544 since the 12-10 midday review), 637 likes, 0 comments, 65 new followers (60 from the paid cut). Windsor read is its cache (no force refresh on the plan).
+YouTube: 4 rows, 7 views in 28 days: mnAiDko1044 4 (75% viewed), iVZc3FJsH7c (Label Maker) 2, bgq1oTqPHs4 1, pVo_NAolCdU (Dave's Now Pt 2) 0.
+mnAiDko1044 and bgq1oTqPHs4 aren't in any meta.json (most parts still have `video_id: null`), so they can't be matched. Still Analytics lag; nothing to compare.
+Best: 005 Night Shift Pt 2: the first later part to hold like a Part 1 (48% at second 5, 38% of 50 s watched, 21% to the end, 6.2 likes per 100).
+It opens with a hook and recap a cold viewer understands ("MY CURSOR WAS MOVING BY ITSELF"; "So someone was logged into my work computer at 11:52 P.M.").
+Worst: Window Camera Pt 3 again (15% watched, 2% to the end; 29% at second 5).
+009 Alder Lane Pt 1 (suspense pick): holds like the other comic Part 1s (42% at second 5, 39% watched, slow slide, 10% at the end card) but only 201 views in 5 hours vs 565 for 005 Pt 1 in 4.
+005 Pt 1 stalled again (574 -> 575 in 12 h): the cache may be stale, or TikTok stopped pushing it after day 1.
+**Rule changed: Lesson 5 / RUNBOOK step 2 — Part 2 and 3 hook cards and first lines must make sense without Part 1** (the Watching test passed: 005 Pts 2-3 at 48% / 37% vs 004's 29% / 29%).
+Full-story cut (3b): story 005 qualifies (parts total 896, highest organic finished story this week; Pt 1 575 vs median 187). Not made: this scheduled review is set never to make videos. Flagged to the owner.
+Look check (005 Pt 2, 005 Pt 3, 009 Pt 1; 6 frames each): clean. Faces clear, captions inside the safe lines, no clipping; 009's trip-history list runs off its panel bottom by design (a scrolling list).
+Schedule: 009 Pts 2-3 go out on YouTube at 9am and 2pm today; TikTok is by hand. Story 005 is complete on TikTok. 0 comments to reply to.
 
 ## 2026-12-10, midday review (12:05pm ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
