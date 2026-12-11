@@ -1,7 +1,18 @@
 {
   "title": "The email I sent myself at 3:13 AM (Part 3) #shorts",
   "description": "I ran from the 13th floor that doesn't exist... and the next morning there was an email in my inbox. From me. 😨\n👉 Missed it? Parts 1 and 2 are on my page. FOLLOW for a new story every day\n\nWould you ever take that elevator again? Tell me in the comments 👇\nNew story every day on Plot Twist Comics.\n\n#storytime #animatedstory #creepystory",
-  "tags": ["storytime", "creepy", "elevator", "13th floor", "office", "doppelganger", "mystery", "scary story", "animation", "shorts"],
+  "tags": [
+    "storytime",
+    "creepy",
+    "elevator",
+    "13th floor",
+    "office",
+    "doppelganger",
+    "mystery",
+    "scary story",
+    "animation",
+    "shorts"
+  ],
   "category_id": "23",
   "premise": "Hale flees the impossible 13th floor down the stairs; next morning the manager swears there is no 13th floor, and his inbox holds an email from his own account, sent at 3:13 AM: \"Stop taking the elevator.\"",
   "story": "010-extra-floor",
@@ -10,7 +21,26 @@
   "style": "comic",
   "video_id": null,
   "hashtags": {
-    "youtube": ["#storytime", "#animatedstory", "#creepystory"],
-    "tiktok": ["#storytime", "#animatedstory", "#creepystory", "#creepy", "#13thfloor"]
+    "youtube": [
+      "#storytime",
+      "#animatedstory",
+      "#creepystory"
+    ],
+    "tiktok": [
+      "#storytime",
+      "#animatedstory",
+      "#creepystory",
+      "#creepy",
+      "#13thfloor"
+    ]
+  },
+  "metricool": {
+    "id": 464556480,
+    "uuid": "1576887008000952079",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=1576887008000952079",
+    "post_time": "2026-12-12T14:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
   }
 }
