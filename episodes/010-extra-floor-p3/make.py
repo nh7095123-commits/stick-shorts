@@ -95,7 +95,12 @@ def scene(d, i, t, T):
     elif i == 1:
         # the double rises from the chair; the real Hale backs away, terrified
         up = min(1, max(0, (t - pp[1]) / 0.8))
-        rrect(d, 600, 1280, 900, 1720, r=30, fill=(40, 40, 46), w=8)  # the chair, behind him
+        # his office chair, behind him: backrest, seat, pole, five-star base on wheels
+        rrect(d, 630, 1290, 870, 1560, r=40, fill=(40, 40, 46), w=8)
+        rrect(d, 600, 1560, 900, 1620, r=16, fill=(52, 52, 60), w=8)
+        rrect(d, 736, 1620, 764, 1730, r=6, fill=(90, 92, 100), w=6)
+        line(d, [(620, 1760), (750, 1730), (880, 1760)], 14, (60, 60, 68))
+        for wx in (620, 750, 880): circ(d, wx, 1772, 16, fill=INK, w=4)
         c.cast(d, 'hale', 750, 1800 - 160 * (1 - up), s=1.15, la=-20, ra=-20, look=-1, face='smile', t=t)
         c.cast(d, 'hale', 230, 1820, s=1.2, la=-150, ra=-20, look=1, face='scared', lean=-8, t=t)
     elif i == 2:
@@ -114,8 +119,12 @@ def scene(d, i, t, T):
         if t > pp[1]: sign(d, 540, 860, '12 FLOORS. THAT\'S IT.', min(1, pop(t, pp[1])), 46, YEL, INK)
     elif i == 4:
         # back at his desk, the monitor glows; he clicks into his email
-        c.cast(d, 'hale', 540, 1900, s=1.3, la=-20, ra=-20, look=0, face='worried', t=t)
-        rrect(d, 80, 1640, 1000, 1700, r=8, fill=(150, 104, 70), w=7)  # desk edge at his waist
+        c.cast(d, 'hale', 540, 1790, s=1.3, la=-20, ra=-20, look=0, face='worried', t=t)
+        # his desk, from the front: top at his waist, front panel to the floor, keyboard and mug on top
+        rrect(d, 120, 1690, 960, 1856, r=6, fill=(120, 82, 54), w=7)
+        rrect(d, 70, 1640, 1010, 1700, r=8, fill=(150, 104, 70), w=7)
+        rrect(d, 380, 1612, 700, 1642, r=6, fill=(70, 72, 80), w=5)
+        rrect(d, 800, 1570, 860, 1642, r=8, fill=(230, 90, 70), w=5)
         if t > pp[0]: sign(d, 540, 800, 'INBOX (1)', min(1, pop(t, pp[0])), 60, RED, WHITE)
     elif i == 5:
         email_screen(d, 110, 380, 970, 1240, t, [min(1, pop(t, p)) for p in pp])
