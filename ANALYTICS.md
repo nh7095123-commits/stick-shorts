@@ -49,6 +49,13 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
 
+## 2026-12-11, 7:41am part 1 run
+Numbers barely moved since midnight (TikTok cache): 009 Alder Lane Pt 1 205 views (+4), 005 Pt 1 576. No new rule.
+Best so far: 005 Night Shift (896 TikTok views over 3 parts, organic). Worst: 004 Window Camera Pt 3.
+Today's story: 010 The Extra Floor (open-ended spooky, office at night: the setting of our best story). It was written and fully rendered on 12-10
+in the owner's session but never scheduled; 010, 011 Porch Thief Pt 1 and 012 Birthday Fired Pt 1 have no meta.json and aren't on TikTok yet.
+This run finished 010 Pt 1 (QA fix: the floor display read 12 before "climbing" 9-12, now 8) rather than writing a new story. 010 Pt 1 is 32 s, under the 35 s target.
+
 ## 2026-12-11, midnight review (12:05am ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
 |---|---|---|---|---|---|---|---|---|

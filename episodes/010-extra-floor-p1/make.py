@@ -121,7 +121,7 @@ def scene(d, i, t, T):
     elif i == 4:
         # the indicator flips to an up arrow; his eyes go wide
         cabin(d, 26, 60, 1054, 1860)
-        display(d, 540, 470, 420, 150, '12', arrow=t > pp[0], t=t)
+        display(d, 540, 470, 420, 150, '8', arrow=t > pp[0], t=t)  # starts low: the next scene climbs 9-12
         c.cast(d, 'hale', 540, 1840, s=1.5, la=-20, ra=-20, look=0, face='o' if t > pp[0] else 'worried', t=t)
         if t > pp[0]: starburst(d, 840, 700, min(1, pop(t, pp[0])) * 0.6, 'UP?!')
     elif i == 5:
