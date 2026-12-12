@@ -46,10 +46,11 @@ def sfx(i, T):
 
 # ---------- props (parts 2 and 3 import these) ----------
 def boy(d, x, y, s, t, wave=None, face='smile', look=0):
-    """The boy: small, short dark hair, red tee. wave: 'wave' (hand up, side to side) | 'beckon' (hand curling toward him) | None."""
+    """The boy: small, short dark hair, red tee. wave: 'wave' (hand up, side to side) | 'beckon' (hand curling toward him) | 'point' | None."""
     ra = 18
     if wave == 'wave': ra = 128 + 22 * math.sin(t * 9)
     if wave == 'beckon': ra = 95 + 45 * max(0, math.sin(t * 6))
+    if wave == 'point': ra = 70  # arm straight out (Part 3)
     return c.guy(d, x, y, s=s, hair='buzz', hair_col=(40, 30, 26), top='tee', shirt=(206, 52, 52), pants=(50, 60, 90),
                  face=face, look=look, t=t, ra=ra, la=-12)
 
