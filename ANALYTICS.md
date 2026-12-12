@@ -31,6 +31,8 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    computer at 11:52 P.M.") 48%, 005 Pt 3 ("So the man who retired two years ago...") 37%, Dave's Now Pt 3 ("I caught Dave at 2am holding my hoodie") 41%.
    Openings that lean on Part 1 held 29%: 004 Pt 2 ("HE WASN'T WATCHING ME...") and 004 Pt 3 ("So there it was, behind the beam"), unchanged with 3x the views.
    005 Pt 2 also watched 38% of 50 s vs 29% / 15% for 004 Pts 2-3. See RUNBOOK step 2 (parts 2 and 3).
+   Confirmed 12-12: 009 Pt 3 (made before the rule; "So twenty pairs of glowing eyes...", no GPS / house setup) held 21% at second 5 and 18% of 45 s,
+   vs 45% and 34% for 009 Pt 2, which names the setup. Same story, same week: about 2x.
 
 6. **One format, hits come in streaks, the first frame decides** (owner shared a study, 2026-12-11: "Why Your Shorts Get Stuck at 1K Views",
    Tested for Creators, 3,098 AI cartoon Shorts from 47 channels; correlations, not proof). Which channel posted a Short explained 77% of the spread in views:
@@ -45,9 +47,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
-- Lesson 5 check: 009 Pt 3's first line ("So twenty pairs of glowing eyes were coming at me in the dark") doesn't name the GPS / dead-end house setup
-  (it was made before the rule). If it holds under ~30% at second 5 while 009 Pt 2 ("So my used car's GPS had led me to a house...") holds ~40%+, that confirms Lesson 5.
-  12-11 midday: 009 Pt 2 held 46% at second 5 (186 views), the third setup-naming later part at 37-48%. Pt 3 (TikTok due 2pm) is the other half of the test.
+- Sound-off first frame (Lesson 6) test, story 010: Pt 1 was rendered before the rule and opens on Hale standing in an office (no 13 button
+  until ~10 s): it held 70% / 46% / 24% at 1 / 2 / 5 s, the weakest comic Part 1 (others 41-45% at 5 s), yet reached 331 views in 5 h.
+  Pts 2-3 (TikTok 12-12, 9am / 2pm) open on the strange thing (the red 13; both Hales at one desk). If they hold 40%+ at second 5, Lesson 6's sound-off rule is confirmed in our own data.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -60,6 +62,40 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-12, midnight review (12:05am ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,028 | 6.8 s (25%) | 12% | 12.9 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 177 | 8.2 s (29%) | 22% | 4.5 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.7 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 249 | 11.9 s (30%) | 10% | 6.8 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,722 | 12.3 s (13%) | 3% | 6.6 | 38 | 60 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 331 | 15.3 s (45%) | 23% | 5.1 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 198 | 9.8 s (27%) | 13% | 1.0 | 0 | 0 | - |
+| 004 Window Camera Pt 3 (comic) | 48 s | 117 | 7.2 s (15%) | 2% | 2.6 | 0 | 0 | - |
+| 005 Night Shift Pt 1 (comic) | 48 s | 577 | 19.4 s (40%) | 19% | 8.8 | 1 | 0 | - |
+| 005 Night Shift Pt 2 (comic) | 50 s | 253 | 19.7 s (40%) | 22% | 4.7 | 0 | 0 | - |
+| 005 Night Shift Pt 3 (comic) | 48 s | 133 | 12.0 s (25%) | 14% | 6.0 | 0 | 0 | - |
+| 009 Alder Lane Pt 1 (comic) | 45 s | 210 | 17.0 s (38%) | 18% | 2.9 | 2 | 0 | - |
+| 009 Alder Lane Pt 2 (comic; TikTok 9:00am) | 40 s | 189 | 13.4 s (34%) | 13% | 3.7 | 0 | 0 | 84% / 71% / 45% |
+| 009 Alder Lane Pt 3 (comic; TikTok 2:00pm) | 45 s | 134 | 8.0 s (18%) | 6% | 1.5 | 0 | 0 | 82% / 53% / 21% |
+| 010 Extra Floor Pt 1 (comic; TikTok 7:00pm) | 32 s | 331 | 7.4 s (23%) | 9% | 4.8 | 1 | 3 | 70% / 46% / 24% |
+TikTok total 8,081 views (+513 since the 12-11 midday review), 662 likes, 0 comments, 68 new followers (+3, all from 010 Pt 1: the first organic follows since Label Maker). Live read (no cache age).
+YouTube: 4 rows, 19 views in 28 days (+12): mnAiDko1044 9, pVo_NAolCdU (Dave's Now Pt 2) 6, iVZc3FJsH7c (Label Maker) 3, bgq1oTqPHs4 1. 0 likes, 0 subs. Still Analytics lag; most parts `video_id: null`.
+Median organic TikTok views (15 parts) = 189, so a hit is 567+. No new hit.
+Best: 010 Extra Floor Pt 1 by reach: 331 views and 3 follows in 5 hours (005 Pt 1, our only hit, had ~565 in 4), 4.8 likes per 100. The office-at-night
+"impossible thing" format again pulls the widest test audience. But it held worst of any comic Part 1 (24% at second 5, 23% watched): it lost 54% by
+second 2 while its first frame showed only Hale standing in an office; the 13 button doesn't appear until ~10 s. It was rendered 12-10, before the sound-off rule.
+Worst: 009 Alder Lane Pt 3 (18% watched, 21% at second 5, 1.5 likes per 100). Its opening leans on Part 2, so it settles the Lesson 5 test (about 2x below Pt 2).
+Story 009 finished at 533 TikTok views over 3 parts vs 963 for 005: suspense in the woods earned fewer views and likes than the office mystery.
+Rules changed: none. Both findings back rules already in the RUNBOOK (Lesson 5 confirmed; 010 Pt 1 is a natural test of Lesson 6's sound-off frame, see Watching).
+Full-story cut (3b): story 005 (963) still qualifies, 009 (533) doesn't. Not made: this review never makes videos. Flagged to the owner again.
+Look check (009 Pt 2, 009 Pt 3, 010 Pt 1; 6 frames each): clean (faces clear, captions inside the safe lines, no clipping). 010 Pt 1's frame one fails the
+sound-off test (made before the rule); 010 Pts 2-3 (going out today) pass it: the red 13, and both Hales at one desk.
+Schedule: 010 Pt 2 TikTok 9am, Pt 3 2pm today. 0 comments to reply to.
 
 ## 2026-12-11, midday review (12:05pm ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
