@@ -1,4 +1,4 @@
-**Queued (owner asked for 2 more stories, 2026-12-12). Make after 014. In the channel's format (Lesson 6): alone at work at night, one impossible thing.**
+**Made 2026-12-12 at the owner's request, all 3 parts in one session. The owner schedules these by hand; scheduled runs skip this story.**
 
 # Room 9
 
