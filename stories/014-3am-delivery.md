@@ -1,3 +1,8 @@
+**Next up (owner, 2026-12-11): in the channel's format (one impossible thing at night). Make this after 013 is finished.**
+Written 2026-12-10 as a short draft. Before building Part 1, expand it in place (allowed: no part is made yet): premise line, cast picks, settings,
+"Looks fixed", and each part to full length (60-130 words, RUNBOOK step 1) with Parts 2-3 opening on a line that names the setup (Lesson 5),
+and frame one of each part passing the sound-off test (Lesson 6). Keep the hooks, twists and endings.
+
 # The 3 AM Delivery
 Category: mystery with a warm twist. Narrator: Hale (male, Logan). Side characters: new one-off faces only (the old woman).
 Hooks: P1 A PACKAGE / EVERY NIGHT AT 3:07. P2 EVERY TAG / SAID MY NAME. P3 WHO KEEPS / LEAVING THESE?

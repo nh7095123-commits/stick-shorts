@@ -1,3 +1,8 @@
+**Next up (owner, 2026-12-11): in the channel's format (one impossible thing at night). Make this story before 014.**
+Written 2026-12-10 as a short draft. Before building Part 1, expand it in place (allowed: no part is made yet): premise line, cast picks, settings,
+"Looks fixed", and each part to full length (60-130 words, RUNBOOK step 1) with Parts 2-3 opening on a line that names the setup (Lesson 5),
+and frame one of each part passing the sound-off test (Lesson 6). Keep the hooks, twists and endings.
+
 # The Kid in the Window
 Category: open-ended spooky. Narrator: Mia (female, Veda). Side characters: new one-off faces only (the neighbour, the boy).
 Hooks: P1 HE WAVES / EVERY NIGHT AT 11. P2 THE WINDOWS WERE / BOARDED FROM INSIDE. P3 HE WASN'T / WAVING ANYMORE.

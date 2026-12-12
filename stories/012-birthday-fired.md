@@ -1,3 +1,5 @@
+**On hold (owner, 2026-12-11): off-format (Lesson 6). All 3 parts are rendered but unchecked and unscheduled; don't schedule them until the owner says so.**
+
 # My Boss Fired Me on My Birthday
 
 Category: wronged, then justified. Narrator: Hale (male voice, Logan). Side characters: all new faces (Mr. Grant the boss, the receptionist, an investor).

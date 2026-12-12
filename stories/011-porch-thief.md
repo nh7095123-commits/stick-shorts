@@ -1,3 +1,5 @@
+**On hold (owner, 2026-12-11): off-format (Lesson 6). All 3 parts are rendered but unchecked and unscheduled; don't schedule them until the owner says so.**
+
 # The HOA President Stole My Packages
 
 Category: wronged, then justified. Narrator: Mia (female voice, Veda). Side characters: all new faces (Karen the HOA president, a police officer, neighbors).
