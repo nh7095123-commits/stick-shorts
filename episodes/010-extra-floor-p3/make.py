@@ -85,22 +85,27 @@ def email_screen(d, x0, y0, x1, y1, t, rows, opened=0.0):
         lines_.append(cur)
         for j, l in enumerate(lines_): ctext(d, (x0 + x1) / 2, y0 + 330 + j * 120, l, 96, INK)
 
+def chair(d):
+    """His office chair: backrest, seat, pole, five-star base on wheels."""
+    rrect(d, 630, 1290, 870, 1560, r=40, fill=(40, 40, 46), w=8)
+    rrect(d, 600, 1560, 900, 1620, r=16, fill=(52, 52, 60), w=8)
+    rrect(d, 736, 1620, 764, 1730, r=6, fill=(90, 92, 100), w=6)
+    line(d, [(620, 1760), (750, 1730), (880, 1760)], 14, (60, 60, 68))
+    for wx in (620, 750, 880): circ(d, wx, 1772, 16, fill=INK, w=4)
+
 # ---------- scenes ----------
 def scene(d, i, t, T):
     g, pp, f = T['segs'], pops(i, T), face(T, t)
     if i == 0:
-        # the double, close: calm, smiling, wearing Hale's face
-        c.cast(d, 'hale', 540, 1850, s=2.0, la=-20, ra=-20, look=0, face='smile', t=t)
-        if t > pp[0]: starburst(d, 830, 560, min(1, pop(t, pp[0])) * 0.7, 'MY FACE')
+        # sound-off first frame (Lesson 6): both of him at once, the double seated in his chair, the real Hale recoiling
+        chair(d)
+        c.cast(d, 'hale', 750, 1640, s=1.15, la=-20, ra=-20, look=-1, face='smile', t=t)
+        c.cast(d, 'hale', 230, 1820, s=1.2, la=-150, ra=-20, look=1, face=f, lean=-8, t=t)
+        if t > pp[0]: starburst(d, 830, 1000, min(1, pop(t, pp[0])) * 0.7, 'MY FACE')
     elif i == 1:
         # the double rises from the chair; the real Hale backs away, terrified
         up = min(1, max(0, (t - pp[1]) / 0.8))
-        # his office chair, behind him: backrest, seat, pole, five-star base on wheels
-        rrect(d, 630, 1290, 870, 1560, r=40, fill=(40, 40, 46), w=8)
-        rrect(d, 600, 1560, 900, 1620, r=16, fill=(52, 52, 60), w=8)
-        rrect(d, 736, 1620, 764, 1730, r=6, fill=(90, 92, 100), w=6)
-        line(d, [(620, 1760), (750, 1730), (880, 1760)], 14, (60, 60, 68))
-        for wx in (620, 750, 880): circ(d, wx, 1772, 16, fill=INK, w=4)
+        chair(d)
         c.cast(d, 'hale', 750, 1800 - 160 * (1 - up), s=1.15, la=-20, ra=-20, look=-1, face='smile', t=t)
         c.cast(d, 'hale', 230, 1820, s=1.2, la=-150, ra=-20, look=1, face='scared', lean=-8, t=t)
     elif i == 2:
