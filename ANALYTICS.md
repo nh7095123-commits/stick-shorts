@@ -42,6 +42,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Most channels' first 100k Short came within 7 Shorts; change the idea after 20-30 without a hit.
    Ours, 12-11 midday: normal (median TikTok views of the 13 organic parts) = 186, so a hit is 558+. Only hit so far: 005 Night Shift Pt 1 (577):
    late-night office, one impossible thing ("someone was logged into my work computer at 11:52 P.M."). 010 The Extra Floor uses the same format.
+   12-12 morning: 010 Pt 1 (late-night office, a 13th floor that doesn't exist) hit 703 views and 11 follows: second hit, same setting as the first.
    So: format = one impossible thing at night, 3-part mystery (RUNBOOK 1b); frame one passes the sound-off test (RUNBOOK step 2).
 
 ## Watching
@@ -62,6 +63,21 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-12, morning (7:45am ET, Part 1 run for 013)
+TikTok, organic parts only (Windsor live read, no cache). YouTube: 4 videos, 19 views in total, still too early to read.
+| Story | Parts in | Views | Likes | Saves | Follows | Avg watched (per part) |
+|---|---|---|---|---|---|---|
+| 002 Lights War | 3 | 474 | 11 | 0 | 0 | 15-29% |
+| 003 Dave's Now (Pts 2-3) | 2 | 385 | 21 | 0 | 0 | 29-30% |
+| 004 Window Camera | 3 | 647 | 22 | 1 | 0 | 15-45% |
+| 005 Night Shift | 3 | 967 | 71 | 1 | 0 | 25-40% |
+| 009 Alder Lane | 3 | 550 | 17 | 2 | 0 | 18-38% |
+| 010 Extra Floor | 1 | 703 | 32 | 5 | 11 | 19% |
+- Normal (median of the 15 organic TikTok parts) = 189, so a hit is 567+. **010 Pt 1 is a hit: 703 views and 11 follows in about 8 hours**, the first organic follows ever, with the weakest hold (6 s of 32 s).
+  Second hit, same family as the first (005 Pt 1): late-night office, one impossible thing. Best category: late-night work mystery; worst: neighbour/holiday feud (002).
+- Next: the hit rule says copy the office-at-night formula for 5 stories. 013 (home, boy in a window) was already set by the owner as next up, so it goes first;
+  016 (night guard, dead mall) is already that formula. New stories after 013 and 014 should be alone at work at night.
 
 ## 2026-12-12, midnight review (12:05am ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
