@@ -43,6 +43,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Ours, 12-11 midday: normal (median TikTok views of the 13 organic parts) = 186, so a hit is 558+. Only hit so far: 005 Night Shift Pt 1 (577):
    late-night office, one impossible thing ("someone was logged into my work computer at 11:52 P.M."). 010 The Extra Floor uses the same format.
    12-12 morning: 010 Pt 1 (late-night office, a 13th floor that doesn't exist) hit 703 views and 11 follows: second hit, same setting as the first.
+   12-12 midday: 010 Pt 1 reached 1,034 views and 15 follows (5.6x median), more follows than all other organic parts combined, despite a 19% watch.
    So: format = one impossible thing at night, 3-part mystery (RUNBOOK 1b); frame one passes the sound-off test (RUNBOOK step 2).
 
 ## Watching
@@ -51,6 +52,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - Sound-off first frame (Lesson 6) test, story 010: Pt 1 was rendered before the rule and opens on Hale standing in an office (no 13 button
   until ~10 s): it held 70% / 46% / 24% at 1 / 2 / 5 s, the weakest comic Part 1 (others 41-45% at 5 s), yet reached 331 views in 5 h.
   Pts 2-3 (TikTok 12-12, 9am / 2pm) open on the strange thing (the red 13; both Hales at one desk). If they hold 40%+ at second 5, Lesson 6's sound-off rule is confirmed in our own data.
+  12-12 midday: 010 Pt 1 kept growing anyway (1,034 views, 15 follows) while its hold fell to 17% at second 5. 010 Pt 2 (opens on the red 13) held only 24% at
+  second 5 after 3 hours: no support yet. But its audience is the cold crowd Pt 1 pulled in, so it may not be a fair test. Pt 3 decides; if it also lands under 30%,
+  the sound-off frame alone isn't what holds viewers, and the drop between seconds 2 and 4 (where the spoken first line ends) is the thing to study.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -63,6 +67,40 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-12, midday review (12:05pm ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,028 | 6.8 s (25%) | 12% | 12.9 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 178 | 8.2 s (29%) | 22% | 4.5 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.7 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 249 | 11.9 s (30%) | 10% | 6.8 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,722 | 12.3 s (13%) | 3% | 6.6 | 38 | 60 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 331 | 15.3 s (45%) | 23% | 5.1 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 206 | 9.5 s (26%) | 12% | 1.0 | 0 | 0 | - |
+| 004 Window Camera Pt 3 (comic) | 48 s | 118 | 7.2 s (15%) | 2% | 2.5 | 0 | 0 | - |
+| 005 Night Shift Pt 1 (comic) | 48 s | 577 | 19.4 s (40%) | 19% | 8.8 | 1 | 0 | - |
+| 005 Night Shift Pt 2 (comic) | 50 s | 259 | 19.8 s (40%) | 22% | 4.6 | 0 | 0 | - |
+| 005 Night Shift Pt 3 (comic) | 48 s | 133 | 12.0 s (25%) | 14% | 6.0 | 0 | 0 | - |
+| 009 Alder Lane Pt 1 (comic) | 45 s | 210 | 17.0 s (38%) | 18% | 2.9 | 2 | 0 | - |
+| 009 Alder Lane Pt 2 (comic) | 40 s | 189 | 13.4 s (34%) | 13% | 3.7 | 0 | 0 | - |
+| 009 Alder Lane Pt 3 (comic) | 45 s | 168 | 8.4 s (19%) | 7% | 3.6 | 0 | 0 | 82% / 54% / 24% |
+| 010 Extra Floor Pt 1 (comic; TikTok 12-11 7pm) | 32 s | 1,034 | 6.2 s (19%) | 8% | 4.0 | 10 | 15 | 63% / 35% / 17% |
+| 010 Extra Floor Pt 2 (comic; TikTok 9am, 3 h old) | 40 s | 152 | 8.9 s (22%) | 6% | 5.3 | 0 | 0 | 76% / 61% / 24% |
+TikTok total 8,986 views (+905 since the midnight review), 699 likes (+37), 0 comments, 80 new followers (+12, all from 010 Pt 1). Live read (no cache age).
+YouTube: unchanged, 4 rows, 19 views in 28 days, 0 likes, 0 subs (Windsor cache 4.4 h old; Analytics lag; most parts `video_id: null`).
+Median organic TikTok views (16 parts) = 184, so a hit is 551+. **010 Pt 1 is now our biggest organic video: 1,034 views (5.6x median), 15 follows, 10 saves**,
+more follows than every other organic part combined (5). It grew +703 since midnight while its hold fell (24% -> 17% at second 5, 23% -> 19% watched):
+the wider For You audience swipes faster, but TikTok kept pushing it. The office-at-night "impossible thing" premise wins reach even with a weak opening.
+Best: 010 Pt 1 (above). Worst: 004 Window Camera Pt 3 (118 views, 15% watched, 2% full watch), unchanged.
+Sound-off test (Watching): 010 Pt 2 opens on the red 13 and names the setup ("So my elevator stopped on a floor that doesn't exist. Thirteen."),
+yet held only 24% at second 5 (target 40%+), vs 45% / 48% for 009 Pt 2 / 005 Pt 2. Its curve is fine to second 2 (61%) then halves by second 4 (31%).
+Likely its viewers are the wide, cold audience 010 Pt 1 pulled in, not the opening; one video, 3 hours old. Pt 3 (2pm) is the second test.
+Rules changed: none. 010 Pt 1 backs Lesson 6 (stick with the office-at-night format), already in the RUNBOOK; the hold findings are one or two videos, so Watching only.
+Full-story cut (3b): 005 Night Shift (969 over 3 parts, Pt 1 577 > median) still qualifies; 009 finished at 567. Not made: this review never makes videos. Flagged to the owner again.
+Look check: nightly only. Schedule: 010 Pt 3 YouTube + TikTok 2pm, 013 Kid in the Window Pt 1 YouTube 7pm (Metricool posts YouTube only; TikTok is by hand). 0 comments to reply to.
 
 ## 2026-12-12, morning (7:45am ET, Part 1 run for 013)
 TikTok, organic parts only (Windsor live read, no cache). YouTube: 4 videos, 19 views in total, still too early to read.
