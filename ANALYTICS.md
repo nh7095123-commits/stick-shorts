@@ -68,6 +68,12 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
 
+## 2026-12-12, afternoon (4:45pm ET, Part 1 run for 014)
+Windsor reads were cached (TikTok 4.6 h, YouTube 9 h old), so every number equals the midday review above: TikTok 8,986 views, 80 follows; YouTube 19 views.
+Normal stays 184 median (hit 551+). Best story: 010 Extra Floor (Pt 1 1,034 views, 15 follows). Worst: 004 Window Camera Pt 3.
+014 The 3 AM Delivery was the owner's pick (next after 013): one impossible thing at night at home, not at work; the stories after it should go back to alone-at-work-at-night (Next, 12-12 morning).
+Rules changed: none (no new data).
+
 ## 2026-12-12, midday review (12:05pm ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
 |---|---|---|---|---|---|---|---|---|
