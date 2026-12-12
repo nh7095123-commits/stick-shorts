@@ -32,6 +32,16 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Openings that lean on Part 1 held 29%: 004 Pt 2 ("HE WASN'T WATCHING ME...") and 004 Pt 3 ("So there it was, behind the beam"), unchanged with 3x the views.
    005 Pt 2 also watched 38% of 50 s vs 29% / 15% for 004 Pts 2-3. See RUNBOOK step 2 (parts 2 and 3).
 
+6. **One format, hits come in streaks, the first frame decides** (owner shared a study, 2026-12-11: "Why Your Shorts Get Stuck at 1K Views",
+   Tested for Creators, 3,098 AI cartoon Shorts from 47 channels; correlations, not proof). Which channel posted a Short explained 77% of the spread in views:
+   winners repeat one format you get in one second, losers change topic and style. Shorts stall at ~1,000 views when the small test audience swipes,
+   so the first frame, sound off, must show what's strange. Posting time, weekday, length (under 20 s to over 90 s), posting 3 a day and breaks made almost no difference;
+   hashtags in the title ~+5%. After a hit (5x normal), the next 5 Shorts were twice as likely to hit; after a flop, half as likely.
+   Most channels' first 100k Short came within 7 Shorts; change the idea after 20-30 without a hit.
+   Ours, 12-11 midday: normal (median TikTok views of the 13 organic parts) = 186, so a hit is 558+. Only hit so far: 005 Night Shift Pt 1 (577):
+   late-night office, one impossible thing ("someone was logged into my work computer at 11:52 P.M."). 010 The Extra Floor uses the same format.
+   So: format = one impossible thing at night, 3-part mystery (RUNBOOK 1b); frame one passes the sound-off test (RUNBOOK step 2).
+
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.

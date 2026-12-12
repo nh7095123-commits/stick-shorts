@@ -25,14 +25,18 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 ## 1b. Check what's popular
 - Use web search for what kinds of story are trending right now on YouTube Shorts and TikTok storytime (themes and formats, e.g. "petty revenge", "entitled neighbour", "wedding drama").
   Take **themes only**. Never take a specific post, its plot, names or lines.
-- Pick today's category: about 2 days in 3 from the best-performing categories in `ANALYTICS.md` (or a trending theme while there's too little data),
-  1 day in 3 something new, so the channel keeps learning and doesn't repeat itself. Never the same category two days running.
+- **One format, repeated (owner, 2026-12-11; ANALYTICS Lesson 6).** The channel's format: *one impossible thing happens to me at night, a 3-part
+  mystery with a twist*. Every new story uses it with a new situation, setting and twist. Don't pick a different category each day.
+  - A **hit** = 3x the channel's normal (the median TikTok views of the last 20 organic parts, see `ANALYTICS.md`). After a hit, the next 5 stories copy
+    what the hit had in common (setting, kind of impossible thing, first second), with a new idea each time.
+  - Change the format only after 20 to 30 parts in a row without a hit, and say so in step 7. A row of flops means change the idea, never the posting time or hashtags.
+  - Trend research (above) is only for fresh situations inside the format.
 
 ## 1. Write a new story (part 1 runs only)
 - Read every `stories/*.md` and `episodes/*/meta.json` `premise`. The new one must differ in situation, setting and joke, not a reskin.
 - Use the category picked in 1b. Write it, and the trend it came from (if any), at the top of the story file.
 - Write an **original** first-person story in the style of a Reddit story post. Never copy or retell a real post.
-- Rotate the kind of story: roommates, work, family, neighbours, school, dating, pets, strangers, customer service.
+- Vary the situation inside the format (work, home, neighbours, a car, a hotel, a new flat...), never the format itself (see 1b).
 - Nothing distressing, cruel, sexual, medical, legal or financial. No real people or brands. Not aimed at children.
 - The story needs enough happening for three parts: a setup, an escalation, a twist and a payoff. Plan it all now.
 - Make it unpredictable. Before writing, list the ending a viewer would guess after part 1, and do something else.
@@ -41,7 +45,8 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   The cliffhanger is a question the viewer can't answer yet ("what was in the box?"), never just "and then it got worse".
   The payoff lands in the last 3 seconds; nothing after it.
 - Bring back a fan-favourite character (from the best story in `ANALYTICS.md`) about once a week, in a new situation.
-- Split it into 3 parts of **35 to 50 seconds spoken** each (about 90 to 130 words). Each part must stand on its own:
+- Split it into 3 parts of **up to 50 seconds spoken** each (about 60 to 130 words): as long as the part needs and not one line longer.
+  No padding to reach a length; cut any line that doesn't move the story (Lesson 6: length itself barely matters, extra seconds cost retention). Each part must stand on its own:
   - Part 1: hook in the first line, ends on a cliffhanger.
   - Parts 2 and 3: open with a one-line recap ("So my neighbour had stolen my parking spot..."), then move the story on.
     The HOOK card and the first line must make sense to someone who never saw Part 1 (ANALYTICS Lesson 5): name the setup in plain words
@@ -87,6 +92,9 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   ("EVERY LABEL HAD / MY NAME ON IT"). Write it as a curiosity gap the viewer needs answered, not a summary.
   The first scene must move from frame one: a character acting, things popping on.
   Never open on a still, dark or empty shot: on TikTok, people decide in about two seconds.
+  **Sound-off test (Lesson 6):** frame one must show the strangest moment of this part (the 13th button glowing, two of him at one desk),
+  so someone with the sound off can tell what's happening and why it's strange before a word is said. Explain it afterwards.
+  In step 4, look at the first frame alone and write in step 7 what it shows.
 - End parts 1 and 2 on a "FOLLOW FOR PART K+1" card instead of a payoff card.
 - End part 3 on a comment prompt card that asks viewers to pick a side or answer something ("WHAT SHOULD WE NAME THE CAT? 👇"), shown for the last 2 seconds.
 
