@@ -33,5 +33,14 @@
       "#creepy",
       "#emptyhouse"
     ]
+  },
+  "metricool": {
+    "id": 465150300,
+    "uuid": "2169790234414432658",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=2169790234414432658",
+    "post_time": "2026-12-12T19:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
   }
 }
