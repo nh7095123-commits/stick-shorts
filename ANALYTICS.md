@@ -64,6 +64,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   a strange first frame alone doesn't hold viewers. All three 010 parts halve between seconds 2 and 4 (Pt 2 57% -> 30%, Pt 3 54% -> 30%).
   Counter-example: 013 Pt 1 (boy waving in the window, frame one) fell only 65% -> 42% over the same seconds and held 39% at 5 s.
   Next: compare what is said and shown at seconds 2-4 in 010 Pts 2-3 vs 013 Pt 1 once 013 Pts 2-3 are in; if the gap repeats in 3+ videos, it becomes a lesson.
+  12-13 midday: 013 Pt 2 (3 h old) shows the same halving, 63% -> 34% from second 2 to 4, so three recent Part 2/3s now share it (010 Pt 2, 010 Pt 3, 013 Pt 2).
+  But 005 Pt 2 and 009 Pt 2 open the same way (HOOK card + a "So ..." line that names the setup) and held 45-48% at second 5, so the spoken recap isn't the cause.
+  The cause isn't clear yet, so this is not a rule. Next: look at frames at seconds 2-4 of 009 Pt 2 vs 010 Pt 2 / 013 Pt 2 (when the HOOK card leaves, the first cut) and at engine changes between them.
 - Home-at-night vs office-at-night: 013 Pt 1 (home) has the best hold and like rate of any recent Part 1 (32% watched, 9.8 likes /100) but 174 views
   in ~5 h vs 331 for 010 Pt 1 at the same age. One video; the office format still leads on reach and follows.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
@@ -80,6 +83,23 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-13, midday review (12:05pm ET)
+Older videos are flat since midnight (within ±5 views); only the rows that moved or are new:
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 010 Extra Floor Pt 1 (comic; paid promotion) | 32 s | 1,512 | 5.2 s (16%) | 6% | 4.0 | 14 | 34 | - |
+| 010 Extra Floor Pt 3 (comic; TikTok 12-12 2pm) | 46 s | 144 (+25) | 7.8 s (17%) | 6% | 4.2 | 0 | 0 | 76% / 56% / 23% |
+| 013 Kid in the Window Pt 1 (comic; TikTok 12-12 7pm) | 33 s | 186 (+12) | 10.0 s (31%) | 14% | 9.1 | 0 | 0 | 80% / 63% / 36% |
+| 013 Kid in the Window Pt 2 (comic; TikTok 12-13 9am, 3 h old) | 34 s | 126 | 7.2 s (21%) | 9% | 0.8 | 0 | 0 | 83% / 63% / 28% |
+TikTok total 10,022 views (+175 since midnight), 749 likes (+3), 4 comments (+0; still the 2 on 010 Pt 1 and 2 on 010 Pt 3), 100 new followers (+0). Live read (no cache age).
+YouTube: 431 views in 28 days, unchanged since midnight (4 likes, 1 subscriber). Only 3 of the 10 YouTube videos are matched in meta.json (013-016 all `video_id: null`).
+Median organic TikTok views (18 parts; 001, the 003 full cut and 010 Pt 1 left out as paid) = 183, so a hit is 548+. No new organic hit.
+Best: 013 Pt 1 still has the best hold of the recent parts (36% at second 5, 31% watched, 9.1 likes per 100), but it gained only 12 views in 12 h: TikTok stopped pushing it after day 1.
+Worst: 013 Pt 2 (126 views in 3 h, 1 like). Its curve is the same shape as 010 Pts 2-3: fine to second 2 (63%), then halves by second 4 (34%).
+Rules changed: none (the midnight run already changed one today; nothing here reaches 3 videos with a clear cause). See Watching (seconds 2-4).
+Schedule check: 013 Pt 3 has no Metricool post and no `video_id`, while 014 Pt 1 is set for YouTube 7pm today and 014 Pts 2-3 for Dec 14. Flagged to the owner: post 013 Pt 3 by hand (YouTube and TikTok), or the story stops at Part 2.
+Full-story cut (3b): 010 Extra Floor and 005 Night Shift still qualify. Not made: this review never makes videos. Look check: nightly only.
 
 ## 2026-12-13, midnight review (12:05am ET)
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
