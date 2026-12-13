@@ -84,6 +84,19 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
 
+## 2026-12-13, afternoon (4:45pm ET, Part 1 run for 019)
+TikTok live read (no cache age); YouTube cached 4.6 h. Per story, TikTok views summed over parts (likes / follows):
+| Story | Parts on TikTok | Views | Likes | Follows | Note |
+|---|---|---|---|---|---|
+| 005 Night Shift | 3 | 972 | 71 | 0 | only organic hit (Pt 1, 577) |
+| 009 Alder Lane | 3 | 580 | 19 | 0 | |
+| 010 Extra Floor | 3 | 1,880 | 81 | 35 | Pt 1 paid (Lesson 0) |
+| 013 Kid in the Window | 3 | 468 | 23 | 0 | Pt 3 is on TikTok now (12-13 2pm ET, posted by hand; 104 views, 8.3 s avg) |
+YouTube 431 views in 28 days (unchanged). Median organic TikTok views (19 parts) = 179, so a hit is 537+. No new organic hit.
+Best story so far (organic): 005 Night Shift. Worst: 013 by reach, though its Pt 1 still has the best like rate (9.0 per 100).
+Today's pick: 019 The Caller on Line Two, in the format (one impossible thing at night, alone at work at night, per "Next"); Mia leads (Hale led 018).
+Rules changed: none. Note: Figma's image tool hit its Starter-plan call limit this run, so `radio_night.png` was drawn in code (episodes/019-line-two-p1/make_bg.py).
+
 ## 2026-12-13, midday review (12:05pm ET)
 Older videos are flat since midnight (within ±5 views); only the rows that moved or are new:
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |

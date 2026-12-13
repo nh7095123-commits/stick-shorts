@@ -475,8 +475,9 @@ def frame(ep, i, t, T):
             size = 84 * k * min(1, 940 / max(tw(l, 84) + 80 for l in ep.HOOK))
             w = max(tw(l, size) for l in ep.HOOK) / 2 + 40 * k
             h = len(ep.HOOK) * size * 0.62 + 30 * k
-            rrect(d, 540 - w, 780 - h, 540 + w, 780 + h, r=36 * k, fill=RED, w=10 * k)
-            for j, l in enumerate(ep.HOOK): text(d, 540, 780 + (j - (len(ep.HOOK) - 1) / 2) * size * 1.15, l, size, WHITE)
+            hy = getattr(ep, 'HOOK_Y', 780)  # an episode can lift the hook off a face it would cover
+            rrect(d, 540 - w, hy - h, 540 + w, hy + h, r=36 * k, fill=RED, w=10 * k)
+            for j, l in enumerate(ep.HOOK): text(d, 540, hy + (j - (len(ep.HOOK) - 1) / 2) * size * 1.15, l, size, WHITE)
     im.alpha_composite(ov.reduce(S))
     return im.convert('RGB')
 
