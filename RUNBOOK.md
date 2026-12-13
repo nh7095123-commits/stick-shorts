@@ -73,6 +73,9 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   narration so the face matches the voice. Then `panels()` (which backgrounds, 1 or 2 panels per scene), `scene()` (characters and props;
   `c.MAP[k](x, y)` turns a background point of panel k into a screen point) and `pops()` (moments things appear; the pop sound goes there).
 - Backgrounds: reuse `assets/bg/` when a setting is already there (street, bedroom, porch_dawn, neighbor_night).
+  Before reusing one, open the PNG and check it has no props from another story baked in. `street.png` is story 004's street: the neighbour's
+  security camera and its beam into the lit window are part of the image, so it fits only 004 (look check 12-13: 010 Pt 3's "out onto the street"
+  panel, leaving an office tower, showed that camera). For any other street, make a plain street background (no camera, no beam) the first time it's needed.
   For a new setting, Figma `generate_image` (fileKey `X6AGj4XM6pdLSTLq3Xoa5s`, sessionId from `create_session` on that file,
   model `gpt-image-2.5-sunburst`, width 1152, height 2048, 2 credits each) with this prompt shape:
   "Flat vector illustration, vertical 9:16, simple geometric shapes, soft gradients, limited cozy color palette (navy, teal, warm orange, cream),

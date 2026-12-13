@@ -45,6 +45,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    12-12 morning: 010 Pt 1 (late-night office, a 13th floor that doesn't exist) hit 703 views and 11 follows: second hit, same setting as the first.
    12-12 midday: 010 Pt 1 reached 1,034 views and 15 follows (5.6x median), more follows than all other organic parts combined, despite a 19% watch.
    So: format = one impossible thing at night, 3-part mystery (RUNBOOK 1b); frame one passes the sound-off test (RUNBOOK step 2).
+   12-13 midnight: 010 Pt 1 at 1,511 views, 34 follows, 14 saves (8.2x median) and the channel's first organic comments.
 
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
@@ -55,6 +56,12 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   12-12 midday: 010 Pt 1 kept growing anyway (1,034 views, 15 follows) while its hold fell to 17% at second 5. 010 Pt 2 (opens on the red 13) held only 24% at
   second 5 after 3 hours: no support yet. But its audience is the cold crowd Pt 1 pulled in, so it may not be a fair test. Pt 3 decides; if it also lands under 30%,
   the sound-off frame alone isn't what holds viewers, and the drop between seconds 2 and 4 (where the spoken first line ends) is the thing to study.
+  12-13 midnight: Pt 3 (opens on both Hales, "THE MAN AT MY DESK HAD MY FACE") held 23% at second 5, same as Pt 2 (23%). Not confirmed:
+  a strange first frame alone doesn't hold viewers. All three 010 parts halve between seconds 2 and 4 (Pt 2 57% -> 30%, Pt 3 54% -> 30%).
+  Counter-example: 013 Pt 1 (boy waving in the window, frame one) fell only 65% -> 42% over the same seconds and held 39% at 5 s.
+  Next: compare what is said and shown at seconds 2-4 in 010 Pts 2-3 vs 013 Pt 1 once 013 Pts 2-3 are in; if the gap repeats in 3+ videos, it becomes a lesson.
+- Home-at-night vs office-at-night: 013 Pt 1 (home) has the best hold and like rate of any recent Part 1 (32% watched, 9.8 likes /100) but 174 views
+  in ~5 h vs 331 for 010 Pt 1 at the same age. One video; the office format still leads on reach and follows.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
   a tease) kept 62%, as good as any Part 1. Two videos; points to "tease, don't spoil" for Part 3 hooks.
 - Likes after Part 1: Lights War fell (5.1 -> under 1.3 per 100); Dave's Now Pt 3 rose (6.9). Not a pattern any more.
@@ -63,10 +70,48 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   One (paid) video; if the next full cut shows the same cliff, trim the hook and PART tag from parts 2-3 when joining.
 - YouTube: Windsor's YouTube channel ("Petty Tales") is connected, but daily rows stop at 2026-12-06 (all 0 views), before the first public
   video. It's YouTube Analytics lag, not a broken connector. Parts with `video_id: null` in meta.json still can't be matched.
+  12-13 midnight: Analytics caught up: 431 views over 10 videos. 004 Window Camera Pt 2 (86ykpR7Avsk) has 209 views at 63% viewed;
+  LcAzRd-J7R0 78, yu2czRmMBjo 52 (first subscriber), nu6INolyUgY 47, hmOLU7hutYw 23 aren't in any meta.json yet, so they can't be matched to episodes.
 - TikTok counts stalled overnight (2026-12-10 midday): Night Shift Pt 1 went 565 -> 574 in 12 hours after 565 in its first 4, and 005 Pt 2
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-13, midnight review (12:05am ET)
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 001 Label Maker (Pt 1 of 003; $8 paid) | 27 s | 3,030 | 6.8 s (25%) | 12% | 12.9 | 23 | 5 | - |
+| 002 Lights War Pt 1 | 28 s | 179 | 8.1 s (29%) | 22% | 4.5 | 0 | 0 | - |
+| 002 Lights War Pt 2 | 29 s | 153 | 7.1 s (25%) | 14% | 1.3 | 0 | 0 | - |
+| 002 Lights War Pt 3 | 35 s | 143 | 5.3 s (15%) | 7% | 0.7 | 0 | 0 | - |
+| 003 Dave's Now Pt 2 | 30 s | 136 | 8.7 s (29%) | 12% | 2.9 | 0 | 0 | - |
+| 003 Dave's Now Pt 3 | 40 s | 251 | 11.9 s (30%) | 10% | 6.8 | 0 | 0 | - |
+| 003 full story cut ($12 paid) | 95 s | 1,723 | 12.3 s (13%) | 3% | 6.6 | 38 | 60 | - |
+| 004 Window Camera Pt 1 (comic) | 34 s | 331 | 15.3 s (45%) | 23% | 5.1 | 1 | 0 | - |
+| 004 Window Camera Pt 2 (comic) | 36 s | 211 | 9.3 s (26%) | 12% | 0.9 | 0 | 0 | - |
+| 004 Window Camera Pt 3 (comic) | 48 s | 119 | 7.1 s (15%) | 2% | 2.5 | 0 | 0 | - |
+| 005 Night Shift Pt 1 (comic) | 48 s | 577 | 19.4 s (40%) | 19% | 8.8 | 1 | 0 | - |
+| 005 Night Shift Pt 2 (comic) | 50 s | 259 | 19.8 s (40%) | 22% | 4.6 | 0 | 0 | - |
+| 005 Night Shift Pt 3 (comic) | 48 s | 135 | 11.8 s (25%) | 14% | 5.9 | 0 | 0 | - |
+| 009 Alder Lane Pt 1 (comic) | 45 s | 213 | 16.8 s (38%) | 18% | 2.8 | 2 | 0 | - |
+| 009 Alder Lane Pt 2 (comic) | 40 s | 190 | 13.3 s (33%) | 13% | 3.7 | 0 | 0 | - |
+| 009 Alder Lane Pt 3 (comic) | 45 s | 175 | 8.5 s (19%) | 7% | 3.4 | 0 | 0 | - |
+| 010 Extra Floor Pt 1 (comic) | 32 s | 1,511 | 5.2 s (16%) | 6% | 4.0 | 14 | 34 | - |
+| 010 Extra Floor Pt 2 (comic; TikTok 12-12 9am) | 40 s | 218 | 8.3 s (21%) | 5% | 6.4 | 0 | 1 | 75% / 57% / 23% |
+| 010 Extra Floor Pt 3 (comic; TikTok 12-12 2pm) | 46 s | 119 | 8.1 s (17%) | 7% | 3.4 | 0 | 0 | 77% / 54% / 23% |
+| 013 Kid in the Window Pt 1 (comic; TikTok 12-12 7pm) | 32 s | 174 | 10.3 s (32%) | 15% | 9.8 | 0 | 0 | 81% / 65% / 39% |
+TikTok total 9,847 views (+861 since the midday review), 746 likes (+47), **4 comments (the first ever: 2 on 010 Pt 1, 2 on 010 Pt 3)**, 100 new followers (+20: 19 from 010 Pt 1, 1 from 010 Pt 2). Live read (no cache age).
+YouTube: Analytics finally caught up: 431 views in 28 days (+412), 4 likes, 1 subscriber. Matched: 004 Pt 2 (86ykpR7Avsk) 209 views, 63% viewed. Five other videos with views have no `video_id` in meta.json.
+Median organic TikTok views (18 parts) = 184.5, so a hit is 554+. No new hit; 010 Pt 1 keeps growing (+477 since midday, 8.2x median).
+Best: 010 Extra Floor Pt 1: reach and follows (34 of the 35 organic follows), despite the weakest hold (16% watched). The office-at-night premise keeps TikTok pushing it.
+Best hold: 013 Kid in the Window Pt 1: 39% at second 5, 32% watched, 9.8 likes per 100 (best like rate of any organic part since 005 Pt 1); its opening is the boy waving in the lit window, a strange thing you get with the sound off.
+Worst: 010 Pt 3 (119 views in 10 h, 17% watched) and 004 Pt 3 (2% full watch), as before. 010 Pt 3 names its setup (Lesson 5) yet lost half its viewers between seconds 2 and 4, like Pt 2.
+Sound-off test (Watching): not confirmed. 010 Pts 2 and 3 both open on the strange thing and both held 23% at second 5 (target 40%+). See Watching.
+Rules changed (1): RUNBOOK backgrounds: don't reuse `street.png` outside story 004 (its neighbour camera and beam are baked into the image). From tonight's look check, not from the numbers.
+Full-story cut (3b): 010 Extra Floor is finished and now qualifies (1,848 views over 3 parts, the most of any story finished in 7 days; Pt 1 1,511 > median). Not made: this review never makes videos. Flagged to the owner, with 005 Night Shift.
+Look check (010 Pt 2, 010 Pt 3, 013 Pt 1; 6 frames each): one slip. 010 Pt 3 scene 3, bottom panel (Hale bursting out of the office tower onto the street) uses `street.png`, which shows story 004's
+suburban houses and the neighbour's security camera beaming into a window: wrong place (an office tower should open onto a city street) and a stray prop from another story (checklist 5 and 6).
+Fixed in the RUNBOOK so it can't recur; the video is already published, so left as is. Other frames fine: faces clear, captions inside the safe lines, no clipping.
 
 ## 2026-12-12, afternoon (4:45pm ET, Part 1 run for 014)
 Windsor reads were cached (TikTok 4.6 h, YouTube 9 h old), so every number equals the midday review above: TikTok 8,986 views, 80 follows; YouTube 19 views.
