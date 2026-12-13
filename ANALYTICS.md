@@ -8,6 +8,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Compare organic videos with organic videos; mark any future promoted video here with the date, platform and amount.
    - 2026-12-08: Label Maker full story cut (95 s, TikTok, posted 2:36pm ET) had a $12 paid promotion (per the owner).
      Its 1,408 views and 48 new followers by 11pm are partly paid; don't read them as proof that full-story cuts win followers organically.
+   - 010 Extra Floor Pt 1 (TikTok, posted 12-11 7pm ET) had a paid promotion (owner told us 12-13 after the midnight review; amount and start time not given yet).
+     Its 1,511 views, 34 follows, 14 saves and 2 comments are partly paid. Every "hit" call on it (12-12 morning, midday, 12-13 midnight) and the
+     Lesson 6 line that the office-at-night format "hit twice" rest on paid numbers. The only organic hit is still 005 Night Shift Pt 1 (577).
 1. Hook in the first second. TikTok retention curves: Label Maker lost 53% of viewers by second 1 and 64% by second 2;
    Lights War Pt 1 lost 16% by second 1 and 36% by second 2. Viewers who stay past ~5 s mostly stay to the middle.
    Every episode opens with a big HOOK card and motion from frame one. (Earlier note that Pt 1 "kept viewers 2 s" was an early, tiny sample.)
@@ -45,7 +48,8 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    12-12 morning: 010 Pt 1 (late-night office, a 13th floor that doesn't exist) hit 703 views and 11 follows: second hit, same setting as the first.
    12-12 midday: 010 Pt 1 reached 1,034 views and 15 follows (5.6x median), more follows than all other organic parts combined, despite a 19% watch.
    So: format = one impossible thing at night, 3-part mystery (RUNBOOK 1b); frame one passes the sound-off test (RUNBOOK step 2).
-   12-13 midnight: 010 Pt 1 at 1,511 views, 34 follows, 14 saves (8.2x median) and the channel's first organic comments.
+   12-13 midnight: 010 Pt 1 at 1,511 views, 34 follows, 14 saves, but it was a PAID promotion (Lesson 0), so it is not evidence for this format.
+   Organic proof of the format is one hit (005 Pt 1); keep the format, but it needs a second organic hit to count as confirmed.
 
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
@@ -96,14 +100,14 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 | 009 Alder Lane Pt 1 (comic) | 45 s | 213 | 16.8 s (38%) | 18% | 2.8 | 2 | 0 | - |
 | 009 Alder Lane Pt 2 (comic) | 40 s | 190 | 13.3 s (33%) | 13% | 3.7 | 0 | 0 | - |
 | 009 Alder Lane Pt 3 (comic) | 45 s | 175 | 8.5 s (19%) | 7% | 3.4 | 0 | 0 | - |
-| 010 Extra Floor Pt 1 (comic) | 32 s | 1,511 | 5.2 s (16%) | 6% | 4.0 | 14 | 34 | - |
+| 010 Extra Floor Pt 1 (comic; paid promotion) | 32 s | 1,511 | 5.2 s (16%) | 6% | 4.0 | 14 | 34 | - |
 | 010 Extra Floor Pt 2 (comic; TikTok 12-12 9am) | 40 s | 218 | 8.3 s (21%) | 5% | 6.4 | 0 | 1 | 75% / 57% / 23% |
 | 010 Extra Floor Pt 3 (comic; TikTok 12-12 2pm) | 46 s | 119 | 8.1 s (17%) | 7% | 3.4 | 0 | 0 | 77% / 54% / 23% |
 | 013 Kid in the Window Pt 1 (comic; TikTok 12-12 7pm) | 32 s | 174 | 10.3 s (32%) | 15% | 9.8 | 0 | 0 | 81% / 65% / 39% |
 TikTok total 9,847 views (+861 since the midday review), 746 likes (+47), **4 comments (the first ever: 2 on 010 Pt 1, 2 on 010 Pt 3)**, 100 new followers (+20: 19 from 010 Pt 1, 1 from 010 Pt 2). Live read (no cache age).
 YouTube: Analytics finally caught up: 431 views in 28 days (+412), 4 likes, 1 subscriber. Matched: 004 Pt 2 (86ykpR7Avsk) 209 views, 63% viewed. Five other videos with views have no `video_id` in meta.json.
-Median organic TikTok views (18 parts) = 184.5, so a hit is 554+. No new hit; 010 Pt 1 keeps growing (+477 since midday, 8.2x median).
-Best: 010 Extra Floor Pt 1: reach and follows (34 of the 35 organic follows), despite the weakest hold (16% watched). The office-at-night premise keeps TikTok pushing it.
+Median organic TikTok views (17 parts, 010 Pt 1 left out as paid, correction 12-13) = 179, so a hit is 537+. No new organic hit.
+Best by reach: 010 Extra Floor Pt 1 (34 follows), but it was paid (Lesson 0, told after this review), so it proves nothing organically. Best organic: 013 Pt 1 (below).
 Best hold: 013 Kid in the Window Pt 1: 39% at second 5, 32% watched, 9.8 likes per 100 (best like rate of any organic part since 005 Pt 1); its opening is the boy waving in the lit window, a strange thing you get with the sound off.
 Worst: 010 Pt 3 (119 views in 10 h, 17% watched) and 004 Pt 3 (2% full watch), as before. 010 Pt 3 names its setup (Lesson 5) yet lost half its viewers between seconds 2 and 4, like Pt 2.
 Sound-off test (Watching): not confirmed. 010 Pts 2 and 3 both open on the strange thing and both held 23% at second 5 (target 40%+). See Watching.
