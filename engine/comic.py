@@ -468,7 +468,7 @@ def frame(ep, i, t, T):
     last = len(ep.SCENES) - 1
     if i == last and ep.END_CARD:
         ty = getattr(ep, 'END_Y', 960)
-        sign(d, 540, ty, ep.END_CARD, pop(t, T['segs'][-1]['t1'] + getattr(ep, 'END_DELAY', 0.35)), 66)
+        sign(d, 540, ty, ep.END_CARD, pop(t, T['segs'][-1]['t1'] + getattr(ep, 'END_DELAY', 0.35)),  getattr(ep, 'END_SIZE', 66))
     if i == 0 and t < 1.8 and ep.HOOK:
         k = pop(t, -0.25, 0.25) * min(1, (1.8 - t) / 0.25) * (1 + 0.03 * math.sin(t * 18))
         if k > 0.05:
