@@ -33,5 +33,14 @@
       "#mystery",
       "#latenightradio"
     ]
+  },
+  "metricool": {
+    "id": 466772541,
+    "uuid": "-3859971745473019779",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-3859971745473019779",
+    "post_time": "2026-12-14T19:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
   }
 }
