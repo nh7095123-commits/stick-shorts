@@ -36,5 +36,15 @@
    "#911call"
   ]
  },
- "first_frame": "Hook card 'A 911 CALL CAME FROM MY HOUSE' over Mia in a headset at the dispatch desk, screen flashing INCOMING 911 from 22 WREN ST"
+ "first_frame": "Hook card 'A 911 CALL CAME FROM MY HOUSE' over Mia in a headset at the dispatch desk, screen flashing INCOMING 911 from 22 WREN ST",
+ "metricool": {
+  "id": 468497744,
+  "uuid": "4658419620298313461",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=4658419620298313461",
+  "post_time": "2026-12-15T19:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
+ }
 }
