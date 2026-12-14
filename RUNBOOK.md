@@ -98,6 +98,10 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   **Sound-off test (Lesson 6):** frame one must show the strangest moment of this part (the 13th button glowing, two of him at one desk),
   so someone with the sound off can tell what's happening and why it's strange before a word is said. Explain it afterwards.
   In step 4, look at the first frame alone and write in step 7 what it shows.
+- **New caption by second 3 (Lesson 7, 2026-12-14):** the first caption segment is at most 8 words, and the second segment, with something new
+  on screen (a pop, a change in the picture), starts by 3 s into the video. Split a long first line into two segments
+  ("So someone was logged into my work computer" / "at 11:52 P.M."). Never let one caption sit over a still picture from 1.8 s to 4 s.
+  Check it in step 4: in `voice/words.json` the first word of segment 2 must start before 2,700 ms (the engine adds a 0.3 s lead-in).
 - End parts 1 and 2 on a "FOLLOW FOR PART K+1" card instead of a payoff card.
 - End part 3 on a comment prompt card that asks viewers to pick a side or answer something ("WHAT SHOULD WE NAME THE CAT? 👇"), shown for the last 2 seconds.
 
@@ -135,7 +139,7 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
   6. Logic: what's on screen matches the words (a light that "comes on" is off before it; "two cameras" shows two).
   7. Text: no caption box overlapping the PART tag, the hook or a face; no word cut off; nothing outside the blue SAFE lines.
   8. Polish: no hard-edged boxes pasted over the background, no flat rectangles where a drawn object should be, no props floating or clipping
-     through each other, no empty or still opening.
+     through each other, no empty or still opening. Name labels and tags sit on their object (014 Pt 1 showed two "HALE" labels floating in the air with no boxes under them).
 - If a frame fails, fix the scene, delete just that scene's `out/sN.mp4`, render again (only changed scenes re-render), and check again.
   Up to 3 rounds. If something still looks wrong, schedule nothing and tell the owner what is wrong (step 7).
 - In the step 7 message, add one line: "Checked N frames: <what you fixed, or 'no issues'>".

@@ -51,6 +51,13 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    12-13 midnight: 010 Pt 1 at 1,511 views, 34 follows, 14 saves, but it was a PAID promotion (Lesson 0), so it is not evidence for this format.
    Organic proof of the format is one hit (005 Pt 1); keep the format, but it needs a second organic hit to count as confirmed.
 
+7. **Change the caption by second 3** (2026-12-14 midnight). The halving between seconds 2 and 4 (Watching, 12-13) lines up with how long the first caption stays up.
+   Second caption segment (plus something new on screen) starts by ~3.0 s into the video: 005 Pt 1, 009 Pt 1, 004 Pt 1, 005 Pt 2, 009 Pt 2, 005 Pt 3 held 37-48% at second 5.
+   Starts at 3.7 s or later (one long first line over a still picture): 010 Pt 1 24%, 010 Pt 2 23%, 010 Pt 3 23%, 009 Pt 3 21%, 013 Pt 2 30%, 013 Pt 3 30%, 017 Pt 1 32%.
+   One exception: 013 Pt 1 (first change 5.5 s) held 39%, but the boy waves in the window the whole time, so the picture keeps moving.
+   Caveat: the fast ones are mostly older stories (004-009), so the audience changed too. RUNBOOK step 2 now caps the first segment at 8 words, second segment by 3 s.
+   Test: parts made from 12-14 on should hold 37%+ at second 5. 014 Pt 1 (made before the rule, first change 6.3 s) is the next control once it is on TikTok.
+
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
@@ -67,6 +74,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   12-13 midday: 013 Pt 2 (3 h old) shows the same halving, 63% -> 34% from second 2 to 4, so three recent Part 2/3s now share it (010 Pt 2, 010 Pt 3, 013 Pt 2).
   But 005 Pt 2 and 009 Pt 2 open the same way (HOOK card + a "So ..." line that names the setup) and held 45-48% at second 5, so the spoken recap isn't the cause.
   The cause isn't clear yet, so this is not a rule. Next: look at frames at seconds 2-4 of 009 Pt 2 vs 010 Pt 2 / 013 Pt 2 (when the HOOK card leaves, the first cut) and at engine changes between them.
+  12-14 midnight: resolved into Lesson 7. 013 Pt 3 (55% -> 36%) and 017 Pt 1 (58% -> 37%) halve too; frames show one long caption over a still picture from 1.8 s to ~4 s in all of them.
 - Home-at-night vs office-at-night: 013 Pt 1 (home) has the best hold and like rate of any recent Part 1 (32% watched, 9.8 likes /100) but 174 views
   in ~5 h vs 331 for 010 Pt 1 at the same age. One video; the office format still leads on reach and follows.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
@@ -83,6 +91,42 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-14, midnight review (12:05am ET)
+TikTok, live read (no cache age). Rows that moved or are new since midday (older videos within ±6 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 013 Kid in the Window Pt 1 (comic) | 33 s | 189 (+3) | 10.3 s (32%) | 15% | 9.0 | 0 | 0 | - |
+| 013 Kid in the Window Pt 2 (comic; TikTok 12-13 9am) | 34 s | 180 (+54) | 8.2 s (24%) | 12% | 3.3 | 0 | 0 | 83% / 62% / 30% |
+| 013 Kid in the Window Pt 3 (comic; TikTok 12-13 2pm, by hand) | 31 s | 180 | 7.7 s (25%) | 9% | 3.9 | 0 | 0 | 78% / 55% / 30% |
+| 017 Room Nine Pt 1 (comic; TikTok 12-13 7pm, 5 h old) | 39 s | 155 | 15.5 s (40%) | 14% | 5.8 | 0 | 0 | 75% / 58% / 32% |
+| 010 Extra Floor Pt 3 (comic) | 46 s | 150 (+6) | 7.7 s (17%) | 6% | 4.0 | 0 | 0 | - |
+TikTok total 10,429 views (+407 since midday), 770 likes (+21), 4 comments (+0), 100 new followers (+0).
+YouTube (live, no cache age): **1,016 views in 28 days (+585)**, 11 likes, 3 subscribers (+2). All 21 YouTube videos are now matched to episodes by title (`video_title` field) and their ids written into meta.json.
+| YouTube video | Views | Avg viewed | Likes | Subs |
+|---|---|---|---|---|
+| 004 Window Camera Pt 2 | 221 | 62% | 0 | 0 |
+| 010 Extra Floor Pt 1 (organic on YouTube) | 208 | 54% | 3 | 1 |
+| 009 Alder Lane Pt 2 | 161 | 71% | 2 | 0 |
+| 009 Alder Lane Pt 1 | 141 | 47% | 1 | 0 |
+| 005 Night Shift Pt 1 | 89 | 53% | 1 | 1 |
+| 009 Alder Lane Pt 3 | 88 | 48% | 2 | 1 |
+| 004 Window Camera Pt 3 | 54 | 34% | 1 | 0 |
+| 004 Window Camera Pt 1 | 23 | 63% | 1 | 0 |
+| 003 Pt 3 / 003 Pt 2 / 001 / 002 Pts 1-3 / 005 Pt 2 | 12 / 8 / 6 / 1-1-1 / 1 | | 0 | 0 |
+| 005 Pt 3, 010 Pts 2-3, 013 Pts 1-2, 014 Pt 1 | no data yet (Analytics lags ~2 days) | | | |
+On YouTube, 009 Alder Lane is the best story (390 views over 3 parts, best watch share: Pt 2 71%), and 010 Pt 1 does well without any paid push.
+Median organic TikTok views (20 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 017 Room Nine Pt 1: 40% of 39 s watched (best since 005 Pt 1), and its curve is flat from second 10 (25%) to second 25 (20%). Night-desk-alone-at-work, the same family as 005 Night Shift.
+Worst: 013 Pt 3: 25% watched, down to 6% by second 29; 013 finished at 549 views over 3 parts, below 005 (972) and 009 (581).
+Cause found for the seconds 2-4 drop (Watching): the first caption stays up too long over a still picture. Pattern in 13 videos, see Lesson 7.
+Rules changed (1): Lesson 7 / RUNBOOK step 2: first caption segment at most 8 words, the second segment and a visual change by 3 s into the video.
+Schedule mismatch: TikTok got 017 Room Nine Pt 1 at 7pm while YouTube got 014 3AM Delivery Pt 1. 014 Pts 2-3 go to YouTube at 9am and 2pm today; 014 Pt 1 isn't on TikTok;
+017 isn't on YouTube and its Pts 2-3 aren't scheduled anywhere; 013 Pt 3 isn't on YouTube. Flagged to the owner.
+Full-story cut (3b): 013 finished but doesn't qualify (549 < 005's 972). Not made: this review never makes videos.
+Look check (013 Pt 2, 013 Pt 3, 014 Pt 1, 017 Pt 1; 6 frames each): one slip. 014 Pt 1 at ~36 s ("Same box, same handwriting") shows two "HALE" labels floating in mid-air with no boxes under them
+(checklist 6 and 8). Added that example to RUNBOOK 4b item 8; the video is already published, so left as is. Other frames fine: faces clear, captions inside the safe lines.
+Seen in frames: 017 Pt 1's second caption is 5 lines long (20 words), which Lesson 7 now rules out.
 
 ## 2026-12-13, afternoon (4:45pm ET, Part 1 run for 019)
 TikTok live read (no cache age); YouTube cached 4.6 h. Per story, TikTok views summed over parts (likes / follows):
