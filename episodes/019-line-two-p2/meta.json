@@ -34,5 +34,14 @@
       "#mystery",
       "#lockedroom"
     ]
+  },
+  "metricool": {
+    "id": 467636581,
+    "uuid": "7030222021964089010",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=7030222021964089010",
+    "post_time": "2026-12-15T09:00:00-05:00",
+    "networks": [
+      "youtube"
+    ]
   }
 }
