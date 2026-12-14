@@ -1,3 +1,9 @@
+Part 1 made 2026-12-14 by the 4:41pm run (step 0: oldest story with no episodes).
+Cast: Mia (narrator, Veda `ufIE5LzEQaxC6o6nZyLw`, blue top, navy skirt, dispatcher headset at work); the officer (one-off `guy()`: navy uniform, police cap with gold badge, buzz cut, moustache; voice "Tim" `F5sG91kFAFMl0rpJmMCT`, radio/phone filter).
+The little girl's whisper is Veda (whispering, phone filter) on purpose: Part 2 reveals it's Mia's own voice at seven.
+Settings: dispatch center at night (`assets/bg/dispatch_night.png`), her house at night (`old_house_night`), her bedroom (`mia_room_night`, tinted) with a drawn white closet.
+Looks fixed: caller address on the screen is 22 WREN ST; closet = white frame and door hinged left, five hanging shirts (red, blue, yellow, green, purple); the hole is low in the back wall, left side, a green sleeping bag corner just inside.
+
 # 020: The 911 Call Came From My Own Address
 
 Lead: Mia (Veda voice). Genre: thriller, open-ended ending. New fast pacing: tighten.py (pauses capped at 180 ms, tempo 1.15), short sentences, hook in the first line.
