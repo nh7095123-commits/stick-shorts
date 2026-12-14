@@ -215,3 +215,7 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
 ## Characters (Dec 10, owner rule)
 - Only two recurring leads: Mia (female narrator, Veda voice) and Hale (male narrator, Logan voice). The lead's gender matches the voice.
 - Every side character is a NEW random extra per story: `lowpoly.extra(seed)` (new seed each story). Don't reuse Zoe, Dave, Walt, Priya, Marcus or Rose as side characters, so stories don't feel repetitive.
+
+## Pacing and tone (owner, 2026-12-14)
+- Every new voiceover goes through `python3 engine/tighten.py EPDIR` (pauses capped at 180 ms, tempo 1.15) and uses LEAD_IN 0.15, TAIL 1.4. Owner approved the fast demos.
+- Stories are adult thrillers: life or death at stake in every part, no kid-friendly "petty revenge". Violence is implied, never shown (no blood, no weapon pointed at the camera) to stay inside TikTok/YouTube rules.
