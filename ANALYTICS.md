@@ -75,6 +75,10 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   But 005 Pt 2 and 009 Pt 2 open the same way (HOOK card + a "So ..." line that names the setup) and held 45-48% at second 5, so the spoken recap isn't the cause.
   The cause isn't clear yet, so this is not a rule. Next: look at frames at seconds 2-4 of 009 Pt 2 vs 010 Pt 2 / 013 Pt 2 (when the HOOK card leaves, the first cut) and at engine changes between them.
   12-14 midnight: resolved into Lesson 7. 013 Pt 3 (55% -> 36%) and 017 Pt 1 (58% -> 37%) halve too; frames show one long caption over a still picture from 1.8 s to ~4 s in all of them.
+- Lesson 7 test log (hold at second 5; target 37%+ for parts made from 12-14 on). Pre-rule controls so far: 017 Pt 1 33% (first line ~3.9 s), 017 Pt 2 36% at 3 h
+  (opens "So at 3 AM, the hotel switchboard rang from Room 9," = 11 words to ~3.9 s, over the sound-off shot of lamp 9 and the coin). First post-rule part on TikTok will be 019 Pt 1 (7pm 12-14).
+- Alone-at-work-at-night vs home-at-night: 017 (hotel night desk) Pts 1-2 beat 013 (home) Pts 1-2 on watch share (37% / 26% vs 31% / 21%) and day-2 growth, but 013 Pt 1 still has the better
+  like rate (8.9 vs 6.3 per 100). Two stories; RUNBOOK already prefers alone-at-work. If 019 (radio studio at night) also beats 013, call the setting a lesson.
 - Home-at-night vs office-at-night: 013 Pt 1 (home) has the best hold and like rate of any recent Part 1 (32% watched, 9.8 likes /100) but 174 views
   in ~5 h vs 331 for 010 Pt 1 at the same age. One video; the office format still leads on reach and follows.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
@@ -91,6 +95,25 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-14, midday review (12:05pm ET)
+TikTok and YouTube live reads (no cache age). Older videos within ±7 views of midnight; only rows that moved or are new:
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 017 Room Nine Pt 1 (comic; TikTok 12-13 7pm) | 39 s | 176 (+21) | 14.7 s (37%) | 15% | 6.3 | 0 | 0 | 75% / 57% / 33% |
+| 017 Room Nine Pt 2 (comic; TikTok 12-14 9am, 3 h old; made 12-12, before Lesson 7) | 38 s | 168 | 9.9 s (26%) | 12% | 4.8 | 0 | 0 | 75% / 57% / 36% |
+| 013 Kid in the Window Pt 3 (comic) | 31 s | 187 (+7) | 7.6 s (25%) | 9% | 4.3 | 0 | 0 | 78% / 55% / 30% |
+| 013 Kid in the Window Pt 1 (comic) | 33 s | 192 (+3) | 10.1 s (31%) | 15% | 8.9 | 0 | 0 | - |
+TikTok total 10,633 views (+204 since midnight), 781 likes (+11), 4 comments (+0), 100 new followers (+0).
+YouTube: 1,016 views in 28 days (+0 since midnight), 11 likes, 3 subscribers; Analytics still lags ~2 days, so 014 Pt 1 (rj5_55Ekfl0) and later uploads have no rows yet.
+Median organic TikTok views (21 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 017 Room Nine Pt 1, 37% of 39 s watched (best Part 1 share since 005 Pt 1) and still adding views on day 2 (+21), when 013 Pt 1 had gone flat.
+017 Pt 2 at 3 h is ahead of 013 Pt 2 at the same age (168 vs 126 views, 26% vs 21% watched, 36% vs 28% held at 5 s): the night-desk story holds better than the home one.
+Worst: 013 Pt 3 (25% watched, 7% left by second 23); 013 finishes at 559 views over 3 parts.
+Rules changed: none (midnight already changed one today, Lesson 7). Numbers and Watching only.
+Schedule: TikTok got 017 Pt 2 at 9am (by hand; 017 has no Metricool posts), YouTube got 014 Pt 2 at 9am, 014 Pt 3 is set for YouTube at 2pm. Still open: 017 Pt 3 on TikTok,
+014 Pts 1-3 on TikTok, 017 Pts 1-3 and 013 Pt 3 on YouTube, 018 not scheduled anywhere. 019 Pt 1 is set for 7pm tonight, Pts 2-3 for 9am / 2pm tomorrow.
+Full-story cut (3b): nothing newly finished on TikTok. Look check: nightly only.
 
 ## 2026-12-14, midnight review (12:05am ET)
 TikTok, live read (no cache age). Rows that moved or are new since midday (older videos within ±6 views):
