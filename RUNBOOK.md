@@ -168,11 +168,15 @@ they have billions of videos and say nothing about ours. Pick small-to-mid tags 
 - Metricool `createScheduledPost`, `blogId` `8667852`, `date` = that time with its UTC offset, and `info`:
   `{"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
     "media": ["https://raw.githubusercontent.com/nh7095123-commits/stick-shorts/main/episodes/NNN-slug-pK/short.mp4"],
+    "videoCoverMilliseconds": 800,
     "mediaAltText": [], "providers": [{"network": "youtube"}, {"network": "tiktok"}],
     "publicationDate": {"dateTime": "<local time>", "timezone": "America/New_York"}, "shortener": false, "smartLinkData": {"ids": []},
     "text": <description from meta.json>,
     "youtubeData": {"title": <title>, "type": "short", "privacy": "public", "tags": <tags>, "category": "COMEDY", "madeForKids": false, "isAiGeneratedContent": false},
     "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": <title without #shorts>, "isAigc": true, "autoAddMusic": false}}`
+  `videoCoverMilliseconds` 800 makes the hook card the Short's cover (owner, 2026-12-14, from a "Shorts stuck at 1K" tips video: custom thumbnails
+  help when a Short shows up in search or on the home page). It shows only if the channel is verified and YouTube has Shorts thumbnails on for it.
+  If Metricool rejects it with VIDEO_THUMBNAIL_NOT_APPLICABLE, schedule again without it and say so in step 7.
   Metricool can accept a TikTok post and fail it later ("TikTok was disconnected"). Until `ANALYTICS.md` notes a TikTok post that Metricool showed as PUBLISHED,
   treat TikTok as not connected: leave it out of `providers` and hand the TikTok copy over as below.
   If Metricool says TikTok is not connected, schedule YouTube alone, and in step 7 also send `short.mp4` as a file with a TikTok caption
