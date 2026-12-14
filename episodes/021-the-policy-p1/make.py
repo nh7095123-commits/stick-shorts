@@ -6,6 +6,7 @@ from comic import P, pop, circ, rrect, line, ctext, starburst, sign, face, INK, 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE, LEAD_IN, TAIL = HERE + '/voice/full.wav', 0.15, 1.4
+MAX_SECONDS = 62  # ~1 min parts (owner)
 PART, HOOK, END_CARD, END_Y = 1, ['I HEARD MY HUSBAND', 'PLAN MY DEATH'], 'FOLLOW FOR PART 2', 560
 SCENES = [
     [('serious', 'I came home early on a Tuesday.'), ('serious', "My husband's truck was in the driveway, and I could hear him in the garage, on the phone.")],
