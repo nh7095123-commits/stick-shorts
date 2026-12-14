@@ -219,3 +219,12 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
 ## Pacing and tone (owner, 2026-12-14)
 - Every new voiceover goes through `python3 engine/tighten.py EPDIR` (pauses capped at 180 ms, tempo 1.15) and uses LEAD_IN 0.15, TAIL 1.4. Owner approved the fast demos.
 - Stories are adult thrillers: life or death at stake in every part, no kid-friendly "petty revenge". Violence is implied, never shown (no blood, no weapon pointed at the camera) to stay inside TikTok/YouTube rules.
+
+## Character voices (owner, 2026-12-14)
+- Every new video uses ElevenLabs voices (Speko, `"constraints": {"allowedProviders": {"tts": ["elevenlabs"]}}`, model eleven_v3) with a full cast:
+  the narrator reads the story; every quoted line ("...") gets the speaking character's own voice.
+- Flow: synthesize narration -> transcribe -> voice/transcript.txt -> `engine/align.py EP` -> synthesize each quote (in order) into voice/cast/ ->
+  `engine/castmix.py EP clip1.wav clip2.wav[:phone] ...` (narrator's own quote = a Veda clip) -> `engine/tighten.py EP` -> render.
+- Voice IDs in use: Mia/narrator Veda `ufIE5LzEQaxC6o6nZyLw`; Hale/narrator Logan `fXpOD56ByhVaodJgM2Ls`;
+  The Policy cast: Daniel "Austin" `OroYgvDNhFd2GBCgfpFu`, Detective "Derrick" `4YX1OPpyshGnl7eYHI7C`, Claire "Birdie" `u9S1djswpRLiSH9spMMC`.
+  A recurring side character keeps its voice for the whole story; pick new voices with voices.search (vendor elevenlabs) for new stories.
