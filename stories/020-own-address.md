@@ -63,6 +63,8 @@ The phone was ringing... in my closet.
 END CARD: WHO CALLED HER?
 
 ## Titles
+Part 3 made 2026-12-15 11:41: kitchen drawn in code (no background; Figma hit its call limit). The man in the walls: one-off `guy()`, grey swept hair, green-grey sweater; voice ElevenLabs "Alden - Tired Old Man" `S9V0fuqWOqX0i8Kb8ctu`.
+
 - P1: The 911 call came from MY house (Part 1) #shorts
 - P2: Someone was living in my walls (Part 2) #shorts
 - P3: They caught him. Then my phone rang. (Part 3) #shorts
