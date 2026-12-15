@@ -58,6 +58,13 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Caveat: the fast ones are mostly older stories (004-009), so the audience changed too. RUNBOOK step 2 now caps the first segment at 8 words, second segment by 3 s.
    Test: parts made from 12-14 on should hold 37%+ at second 5. 014 Pt 1 (made before the rule, first change 6.3 s) is the next control once it is on TikTok.
 
+8. **Say the strange thing by ~4 s; no filler line before it** (2026-12-15 midnight). Part 1s whose voice names the impossible thing by ~4.5 s held 39-45% at second 5:
+   004 (camera "points straight at my bedroom window", 4.5 s), 009 (GPS stop, ~4 s), 013 (boy waves from the empty house, 2.5 s).
+   Part 1s that spend the first lines on the job plus a filler line ("Eight rooms.", "Same elevator. Every night.", "Just me and the biggest telescope in the state.")
+   and reach the strange thing at 7.7 s or later held less: 017 32% (9.6 s), 010 24% (7.7 s), 018 Star 14% (10.4 s; 72% / 42% / 27% at 1 / 2 / 3 s, avg 4.1 s of 37 s, 0 likes in 5 h).
+   One exception: 005 Night Shift (strange at 7.7 s, but line 1 already sets a hook: "left a spreadsheet half done") held 41-45%.
+   018 is only 5 h / 100 views old; if by midday it is back above 25% at second 5, soften this. RUNBOOK step 2 now says: line 1 or 2 names the strange thing, spoken by ~4 s.
+
 ## Watching
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
@@ -77,8 +84,11 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   12-14 midnight: resolved into Lesson 7. 013 Pt 3 (55% -> 36%) and 017 Pt 1 (58% -> 37%) halve too; frames show one long caption over a still picture from 1.8 s to ~4 s in all of them.
 - Lesson 7 test log (hold at second 5; target 37%+ for parts made from 12-14 on). Pre-rule controls so far: 017 Pt 1 33% (first line ~3.9 s), 017 Pt 2 36% at 3 h
   (opens "So at 3 AM, the hotel switchboard rang from Room 9," = 11 words to ~3.9 s, over the sound-off shot of lamp 9 and the coin). First post-rule part on TikTok will be 019 Pt 1 (7pm 12-14).
+- YouTube vs TikTok (12-15): 013 Kid in the Window Pt 1 has 620 YouTube views vs 193 on TikTok, and 010 Pt 1 566 organic on YouTube. YouTube's best so far are the "every night" home/office
+  mysteries with the strange thing in the title. Two videos; if the Room Nine and Star Part 1s also beat their TikTok twins on YouTube by 2x+, YouTube titles deserve their own lesson.
 - Alone-at-work-at-night vs home-at-night: 017 (hotel night desk) Pts 1-2 beat 013 (home) Pts 1-2 on watch share (37% / 26% vs 31% / 21%) and day-2 growth, but 013 Pt 1 still has the better
   like rate (8.9 vs 6.3 per 100). Two stories; RUNBOOK already prefers alone-at-work. If 019 (radio studio at night) also beats 013, call the setting a lesson.
+  12-15: 018 (observatory at night, alone at work) is the worst Part 1 yet, so the setting alone doesn't carry it; see Lesson 8.
 - Home-at-night vs office-at-night: 013 Pt 1 (home) has the best hold and like rate of any recent Part 1 (32% watched, 9.8 likes /100) but 174 views
   in ~5 h vs 331 for 010 Pt 1 at the same age. One video; the office format still leads on reach and follows.
 - Part 3 hooks: Lights War Pt 3 ("WE BLEW THE POWER", spoils the ending) kept 44% at second 2; Dave's Now Pt 3 ("I CAUGHT HIM AT 2AM",
@@ -95,6 +105,43 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-15, midnight review (12:05am ET)
+TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-14 midday (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 018 Star Blinks Pt 1 (comic; TikTok 12-14 7pm, 5 h old; made 12-12, before Lesson 7) | 37 s | 100 | 4.1 s (11%) | 4% | 0 | 0 | 0 | 72% / 42% / 14% |
+| 017 Room Nine Pt 3 (comic; TikTok 12-14 2pm, 10 h old) | 42 s | 170 | 14.1 s (34%) | 18% | 4.7 | 0 | 0 | 81% / 63% / 40% |
+| 017 Room Nine Pt 2 (comic; TikTok 12-14 9am) | 38 s | 187 (+19) | 9.3 s (25%) | 10% | 6.4 | 0 | 0 | 75% / 58% / 35% |
+| 017 Room Nine Pt 1 (comic) | 39 s | 179 (+3) | 14.5 s (37%) | 15% | 6.7 | 0 | 0 | - |
+TikTok total 10,929 views (+296 since midday), 794 likes (+13), 4 comments (+0), 100 new followers (+0).
+YouTube: **2,223 views in 28 days (+1,207 since midday)**, 16 likes (+5), 4 subscribers (+1). Analytics caught up to the 12-12/13 uploads:
+| YouTube video | Views | Avg viewed | Likes | Subs |
+|---|---|---|---|---|
+| 013 Kid in the Window Pt 1 (ginE4iFyf4Y), new | 620 | 56% | 3 | 0 |
+| 010 Extra Floor Pt 1 (teglltA-btE) | 566 (+358) | 54% | 3 | 1 |
+| 004 Window Camera Pt 2 | 219 | 62% | 0 | 0 |
+| 009 Alder Lane Pt 2 | 198 (+37) | 69% | 3 | 0 |
+| 009 Alder Lane Pt 1 | 189 (+48) | 47% | 1 | 0 |
+| 009 Alder Lane Pt 3 | 130 (+42) | 45% | 3 | 1 |
+| 005 Night Shift Pt 1 | 90 | 53% | 1 | 1 |
+| 010 Extra Floor Pt 3 (6gWg4b4mE_U), new | 64 | 39% | 0 | 0 |
+| 010 Extra Floor Pt 2 (7_VgXZZsQqk), new | 25 | 51% | 0 | 0 |
+| others | 1-54 | | 0-1 | 0 |
+Median organic TikTok views (23 parts) = 180, so a hit is 540+. No new organic TikTok hit.
+Best: on YouTube, 013 Kid in the Window Pt 1: 620 views and 56% viewed, the channel's best organic video on either platform, though the same video has 193 on TikTok.
+On TikTok, 017 Room Nine Pt 3: 34% of 42 s watched and 40% still there at second 5, the best Part 3 hold we have; its opening line names the setup in the first 2 s
+("So my hotel's walled-up Room 9 calls for towels", Lesson 5). 017 finishes TikTok at 536 views over 3 parts (013: 559), so story 017 doesn't qualify for a full cut.
+Worst: 018 Star Blinks Pt 1: 14% left at second 5 and 4.1 s average watch, the weakest opening we've had. The voice spends 6 s on "I'm the night operator at a mountain observatory.
+Just me and the biggest telescope in the state." (1.7 s pause between them) and doesn't mention the star until 10.4 s; captions don't change until 3.6 s (also a Lesson 7 control).
+Rules changed (1): Lesson 8 / RUNBOOK step 2: the voice names the strange thing in line 1 or 2, by ~4 s, with no filler line before it.
+Also a look-check guard (not a new lesson): RUNBOOK 4b now asks for a frame at ~1.2 s, while the hook card and the first caption are both up (019 Pt 1 slipped there).
+Lesson 7 log: 018 Pt 1 (pre-rule, first caption change 3.6 s) 14% at 5 s; 017 Pt 3 (pre-rule) 40%. Still no post-rule part on TikTok.
+Look check (017 Pt 2, 017 Pt 3, 018 Pt 1 on TikTok; 014 Pt 2, 014 Pt 3, 019 Pt 1 on YouTube; 6 frames each, plus 2 extra): two slips.
+019 Pt 1, first second: the hook card ("THE CALLER KNEW WHAT I'D DO NEXT") covers the last line ("STATION") of the 3-line first caption. 017 Pt 2 at ~14 s: the caption says
+"a folded note and a silver coin from 1962" over an empty floor; the note pops in ~1.5 s late and the coin isn't shown until the next scene. Nothing to fix in published videos.
+Schedule (SCHEDULE-2026-12-15.txt): today TikTok gets Star Pt 2 at 9am, Pt 3 at 2pm, The Policy Pt 1 at 7pm; YouTube gets Kid in Window Pt 3 and Star Pt 1 now, Room Nine Pt 1 at 11:30am, Pt 2 at 4:30pm.
+Full-story cut (3b): 017 finished but doesn't qualify; not made either way (this review never makes videos).
 
 ## 2026-12-14, midday review (12:05pm ET)
 TikTok and YouTube live reads (no cache age). Older videos within ±7 views of midnight; only rows that moved or are new:

@@ -102,6 +102,10 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
   on screen (a pop, a change in the picture), starts by 3 s into the video. Split a long first line into two segments
   ("So someone was logged into my work computer" / "at 11:52 P.M."). Never let one caption sit over a still picture from 1.8 s to 4 s.
   Check it in step 4: in `voice/words.json` the first word of segment 2 must start before 2,700 ms (the engine adds a 0.3 s lead-in).
+- **Say the strange thing by ~4 s (Lesson 8, 2026-12-15):** in a Part 1, line 1 or line 2 of the voice names the impossible thing, and it is spoken by ~4 s.
+  At most one short who/where line before it, and no filler line ("Just me and the biggest telescope in the state.", "Same elevator. Every night.").
+  Good: "I'm a 911 dispatcher. At 3:12 AM, a call came in from my own address." Bad (018, 14% left at 5 s): job, filler, pause, then the star at 10 s.
+  Check it in step 4: in `voice/words.json` the word that makes it strange ends before ~4,500 ms.
 - End parts 1 and 2 on a "FOLLOW FOR PART K+1" card instead of a payoff card.
 - End part 3 on a comment prompt card that asks viewers to pick a side or answer something ("WHAT SHOULD WE NAME THE CAT? 👇"), shown for the last 2 seconds.
 
@@ -127,7 +131,8 @@ A story file can say some parts already exist elsewhere (a sequel whose Part 1 i
 ## 4b. Quality check: does it look good? (every part, before scheduling)
 The owner wants every video to look appealing and never cheap, glitchy or odd. After the render, check the finished `short.mp4` itself:
 - Pull one frame from the middle of every scene, plus the first frame and the last second:
-  `ffmpeg -ss <t> -i short.mp4 -frames:v 1 out/qa_<t>.png`. Look at each one at full size with the Read tool, not only the contact sheet.
+  `ffmpeg -ss <t> -i short.mp4 -frames:v 1 out/qa_<t>.png` Always include a frame at ~1.2 s, while the hook card and the first caption are both
+  on screen (019 Pt 1 went out with the hook card covering the caption's last line). Look at each one at full size with the Read tool, not only the contact sheet.
 - Go through this list on every frame, and fix anything that fails before scheduling:
   1. Faces: every character's face is fully visible. Beams, glows, cones, captions, starbursts and props never cross a face; they go behind characters.
   2. Fit: anything placed in a window, door, screen or frame sits inside it (footage on a screen is cut to the screen's edges), follows its angle, and doesn't hang off an edge. Curtains, glass and
