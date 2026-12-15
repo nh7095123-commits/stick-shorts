@@ -42,6 +42,16 @@ and never the same story twice (`fullcut` in its parts' `meta.json` marks it don
 Send a push notification ("Plot Twist Comics midday review" or "Plot Twist Comics midnight review") and a short message: views on YouTube and TikTok and the change since the last review, the best video and why,
 the one or two changes made for tomorrow, and anything the owner should do (reply to comments, post a missing TikTok part).
 
+## 5. Other channels (owner, 2026-12-15): college football and reading backgrounds
+- Run `get_connectors` first. Petty Tales is the story channel above; any other YouTube or TikTok account is one of these two.
+  Football = name mentions football / CFB / the cfb channel; reading backgrounds = name mentions reading / study / background. If unsure, list the name in the report and skip it.
+- For each one, pull the same fields as step 1, passing `accounts` = that account's id (and pass the Petty Tales id in step 1 so channels never mix).
+- Keep each channel's notes apart: `cfb/ANALYTICS.md` for football, `reading/ANALYTICS.md` for reading backgrounds (create the file on first data).
+  Same layout: a dated table per review, best and worst, Lessons, Watching. Petty Tales lessons never apply to them, or theirs to it.
+- The 1-2 rule changes a day limit is per channel. Football rule changes go in `cfb/README.md`. Reading backgrounds has no production rules in this repo yet: only log numbers and Watching notes.
+- If an account isn't connected yet, say so in one line of the report (connect at onboard.windsor.ai: YouTube needs the channel's Brand Account).
+- Add one line per channel to the report: views on each platform and the change since the last review, the best video and why.
+
 ## Look check (every night)
 Pull 6 frames from each video that went out today (`episodes/*/short.mp4` whose post time was today) and check them against the list in
 RUNBOOK step 4b. Anything that slipped through: fix the engine or the runbook so it can't happen again, and name it in the owner report.
