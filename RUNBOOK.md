@@ -228,3 +228,8 @@ shortcut: videos live in git, about 3 MB each; past ~1 GB move them to release a
 - Voice IDs in use: Mia/narrator Veda `ufIE5LzEQaxC6o6nZyLw`; Hale/narrator Logan `fXpOD56ByhVaodJgM2Ls`;
   The Policy cast: Daniel "Austin" `OroYgvDNhFd2GBCgfpFu`, Detective "Derrick" `4YX1OPpyshGnl7eYHI7C`, Claire "Birdie" `u9S1djswpRLiSH9spMMC`.
   A recurring side character keeps its voice for the whole story; pick new voices with voices.search (vendor elevenlabs) for new stories.
+
+## One lineup on both platforms (owner, 2026-12-14)
+- YouTube and TikTok post the same story parts at the same slots (9 AM, 2 PM, 7 PM ET). Dec 15-18 lineup: SCHEDULE-2026-12-15.txt
+  (Star P2/P3, Policy, Mall Pages, Snow Footprints). YouTube catches up on Room Nine, Star P1, Kid P3 and finishes Radio Show in extra slots.
+- Metricool's plan limit and Windsor's free plan (1 YouTube upload a day) blocked posting on 2026-12-14; the owner uploads in YouTube Studio until one is upgraded.
