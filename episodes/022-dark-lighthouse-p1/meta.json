@@ -1,7 +1,20 @@
 {
  "title": "My lighthouse went dark at 3 AM. Someone was inside. (Part 1) #shorts",
  "description": "I'm the only person on my lighthouse island. At 3:04 AM the light went out, the lamp room was locked from the inside, and the voice behind the door was my father's. He drowned twenty years ago. 😨\n👉 FOLLOW for Part 2 (and Part 3!)\n\nWould you have opened that door? Tell me in the comments 👇\nNew story every day on Plot Twist Comics.\n\n#storytime #animatedstory #creepystory",
- "tags": ["storytime", "creepy", "lighthouse", "night shift", "3am", "locked door", "ship", "mystery", "scary story", "thriller", "animation", "shorts"],
+ "tags": [
+  "storytime",
+  "creepy",
+  "lighthouse",
+  "night shift",
+  "3am",
+  "locked door",
+  "ship",
+  "mystery",
+  "scary story",
+  "thriller",
+  "animation",
+  "shorts"
+ ],
  "category_id": "23",
  "premise": "Hale, the only keeper on a fog island, finds his lighthouse switched off at 3:04 AM with a ship heading for the rocks, the lamp room locked from inside, and his father's voice behind the door; his father drowned twenty years ago.",
  "story": "022-dark-lighthouse",
@@ -10,13 +23,32 @@
  "style": "comic",
  "video_id": null,
  "hashtags": {
-  "youtube": ["#storytime", "#animatedstory", "#creepystory"],
-  "tiktok": ["#storytime", "#animatedstory", "#creepystory", "#mystery", "#lighthouse"]
+  "youtube": [
+   "#storytime",
+   "#animatedstory",
+   "#creepystory"
+  ],
+  "tiktok": [
+   "#storytime",
+   "#animatedstory",
+   "#creepystory",
+   "#mystery",
+   "#lighthouse"
+  ]
  },
  "first_frame": "Hook card 'SOMEONE IS IN MY LIGHTHOUSE' over the striped lighthouse at night, its beam stuttering, Hale in a knit cap on the rocks staring up; the beam dies on 'went dark' (~2.1 s)",
  "voices": {
   "narrator": "Logan fXpOD56ByhVaodJgM2Ls",
   "Dad (through the door, phone filter)": "Noah - Old, Experienced & Wise OlQWvlX92ByiBPMvucf0"
  },
- "metricool": null
+ "metricool": {
+  "id": 470229504,
+  "uuid": "-3183306091137970239",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-3183306091137970239",
+  "post_time": "2026-12-18T19:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
+ }
 }
