@@ -84,6 +84,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   12-14 midnight: resolved into Lesson 7. 013 Pt 3 (55% -> 36%) and 017 Pt 1 (58% -> 37%) halve too; frames show one long caption over a still picture from 1.8 s to ~4 s in all of them.
 - Lesson 7 test log (hold at second 5; target 37%+ for parts made from 12-14 on). Pre-rule controls so far: 017 Pt 1 33% (first line ~3.9 s), 017 Pt 2 36% at 3 h
   (opens "So at 3 AM, the hotel switchboard rang from Room 9," = 11 words to ~3.9 s, over the sound-off shot of lamp 9 and the coin). First post-rule part on TikTok will be 019 Pt 1 (7pm 12-14).
+- Part 3 watch share (12-15 midday): 017 Pt 3 ("I found out who's been calling ... since 1962"; HOOK "MY NAME WAS ON THE LIST") reached 50% of 42 s, vs 25% for 013 Pt 3 and 17% for 010 Pt 3.
+  One story; if 018 Pt 3 (opens on the brass plaque) also passes 35%, a Part 3 that promises the answer in its first line becomes a lesson.
+- Weak Part 1, normal Part 2 (12-15 midday): 018 Pt 2 holds 37% at second 5 although Pt 1 held 13%. Part 2s get a fresh cold audience (Lesson 5), so a bad Part 1 doesn't sink the story's later parts.
 - YouTube vs TikTok (12-15): 013 Kid in the Window Pt 1 has 620 YouTube views vs 193 on TikTok, and 010 Pt 1 566 organic on YouTube. YouTube's best so far are the "every night" home/office
   mysteries with the strange thing in the title. Two videos; if the Room Nine and Star Part 1s also beat their TikTok twins on YouTube by 2x+, YouTube titles deserve their own lesson.
 - Alone-at-work-at-night vs home-at-night: 017 (hotel night desk) Pts 1-2 beat 013 (home) Pts 1-2 on watch share (37% / 26% vs 31% / 21%) and day-2 growth, but 013 Pt 1 still has the better
@@ -105,6 +108,24 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-15, midday review (12:05pm ET)
+TikTok and YouTube, live reads (no cache age). Rows that moved or are new since midnight (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 018 Star Blinks Pt 2 (comic; TikTok 12-15 9am, 3 h old; made 12-12) | 32 s | 95 | 10.2 s (31%) | 12% | 1.1 | 0 | 0 | 80% / 62% / 37% |
+| 018 Star Blinks Pt 1 (comic; 17 h old) | 37 s | 111 (+11) | 4.2 s (11%) | 4% | 0.9 | 0 | 0 | 73% / 43% / 13% |
+| 017 Room Nine Pt 3 (comic) | 42 s | 182 (+12) | 21.2 s (50%) | 19% | 4.9 | 0 | 0 | 80% / 63% / 40% |
+TikTok total 11,049 views (+120 since midnight), 797 likes (+3), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,223 views in 28 days (+0 since midnight); no rows yet for anything uploaded after 12-13 (Analytics lag, ~2 days). Per-video numbers unchanged from the midnight table.
+Median organic TikTok views (24 parts) = 181, so a hit is 543+. No new organic hit.
+Best: 017 Room Nine Pt 3: average watch rose from 34% to 50% of 42 s overnight, the best watch share of any part we've posted (the curve is flat at 23-25% from second 14 to 21).
+Worst: 018 Star Pt 1: still 13% left at second 5 after 17 h and 111 views, 1 like. Lesson 8's check ("soften it if 018 is back above 25% by midday") fails, so Lesson 8 stands.
+018 Pt 2 (opens on the sound-off shot of the tower figure with a telescope; HOOK "IT WASN'T A STAR") holds 37% at second 5, ~3x its own Part 1, with a third of Pt 1's audience size so far.
+Rules changed: none (midnight already changed one today, Lesson 8). Numbers and Watching only.
+Schedule: TikTok got Star Pt 2 at 9am; Star Pt 3 at 2pm and The Policy Pt 1 at 7pm still to come. Still not on TikTok at all: 014 3AM Delivery Pts 1-3 and 019 Line Two Pts 1-3.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): nothing newly finished on TikTok. Look check: nightly only.
 
 ## 2026-12-15, midnight review (12:05am ET)
 TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-14 midday (older videos within ±5 views):
