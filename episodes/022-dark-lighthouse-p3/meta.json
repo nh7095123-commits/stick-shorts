@@ -40,5 +40,15 @@
   "narrator": "Logan fXpOD56ByhVaodJgM2Ls",
   "Dad": "Noah - Old, Experienced & Wise OlQWvlX92ByiBPMvucf0"
  },
- "qa": "Checked 11 frames (0, 1.2 s, each scene's middle, last second): fixed translucent glows, fog and blue flashes erasing the ship, lantern, patrol boat and deck (drawing order), an oversized ship crossing the lens, the officer and captain cut off at the panel edge, a sign overlapping the hook card, a ship drawn in front of the gallery railing, signs that repeated the caption, and a sign left under the end card."
+ "qa": "Checked 11 frames (0, 1.2 s, each scene's middle, last second): fixed translucent glows, fog and blue flashes erasing the ship, lantern, patrol boat and deck (drawing order), an oversized ship crossing the lens, the officer and captain cut off at the panel edge, a sign overlapping the hook card, a ship drawn in front of the gallery railing, signs that repeated the caption, and a sign left under the end card.",
+ "metricool": {
+  "id": 471481116,
+  "uuid": "3529343300500279126",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=3529343300500279126",
+  "post_time": "2026-12-19T14:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
+ }
 }
