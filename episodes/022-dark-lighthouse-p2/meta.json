@@ -1,7 +1,20 @@
 {
  "title": "My dead dad was in my lighthouse. He wants the ship to sink (Part 2) #shorts",
  "description": "I broke into my own lighthouse at 3 AM and found my father, twenty years 'drowned', alive at the dark lamp, letting a ship sail for the rocks. 😨\n👉 FOLLOW for Part 3: the ending\n\nWould you take the key? Tell me in the comments 👇\nNew story every day on Plot Twist Comics.\n\n#storytime #animatedstory #creepystory",
- "tags": ["storytime", "creepy", "lighthouse", "night shift", "dead father", "ship", "revenge", "mystery", "thriller", "scary story", "animation", "shorts"],
+ "tags": [
+  "storytime",
+  "creepy",
+  "lighthouse",
+  "night shift",
+  "dead father",
+  "ship",
+  "revenge",
+  "mystery",
+  "thriller",
+  "scary story",
+  "animation",
+  "shorts"
+ ],
  "category_id": "23",
  "premise": "Hale breaks into his own lamp room and finds his father, lost at sea twenty years ago, alive and grey-bearded, keeping the light off so the ship of the man who threw him overboard hits the rocks; then he hands Hale the lamp key: \"Your choice.\"",
  "story": "022-dark-lighthouse",
@@ -10,8 +23,18 @@
  "style": "comic",
  "video_id": null,
  "hashtags": {
-  "youtube": ["#storytime", "#animatedstory", "#creepystory"],
-  "tiktok": ["#storytime", "#animatedstory", "#creepystory", "#mystery", "#lighthouse"]
+  "youtube": [
+   "#storytime",
+   "#animatedstory",
+   "#creepystory"
+  ],
+  "tiktok": [
+   "#storytime",
+   "#animatedstory",
+   "#creepystory",
+   "#mystery",
+   "#lighthouse"
+  ]
  },
  "first_frame": "Hook card 'MY DEAD DAD WANTS THAT SHIP TO SINK' over the dark lamp room: grey-bearded Dad at the lamp switch, a ship's lights in the fog through the glass; the switch clicks off at ~3.5 s",
  "hook_note": "Story file's Part 2 hook 'MY DEAD DAD OPENED THE DOOR' didn't match the narration (Hale breaks the glass; the door stays shut), so the hook states this part's threat instead.",
@@ -20,5 +43,15 @@
   "Hale's own line": "Logan fXpOD56ByhVaodJgM2Ls",
   "Dad": "Noah - Old, Experienced & Wise OlQWvlX92ByiBPMvucf0"
  },
- "qa": "Checked 12 frames (0, 1.2 s, each scene's middle, last second): fixed arms vanishing on the dark backgrounds (sleeves), a floating lamp switch, a hard-edged water box in the swim flashback, a ladder running off the panel, '2006' tags above the safe line, a blink on frame one, and a sign that repeated the caption."
+ "qa": "Checked 12 frames (0, 1.2 s, each scene's middle, last second): fixed arms vanishing on the dark backgrounds (sleeves), a floating lamp switch, a hard-edged water box in the swim flashback, a ladder running off the panel, '2006' tags above the safe line, a blink on frame one, and a sign that repeated the caption.",
+ "metricool": {
+  "id": 471097344,
+  "uuid": "-6434975906492365850",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=-6434975906492365850",
+  "post_time": "2026-12-19T09:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
+ }
 }
