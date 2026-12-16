@@ -86,6 +86,12 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   (opens "So at 3 AM, the hotel switchboard rang from Room 9," = 11 words to ~3.9 s, over the sound-off shot of lamp 9 and the coin). First post-rule part on TikTok will be 019 Pt 1 (7pm 12-14).
 - Part 3 watch share (12-15 midday): 017 Pt 3 ("I found out who's been calling ... since 1962"; HOOK "MY NAME WAS ON THE LIST") reached 50% of 42 s, vs 25% for 013 Pt 3 and 17% for 010 Pt 3.
   One story; if 018 Pt 3 (opens on the brass plaque) also passes 35%, a Part 3 that promises the answer in its first line becomes a lesson.
+  12-16 midnight: 018 Pt 3 reached only 13% of 45 s, but it opens on a question ("Nobody can climb that fire tower... so who was blinking"), not a promise of the answer,
+  so it doesn't test the idea. Still one supporting story (017); next test is a Part 3 whose first line says "I found out ...".
+- Danger on the hook card, late in the voice (12-16): 021 The Policy Pt 1 held 31% at second 5 and got 6.2 likes /100 with the spoken strange thing at ~10 s,
+  better than the other late-strange Part 1s (018 14%, 010 24%, 017 32% but 0-ish likes early). Its hook card says the danger in frame one. One video; if Policy-style
+  cards (the threat in plain words) keep late-voice Part 1s above 30%, Lesson 8 can allow "hook card says it" as an alternative.
+- 60 s parts (12-16): 021 Pt 1 is our first 60 s part (over TikTok's 1-minute Creator Rewards line). 18% full watch, flat curve after 10 s. Compare Pts 2-3 and Mall Pages before reading anything into length.
 - Weak Part 1, normal Part 2 (12-15 midday): 018 Pt 2 holds 37% at second 5 although Pt 1 held 13%. Part 2s get a fresh cold audience (Lesson 5), so a bad Part 1 doesn't sink the story's later parts.
 - YouTube vs TikTok (12-15): 013 Kid in the Window Pt 1 has 620 YouTube views vs 193 on TikTok, and 010 Pt 1 566 organic on YouTube. YouTube's best so far are the "every night" home/office
   mysteries with the strange thing in the title. Two videos; if the Room Nine and Star Part 1s also beat their TikTok twins on YouTube by 2x+, YouTube titles deserve their own lesson.
@@ -108,6 +114,45 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-16, midnight review (12:05am ET)
+TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-15 midday (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 021 The Policy Pt 1 (comic, fast pace; TikTok 12-15 7pm, 5 h old; made 12-14 after Lesson 7, before Lesson 8) | 60 s | 178 | 14.3 s (24%) | 18% | 6.2 | 0 | 0 | 73% / 56% / 31% |
+| 018 Star Blinks Pt 3 (comic; TikTok 12-15 2pm, 10 h old) | 45 s | 95 | 6.0 s (13%) | 4% | 1.1 | 0 | 0 | 80% / 58% / 23% |
+| 018 Star Blinks Pt 2 (comic; 15 h old) | 32 s | 158 (+63) | 9.6 s (30%) | 12% | 3.8 | 0 | 0 | 79% / 60% / 32% |
+| 018 Star Blinks Pt 1 | 37 s | 121 (+10) | 4.6 s (12%) | 5% | 1.7 | 0 | 0 | - |
+TikTok total 11,405 views (+356 since midday), 815 likes (+18), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,580 views in 28 days (+357 since midday). Analytics now has rows through ~12-14 uploads:
+| YouTube video | Views | Avg viewed | Likes | Subs |
+|---|---|---|---|---|
+| 013 Kid in the Window Pt 1 (ginE4iFyf4Y) | 838 (+218) | 58% | 3 | 0 |
+| 010 Extra Floor Pt 1 | 588 (+22) | 54% | 3 | 1 |
+| 004 Window Camera Pt 2 | 223 | 62% | 0 | 0 |
+| 009 Alder Lane Pt 2 (nTBY80sfTgY) | 202 | 69% | 3 | 0 |
+| 009 Alder Lane Pt 1 (LcAzRd-J7R0) | 190 | 48% | 1 | 0 |
+| 009 Alder Lane Pt 3 (Efj7hfmywA0) | 142 (+12) | 44% | 3 | 1 |
+| 010 Extra Floor Pt 3 | 95 (+31) | 39% | 0 | 0 |
+| 005 Night Shift Pt 1 (yu2czRmMBjo) | 91 | 53% | 1 | 1 |
+| 014 3AM Delivery Pt 1 (rj5_55Ekfl0), new | 31 | 43% | 0 | 1 |
+| 013 Kid in the Window Pt 2 (WZM23Wf6cU4), new | 24 | 77% | 0 | 0 |
+| others | 1-55 | | 0-1 | 0 |
+(bgq1oTqPHs4, 1 view, isn't in any meta.json.)
+Median organic TikTok views (26 parts) = 180, so a hit is 540+. No new organic hit. Story 018 finished TikTok at 374 views over 3 parts (017: 536, 013: 559), so no full cut.
+Best: on YouTube, 013 Kid in the Window Pt 1 keeps growing (838 views, 58% viewed; 4.3x its TikTok twin). On TikTok, 021 The Policy Pt 1: 178 views and 11 likes in 5 h
+(Star Pt 1 had 100 and 0 likes at the same age), 18% watched all 60 s, and the curve is almost flat after second 10 (26% -> 20% at 21 s -> 9% at 46 s).
+Its hook card states the danger in frame one ("I HEARD MY HUSBAND PLAN MY DEATH") although the voice doesn't reach it until ~10 s ("It has to look like an accident.").
+Worst: 018 Star Pt 3: 13% of 45 s watched, 23% left at second 5 (017 Pt 3: 50% / 40%). Its first line is a question ("So someone in a fire tower nobody can climb was blinking my name at me"), not a promise of the answer.
+Rules changed: none to the Lessons (keeping today's budget; the evidence below is 1-2 videos each). One look-check guard in RUNBOOK 4b (below).
+Lesson 7 log: 021 Pt 1 is the first post-rule part on TikTok (first caption change ~2.2 s): 31% at 5 s, under the 37% target, but it is also a Lesson 8 control (strange thing spoken at ~10 s).
+Lesson 8 log: 018 Pt 2 slid from 37% to 32% at second 5 as it grew; 018 Pt 3 23%. Lesson 8 holds. Exception to watch: 021 Pt 1 (31%, best like rate of the night) puts the strange thing on the hook card instead of in the voice.
+Look check (TikTok: 018 Pts 2-3, 021 Pt 1; YouTube: 017 Pt 1, plus sheets of 013 Pt 3, 018 Pt 1, 017 Pt 2; 6 frames each, 1 extra full frame): one slip.
+021 Pt 1 at ~31-35 s (police scene): the detective's desk is a flat brown bar drawn across his face (make.py scene 6 draws it at y 1480-1560, the head's height, and again after the guy).
+Fails 4b checks 1 and 8. Pts 2-3 don't reuse that desk. Not fixable in the published video; RUNBOOK 4b item 1 now says desks and counters sit at waist height and go behind faces.
+Schedule (SCHEDULE-2026-12-15.txt): today TikTok gets The Policy Pt 2 at 9am, Pt 3 at 2pm, Mall Pages Pt 1 at 7pm; YouTube gets Room Nine Pt 3 at 11:30am, Radio Show Pt 2 at 4:30pm.
+Still not on TikTok at all: 014 3AM Delivery Pts 1-3 and 019 Line Two Pts 1-3.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
 
 ## 2026-12-15, midday review (12:05pm ET)
 TikTok and YouTube, live reads (no cache age). Rows that moved or are new since midnight (older videos within ±5 views):

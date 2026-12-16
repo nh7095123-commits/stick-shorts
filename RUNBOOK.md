@@ -135,6 +135,8 @@ The owner wants every video to look appealing and never cheap, glitchy or odd. A
   on screen (019 Pt 1 went out with the hook card covering the caption's last line). Look at each one at full size with the Read tool, not only the contact sheet.
 - Go through this list on every frame, and fix anything that fails before scheduling:
   1. Faces: every character's face is fully visible. Beams, glows, cones, captions, starbursts and props never cross a face; they go behind characters.
+     Desks, counters and tables sit at waist height (top edge ~200 px above the feet at s=1.1, never at head height), and anything drawn after a character
+     must stay below its chin (021 Pt 1 went out with the detective's desk drawn as a brown bar across his face).
   2. Fit: anything placed in a window, door, screen or frame sits inside it (footage on a screen is cut to the screen's edges), follows its angle, and doesn't hang off an edge. Curtains, glass and
      silhouettes match the opening in both states (lights off and on).
   3. Shapes: people, even in silhouette or far away, are drawn as our characters (`girl()`, `guy()`), not blobs, boxes or bells.
