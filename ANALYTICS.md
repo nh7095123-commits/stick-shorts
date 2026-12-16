@@ -92,6 +92,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   better than the other late-strange Part 1s (018 14%, 010 24%, 017 32% but 0-ish likes early). Its hook card says the danger in frame one. One video; if Policy-style
   cards (the threat in plain words) keep late-voice Part 1s above 30%, Lesson 8 can allow "hook card says it" as an alternative.
 - 60 s parts (12-16): 021 Pt 1 is our first 60 s part (over TikTok's 1-minute Creator Rewards line). 18% full watch, flat curve after 10 s. Compare Pts 2-3 and Mall Pages before reading anything into length.
+  12-16 midday: 021 Pt 2 (61 s) 21% full watch, 30% of length watched, curve flat at 21-23% from 16 s to 30 s. Two parts of one story; Pt 3 and Mall Pages decide.
 - Weak Part 1, normal Part 2 (12-15 midday): 018 Pt 2 holds 37% at second 5 although Pt 1 held 13%. Part 2s get a fresh cold audience (Lesson 5), so a bad Part 1 doesn't sink the story's later parts.
 - YouTube vs TikTok (12-15): 013 Kid in the Window Pt 1 has 620 YouTube views vs 193 on TikTok, and 010 Pt 1 566 organic on YouTube. YouTube's best so far are the "every night" home/office
   mysteries with the strange thing in the title. Two videos; if the Room Nine and Star Part 1s also beat their TikTok twins on YouTube by 2x+, YouTube titles deserve their own lesson.
@@ -114,6 +115,26 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-16, midday review (12:05pm ET)
+TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since midnight (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 021 The Policy Pt 2 (comic; TikTok 12-16 9am, 3 h old; made 12-14 after Lesson 7) | 61 s | 169 | 18.6 s (30%) | 21% | 6.5 | 0 | 0 | 79% / 64% / 39% |
+| 021 The Policy Pt 1 (17 h old) | 60 s | 180 (+2) | 14.7 s (24%) | 18% | 6.1 | 0 | 0 | 73% / 57% / 32% |
+| 018 Star Blinks Pt 3 (22 h old) | 45 s | 101 (+6) | 6.2 s (14%) | 5% | 1.0 | 0 | 0 | 80% / 57% / 24% |
+TikTok total 11,597 views (+192 since midnight), 826 likes (+11), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,580 views in 28 days (+0 since midnight); per-video numbers unchanged from the midnight table (Analytics lag, ~2 days; nothing after 12-14 uploads yet).
+Median organic TikTok views (27 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 021 The Policy Pt 2: 169 views and 11 likes in 3 h, 39% still there at second 5 and 12% at the very end of 61 s (curve flat at 21-23% from second 16 to 30).
+Its first spoken line names the setup ("So when she called me on the morning he'd planned my accident, I didn't believe her.") and the hook card says the twist
+("HIS FIRST WIFE WAS SUPPOSED TO BE DEAD"): Lessons 5 and 8 in one opening.
+Worst: 021 Pt 1 stalled (+2 views overnight) after a good first 5 h; 018 Pt 3 still the weakest Part 3 (14% watched).
+Rules changed: none (midnight already used today's change: the RUNBOOK 4b desk guard). Numbers and Watching only.
+Lesson 7 log: 021 Pt 2 is the second post-rule part on TikTok and the first to reach the 37% target (39% at 5 s). 021 Pt 1 settled at 32%.
+Schedule: TikTok got The Policy Pt 2 at 9am; Pt 3 at 2pm and Mall Pages Pt 1 at 7pm still to come. Still not on TikTok at all: 014 3AM Delivery Pts 1-3 and 019 Line Two Pts 1-3.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): nothing newly finished on TikTok. Look check: nightly only.
 
 ## 2026-12-16, midnight review (12:05am ET)
 TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-15 midday (older videos within ±5 views):
