@@ -40,5 +40,15 @@
  "first_frame": "Hook card 'SOMEONE PRESSED STOP. MY BUS IS EMPTY.' over the empty night bus aisle with the red STOP REQUESTED sign glowing; below, Mia in her driver's cap at the wheel and the dash camera screen showing a woman sitting in the back row",
  "voices": {
   "narrator": "Veda Sky ufIE5LzEQaxC6o6nZyLw"
+ },
+ "metricool": {
+  "id": 471904957,
+  "uuid": "2164623537435003906",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=2164623537435003906",
+  "post_time": "2026-12-19T19:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
  }
 }
