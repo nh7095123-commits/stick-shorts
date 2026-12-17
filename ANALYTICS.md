@@ -120,6 +120,28 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+- Filler line in Part 2s (12-17 midday): 016 Mall Pages Pt 2 (made 12-13, before Lesson 8) held 47% at 4 s, then fell to 27% by 7 s, over "Inside, every shelf was empty.",
+  a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
+  right after its recap, extend Lesson 8 to every part.
+
+## 2026-12-17, midday review (12:05pm ET)
+TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since midnight (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 016 Mall Pages Pt 2 (comic; TikTok 12-17 9am, 3 h old; made 12-13, before Lessons 7-8) | 47 s | 103 | 8.4 s (18%) | 4% | 2.9 | 0 | 0 | 89% / 74% / 38% |
+| 016 Mall Pages Pt 1 (17 h old) | 30 s | 148 (+36) | 6.6 s (22%) | 7% | 2.7 | 0 | 0 | 79% / 59% / 28% |
+| 021 The Policy Pt 3 (22 h old) | 62 s | 192 (+4) | 20.4 s (33%) | 22% | 6.3 | 0 | 0 | 82% / 68% / 40% |
+TikTok total 12,073 views (+151 since midnight), 845 likes (+4), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,891 views in 28 days (+0 since midnight); every row unchanged (Analytics lag).
+Median organic TikTok views (30 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 021 The Policy Pt 3 is still the best part this week (33% of 62 s watched, 22% to the end, 40% at second 5). Best new part: 016 Pt 2, 38% at second 5 with 89% / 74% at 1 / 2 s,
+the strongest first two seconds of any part this week. Its recap line names the setup (Lesson 5).
+Worst: 016 Pt 2 after second 4: 47% -> 27% by second 7, 4% full watch. The filler line "Inside, every shelf was empty." sits there before the cap (Watching).
+016 Pt 1 settled at 28% at second 5 (24% at 5 h), still under the 37% target; it was made before Lessons 7-8.
+Rules changed: none (midnight already used today's change: Lesson 7 confirmed). Numbers and Watching only.
+Schedule: 016 Pt 3 due on TikTok 2pm today. Still not on TikTok at all: 014 3AM Delivery Pts 1-3 and 019 Line Two Pts 1-3.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): nothing newly finished on TikTok. Look check: nightly only.
 
 ## 2026-12-17, midnight review (12:05am ET)
 TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-16 midday (older videos within ±5 views):
