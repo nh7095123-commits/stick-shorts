@@ -15,7 +15,7 @@ Cast (keep for all 3 parts):
 - Mia (narrator; Veda `ufIE5LzEQaxC6o6nZyLw`): `c.cast(d, 'mia', ...)`, her usual blue top and navy skirt, plus a navy driver's cap with a gold badge (`drv_cap()` in make.py) at work.
 - The woman on the screen (the missing 2019 driver): one-off `c.girl()` with a short dark bob drawn as 'bun' hair in dark brown, no clip, no pearls, a grey driver's jacket (shirt (120, 126, 140)), navy trousers, a driver's cap like Mia's. Only ever seen on the camera screen (never in the mirror) until the badge photo in Part 3.
 - The man at Mill Road: one-off `c.guy()`, buzz cut, dark beard drawn as mustache, black hoodie, at night in the rain; Part 2 he pulls an orange high-vis vest on top.
-- Part 2 quote voice (dispatch / the man on the radio, phone filter): pick a male ElevenLabs voice with voices.search and keep it for Parts 2 and 3.
+- Part 2 quote voice (dispatch / the man on the radio, phone filter): "Chris - Calm & Cold caller" `OruUAYG4Y6eD3LeDcwUt` (picked in Part 2); keep it for Part 3.
 Settings: inside the bus at night looking down the aisle from the front (`assets/bg/bus_aisle_night.png`); the driver's cab, windshield onto a dark road (`bus_cab_night.png`); the Mill Road bus shelter in the rain at night (`bus_shelter_night.png`). Part 3: the river bridge at night (new bg or `bus_cab_night` through the windshield).
 Looks fixed: the bus is cream and teal inside with orange seats; the red STOP REQUESTED sign above the windshield glows when pressed; the camera screen is a small black monitor on the right of the dash with a grey timestamp; the back row is a bench of 5 orange seats; the note is a white sheet with black hand-written letters; the shelter sign says MILL ROAD on a green plate.
 
