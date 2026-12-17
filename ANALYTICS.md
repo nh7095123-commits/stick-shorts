@@ -57,6 +57,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    One exception: 013 Pt 1 (first change 5.5 s) held 39%, but the boy waves in the window the whole time, so the picture keeps moving.
    Caveat: the fast ones are mostly older stories (004-009), so the audience changed too. RUNBOOK step 2 now caps the first segment at 8 words, second segment by 3 s.
    Test: parts made from 12-14 on should hold 37%+ at second 5. 014 Pt 1 (made before the rule, first change 6.3 s) is the next control once it is on TikTok.
+   Confirmed 12-17: the first three post-rule parts on TikTok (021 Pts 1-3) held 32% / 40% / 41%; pre-rule parts posted the same days held 14-32% (018 Pts 1-3, 016 Pt 1 24%).
 
 8. **Say the strange thing by ~4 s; no filler line before it** (2026-12-15 midnight). Part 1s whose voice names the impossible thing by ~4.5 s held 39-45% at second 5:
    004 (camera "points straight at my bedroom window", 4.5 s), 009 (GPS stop, ~4 s), 013 (boy waves from the empty house, 2.5 s).
@@ -88,11 +89,15 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   One story; if 018 Pt 3 (opens on the brass plaque) also passes 35%, a Part 3 that promises the answer in its first line becomes a lesson.
   12-16 midnight: 018 Pt 3 reached only 13% of 45 s, but it opens on a question ("Nobody can climb that fire tower... so who was blinking"), not a promise of the answer,
   so it doesn't test the idea. Still one supporting story (017); next test is a Part 3 whose first line says "I found out ...".
+  12-17 midnight: 021 Pt 3 ("The police got him. Then they showed me the footage.", a promised reveal) reached 34% of 62 s and 41% at second 5. Close to the 35% line; two stories lean yes.
 - Danger on the hook card, late in the voice (12-16): 021 The Policy Pt 1 held 31% at second 5 and got 6.2 likes /100 with the spoken strange thing at ~10 s,
   better than the other late-strange Part 1s (018 14%, 010 24%, 017 32% but 0-ish likes early). Its hook card says the danger in frame one. One video; if Policy-style
   cards (the threat in plain words) keep late-voice Part 1s above 30%, Lesson 8 can allow "hook card says it" as an alternative.
+  12-17 midnight: against it so far. 016 Mall Pages Pt 1's card says the strange thing ("THE DEAD MALL CALLED MY NAME") but the voice reaches it at ~10.7 s: 24% at second 5 (5 h old).
 - 60 s parts (12-16): 021 Pt 1 is our first 60 s part (over TikTok's 1-minute Creator Rewards line). 18% full watch, flat curve after 10 s. Compare Pts 2-3 and Mall Pages before reading anything into length.
   12-16 midday: 021 Pt 2 (61 s) 21% full watch, 30% of length watched, curve flat at 21-23% from 16 s to 30 s. Two parts of one story; Pt 3 and Mall Pages decide.
+  12-17 midnight: 021 Pt 3 (62 s) 22% full watch, 34% watched (20.8 s, our longest average watch). All three Policy parts 19-22% full watch vs 5-15% for most 30-45 s parts,
+  but views are no higher (174-188) and it's one story. Mall Pages Pt 1 (30 s) 6%, but it's a weak opening, not a length test. Need a second 60 s story before a rule.
 - Weak Part 1, normal Part 2 (12-15 midday): 018 Pt 2 holds 37% at second 5 although Pt 1 held 13%. Part 2s get a fresh cold audience (Lesson 5), so a bad Part 1 doesn't sink the story's later parts.
 - YouTube vs TikTok (12-15): 013 Kid in the Window Pt 1 has 620 YouTube views vs 193 on TikTok, and 010 Pt 1 566 organic on YouTube. YouTube's best so far are the "every night" home/office
   mysteries with the strange thing in the title. Two videos; if the Room Nine and Star Part 1s also beat their TikTok twins on YouTube by 2x+, YouTube titles deserve their own lesson.
@@ -115,6 +120,38 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   shows 0 views 3 hours after posting while its retention curve already has ~4 viewers. Windsor now says force-refresh isn't on the plan
   (the midnight run got one), so this read may be a stale cache rather than TikTok stopping distribution. Recheck at midnight before reading anything into it.
   12-11 midday: read came back with no cache age and counts moved (005 Pt 2 193 -> 217, 009 Pt 1 201 -> 208), so it's live; older videos really are flat after day 1-2.
+
+## 2026-12-17, midnight review (12:05am ET)
+TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since 12-16 midday (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 016 Mall Pages Pt 1 (comic; TikTok 12-16 7pm, 5 h old; made before Lessons 7-8) | 30 s | 112 | 5.7 s (19%) | 6% | 2.7 | 0 | 0 | 78% / 56% / 24% |
+| 021 The Policy Pt 3 (comic; TikTok 12-16 2pm, 10 h old) | 62 s | 188 | 20.8 s (34%) | 22% | 6.4 | 0 | 0 | 81% / 68% / 41% |
+| 021 The Policy Pt 2 (15 h old) | 61 s | 174 (+5) | 18.7 s (30%) | 22% | 6.3 | 0 | 0 | 79% / 64% / 40% |
+| 021 The Policy Pt 1 | 60 s | 185 (+5) | 15.2 s (25%) | 19% | 5.9 | 0 | 0 | - |
+TikTok total 11,922 views (+325 since midday), 841 likes (+15), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,891 views in 28 days (+311 since midday). Rows that moved:
+| YouTube video | Views | Avg viewed | Likes | Subs |
+|---|---|---|---|---|
+| 013 Kid in the Window Pt 1 (ginE4iFyf4Y) | 918 (+80) | 57% | 4 | 0 |
+| _Ji2KGNNJAU (not in any meta.json), new | 123 | 62% | 0 | 0 |
+| NYk4i_-fN3A (not in any meta.json), new | 66 | 34% | 2 | 0 |
+| 014 3AM Delivery Pt 1 (rj5_55Ekfl0) | 54 (+23) | 49% | 0 | 1 |
+| 013 Kid in the Window Pt 2 (WZM23Wf6cU4) | 41 (+17) | 67% | 0 | 0 |
+| 010 Extra Floor Pt 2 (7_VgXZZsQqk) | 33 | 38% | 0 | 0 |
+Other YouTube rows unchanged. The two new unmatched ids are probably the 12-14/12-15 uploads (Room Nine, Star, Line Two) whose meta.json still has `video_id: null`.
+Median organic TikTok views (29 parts) = 180, so a hit is 540+. No new organic hit.
+Story 021 finished TikTok at 547 views over 3 parts; 013 (finished 12-13) has 562, so 021 isn't the top finished story of the last 7 days: no full cut (3b).
+Best: 021 The Policy Pt 3: 188 views in 10 h, 34% of 62 s watched, 22% watched to the end, 41% still there at second 5. Opening line "The police got him. Then they showed me the footage."
+names the setup and promises a reveal. All three Policy parts (60-62 s) have 19-22% full watch, the best of any parts made so far (30-45 s parts mostly 5-15%).
+Worst: 016 Mall Pages Pt 1: 24% at second 5, 19% watched. Made before Lessons 7-8: first caption is 11 words to 3.6 s, and the voice reaches the strange thing ("crackled on") at ~10.7 s,
+although the hook card says it in frame one ("THE DEAD MALL CALLED MY NAME").
+Rules changed: Lesson 7 marked confirmed (no RUNBOOK change; the rule is already in step 2). Nothing else.
+Lesson 7 log: post-rule parts on TikTok held 32% / 40% / 41% at second 5 (021 Pts 1-3); pre-rule parts out the same days held 14-32% (018 Pts 1-3) and 24% (016 Pt 1).
+Lesson 8 log: 016 Pt 1 (strange at ~10.7 s) 24%, another late-voice Part 1 under 37%. It also counts against the "hook card says the danger" exception (Watching).
+Look check (out 12-16. TikTok: 021 Pts 2-3, 016 Pt 1. YouTube: 017 Pt 3, 019 Pt 2. 6 frames each, 1 full-size): no failures. 019 Pt 2's two KNOCK starbursts overlap each other for a moment (~4 s); minor, no change.
+Schedule: still not on TikTok at all: 014 3AM Delivery Pts 1-3 and 019 Line Two Pts 1-3.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
 
 ## 2026-12-16, midday review (12:05pm ET)
 TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since midnight (older videos within ±5 views):
