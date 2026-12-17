@@ -41,5 +41,15 @@
  "voices": {
   "narrator": "Veda Sky ufIE5LzEQaxC6o6nZyLw",
   "radio (the man at Mill Road)": "Chris - Calm & Cold caller OruUAYG4Y6eD3LeDcwUt (phone filter)"
+ },
+ "metricool": {
+  "id": 472778531,
+  "uuid": "8614162512752362221",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8667852&openWithPostUuid=8614162512752362221",
+  "post_time": "2026-12-20T09:00:00-05:00",
+  "networks": [
+   "youtube"
+  ],
+  "cover_ms": 800
  }
 }
