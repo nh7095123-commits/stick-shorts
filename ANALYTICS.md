@@ -59,6 +59,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Test: parts made from 12-14 on should hold 37%+ at second 5. 014 Pt 1 (made before the rule, first change 6.3 s) is the next control once it is on TikTok.
    Confirmed 12-17: the first three post-rule parts on TikTok (021 Pts 1-3) held 32% / 40% / 41%; pre-rule parts posted the same days held 14-32% (018 Pts 1-3, 016 Pt 1 24%).
    12-18 midnight: the 014 Pt 1 control (first change 6.3 s) came in at 24% at second 5 (5 h old), in line with the other pre-rule parts.
+   12-18 midday: 014 Pt 2 (pre-rule, 15-word first line to ~6 s) 33% at second 5, falling 46% -> 24% from second 4 to 6 as that line ends; 014 Pt 1 settled at 27%.
 
 8. **Say the strange thing by ~4 s; no filler line before it** (2026-12-15 midnight). Part 1s whose voice names the impossible thing by ~4.5 s held 39-45% at second 5:
    004 (camera "points straight at my bedroom window", 4.5 s), 009 (GPS stop, ~4 s), 013 (boy waves from the empty house, 2.5 s).
@@ -125,6 +126,26 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
+
+## 2026-12-18, midday review (12:05pm ET)
+TikTok and YouTube, live reads (no cache age; YouTube quota is back). TikTok rows that moved or are new since midnight (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 4 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 014 3AM Delivery Pt 2 (comic; TikTok 12-18 9am, 3 h old; made 12-12, before Lessons 7-8) | 29 s | 118 | 7.5 s (26%) | 8% | 0.8 | 0 | 0 | 76% / 59% / 46% / 33% |
+| 014 3AM Delivery Pt 1 (17 h old) | 48 s | 139 (+36) | 8.5 s (18%) | 8% | 5.8 | 0 | 1 | 74% / 53% / 33% / 27% |
+| 016 Mall Pages Pt 3 (22 h old) | 44 s | 261 (+30) | 9.5 s (21%) | 12% | 3.1 | 0 | 0 | 73% / 57% / 37% / 33% |
+TikTok total 12,678 views (+199 since midnight), 868 likes (+8), 4 comments (+0), 100 new followers (+0).
+YouTube: 2,969 views in 28 days (+78 since 12-17 midday; midnight's pull failed). Rows that moved: NYk4i_-fN3A 76 (+10), two new unmatched ids RHiXYXZuX6c 40 (103% viewed)
+and 8uTc2o0xmu8 26 (39%); 014 Pt 1 (rj5_55Ekfl0) 55 (+1). 013 Kid in the Window Pt 1 is still YouTube's best (918, flat). Unmatched ids are uploads whose meta.json still has `video_id: null`.
+Median organic TikTok views (33 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 016 Mall Pages Pt 3, now 261 views, the most of any part posted since 12-14 (promise-with-a-laugh caption, recap names the setup). 014 Pt 1 picked up 36 views and its first follow overnight.
+Worst: 014 Pt 2 likes (1 like in 118 views). Its hold is fine to second 4 (46%, better than other pre-rule parts) then falls to 24% by second 6, while the first caption, a 15-word recap
+("So someone has been leaving old brass keys at my door every night at 3:07 AM.", to ~6 s), is still up. That is the Lesson 7 pattern again (one long first line), not a new one.
+Rules changed: none. Nothing new reaches 3 videos; the drops in 014 Pts 1-2 are already covered by Lessons 7-8 (both parts made before those rules).
+Lesson 7 log: 014 Pt 2 (first change ~6 s) 33% at second 5, another pre-rule part under 37%.
+Schedule: 014 Pt 3 is the next TikTok post (Lesson 2: space the parts out). 019 Line Two Pts 1-3 still aren't on TikTok.
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): nothing newly finished on TikTok. Look check: nightly only.
 
 ## 2026-12-18, midnight review (12:05am ET)
 TikTok live read (no cache age). YouTube pull FAILED: Windsor's daily YouTube API quota is used up (resets midnight Pacific, 3am ET), so no YouTube numbers this run.
