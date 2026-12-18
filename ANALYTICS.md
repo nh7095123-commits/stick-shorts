@@ -58,6 +58,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    Caveat: the fast ones are mostly older stories (004-009), so the audience changed too. RUNBOOK step 2 now caps the first segment at 8 words, second segment by 3 s.
    Test: parts made from 12-14 on should hold 37%+ at second 5. 014 Pt 1 (made before the rule, first change 6.3 s) is the next control once it is on TikTok.
    Confirmed 12-17: the first three post-rule parts on TikTok (021 Pts 1-3) held 32% / 40% / 41%; pre-rule parts posted the same days held 14-32% (018 Pts 1-3, 016 Pt 1 24%).
+   12-18 midnight: the 014 Pt 1 control (first change 6.3 s) came in at 24% at second 5 (5 h old), in line with the other pre-rule parts.
 
 8. **Say the strange thing by ~4 s; no filler line before it** (2026-12-15 midnight). Part 1s whose voice names the impossible thing by ~4.5 s held 39-45% at second 5:
    004 (camera "points straight at my bedroom window", 4.5 s), 009 (GPS stop, ~4 s), 013 (boy waves from the empty house, 2.5 s).
@@ -123,6 +124,29 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - Filler line in Part 2s (12-17 midday): 016 Mall Pages Pt 2 (made 12-13, before Lesson 8) held 47% at 4 s, then fell to 27% by 7 s, over "Inside, every shelf was empty.",
   a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
   right after its recap, extend Lesson 8 to every part.
+  12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
+
+## 2026-12-18, midnight review (12:05am ET)
+TikTok live read (no cache age). YouTube pull FAILED: Windsor's daily YouTube API quota is used up (resets midnight Pacific, 3am ET), so no YouTube numbers this run.
+TikTok rows that moved or are new since 12-17 midday (older videos within ±5 views):
+| Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 5 s |
+|---|---|---|---|---|---|---|---|---|
+| 014 3AM Delivery Pt 1 (comic; TikTok 12-17 7pm, 5 h old; made 12-12, before Lessons 7-8) | 48 s | 103 | 7.4 s (15%) | 7% | 1.9 | 0 | 0 | 71% / 49% / 24% |
+| 016 Mall Pages Pt 3 (TikTok 12-17 2pm, 10 h old; made before Lessons 7-8) | 44 s | 231 | 9.1 s (21%) | 11% | 3.5 | 0 | 0 | 73% / 57% / 31% |
+| 016 Mall Pages Pt 2 (15 h old) | 47 s | 139 (+36) | 8.3 s (18%) | 5% | 5.0 | 0 | 0 | 88% / 71% / 35% |
+| 016 Mall Pages Pt 1 | 30 s | 172 (+24) | 7.7 s (26%) | 9% | 2.9 | 0 | 0 | - |
+TikTok total 12,479 views (+406 since midday), 860 likes (+15), 4 comments (+0), 100 new followers (+0).
+Median organic TikTok views (32 parts) = 180, so a hit is 540+. No new organic hit.
+Best: 016 Mall Pages Pt 3: 231 views in 10 h, the most of any part posted since 12-14, and it lifted Pts 1-2 (+24 / +36). TikTok caption is a promise with a laugh
+("At 3 AM I called my mom ... Her answer changed everything. 😂"); the video opens on a recap that names the setup (Lesson 5). Watch share is middling (21% of 44 s).
+Worst: 014 3AM Delivery Pt 1: 24% at second 5, 15% watched, 1.9 likes /100. Made 12-12, before Lessons 7-8: first caption is 10 words to 4.8 s, and the voice says the
+strange thing ("nobody's there") at 7.6 s after a scene-setting line, then a filler line ("Just a little brown package." at 9.7 s). Exactly what Lessons 7 and 8 warn against.
+Rules changed: none. Lesson 7's control result added (014 Pt 1, 24%). Nothing new reaches 3 videos; the filler-line-in-Part-2 hunch still has one case.
+Lesson 8 log: 014 Pt 1 (strange at 7.6 s) 24%, another late-voice Part 1 under 37%.
+Story 016 finished TikTok at 542 views over 3 parts; 013 (562) and 021 (547) are higher in the last 7 days: no full cut (3b).
+Look check (out 12-17 on TikTok: 016 Pts 2-3, 014 Pt 1; no YouTube posts scheduled 12-17 in meta.json; 6 frames each): no failures. Captions stay inside the panels, no overlaps.
+Schedule: 014 Pts 2-3 and 019 Line Two Pts 1-3 still aren't on TikTok. 014 Pt 1 is now out, so Pt 2 is due next (Lesson 2: space the parts out).
+Other channels: Windsor still lists only Petty Tales (one YouTube, one TikTok account), so the football and Reading Room channels aren't connected; nothing to pull.
 
 ## 2026-12-17, midday review (12:05pm ET)
 TikTok and YouTube, live reads (no cache age). TikTok rows that moved or are new since midnight (older videos within ±5 views):
