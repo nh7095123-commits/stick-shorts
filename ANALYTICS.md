@@ -127,6 +127,19 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-19, midnight review (12:05am ET)
+TikTok pull BROKEN: Windsor's TikTok account (still named "Petty Tales") returned ONE video for the last 28 days, and it isn't ours: a dragon mythology Short
+("One dragon brings rain instead of fire...", #dragons #mythology, 38 s, posted 11:47pm ET 12-18, 25 views, 0 likes). All 33+ Petty Tales parts are missing
+(a 11-21 to 12-19 retry gave the same row; force refresh isn't on the plan). Either the TikTok login connected in Windsor is now a different account,
+or the Petty Tales videos were removed or set private. No TikTok numbers, retention curves or medians this run.
+YouTube: live read, 3,169 views in 28 days (+200 since 12-18 midday). Rows that moved most: RHiXYXZuX6c 96 (+56, 64% viewed), 8uTc2o0xmu8 82 (+56, 55%),
+NYk4i_-fN3A 81 (+5). All three are still unmatched (`video_id: null` in their meta.json). 013 Kid in the Window Pt 1 (ginE4iFyf4Y) is still YouTube's best at 918, flat.
+Best: RHiXYXZuX6c (YouTube), more than doubled in 12 h at 64% viewed. Worst: can't judge TikTok.
+Rules changed: none (no TikTok data to test anything against).
+Look check (out 12-18: 022 Dark Lighthouse Pt 1, 7pm; 6 frames): no failures. Hook card in frame one, captions inside the panels, no overlaps.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers.
+
 ## 2026-12-18, midday review (12:05pm ET)
 TikTok and YouTube, live reads (no cache age; YouTube quota is back). TikTok rows that moved or are new since midnight (older videos within ±5 views):
 | Video | Length | Views | Avg watched | Full watch | Likes /100 views | Saves | Follows | Held at 1 s / 2 s / 4 s / 5 s |
