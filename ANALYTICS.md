@@ -127,6 +127,43 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-19, midday review (12:05pm ET)
+TikTok pull still BROKEN for Petty Tales: the Windsor TikTok account (still named "Petty Tales") now returns TWO videos for the last 28 days, neither ours:
+the dragon mythology Short from last night (122 views, 8 likes, 6.5 s avg of 38 s) and a new cryptid Short ("Every cryptid started somewhere real 👀",
+#cryptids #bigfoot, posted 12:45am ET 12-19, 171 views, 9 likes, 7.9 s avg of 38 s, 1.7% full watch). Both are list-style folklore Shorts, not football or Reading Room.
+All 33+ Petty Tales parts are still missing, so the TikTok login in Windsor now points at a different account (or the old videos are hidden). No TikTok numbers this run.
+YouTube (live read; adding `video_title` let us match every row):
+| Video | YouTube id | Views (28 d) | Change since midnight | Avg viewed | Likes | Subs |
+|---|---|---|---|---|---|---|
+| 013 Kid in the Window Pt 1 | ginE4iFyf4Y | 893 | -25 (old days rolling out of the window) | 57% | 4 | 0 |
+| 010 Extra Floor Pt 1 | teglltA-btE | 591 | | 54% | 3 | 1 |
+| 004 Window Camera Pt 2 | 86ykpR7Avsk | 219 | | 62% | 0 | 0 |
+| 009 Alder Lane Pt 2 | nTBY80sfTgY | 204 | | 69% | 3 | 0 |
+| 009 Alder Lane Pt 1 | LcAzRd-J7R0 | 189 | | 47% | 1 | 0 |
+| 009 Alder Lane Pt 3 | Efj7hfmywA0 | 142 | | 44% | 3 | 1 |
+| 014 3AM Delivery Pt 2 (newly matched) | _Ji2KGNNJAU | 123 | | 62% | 0 | 0 |
+| 013 Kid in the Window Pt 3 (newly matched) | RHiXYXZuX6c | 96 | +0 | 64% | 1 | 0 |
+| 010 Extra Floor Pt 3 | 6gWg4b4mE_U | 95 | | 39% | 0 | 0 |
+| 005 Night Shift Pt 1 | yu2czRmMBjo | 90 | | 53% | 1 | 1 |
+| 018 Star Blinks Pt 1 (newly matched) | 8uTc2o0xmu8 | 82 | +0 | 55% | 0 | 0 |
+| 014 3AM Delivery Pt 3 (newly matched) | NYk4i_-fN3A | 81 | +0 | 34% | 2 | 0 |
+| 014 3AM Delivery Pt 1 | rj5_55Ekfl0 | 54 | | 49% | 0 | 1 |
+| 008 Attic Pt 3 | nu6INolyUgY | 54 | | 34% | 1 | 0 |
+| 018 Star Blinks Pt 2 (newly matched) | q3LC4KgFzmM | 48 | | 33% | 1 | 0 |
+| 013 Kid in the Window Pt 2 | WZM23Wf6cU4 | 41 | | 67% | 0 | 0 |
+| 010 Extra Floor Pt 2 | 7_VgXZZsQqk | 33 | | 38% | 0 | 0 |
+| 004 Window Camera Pt 1 | hmOLU7hutYw | 28 | | 64% | 1 | 0 |
+| 018 Star Blinks Pt 3 (newly matched) | BJQyeN30SCU | 26 | | 43% | 0 | 0 |
+| 019 Line Two Pt 1 (newly matched) | 5WBWCdt0uwM | 10 | | 59% | 0 | 0 |
+| older parts (001-003, 005 Pt 2-3, test upload) | | 1-14 each | | | | |
+YouTube total 3,141 views in 28 days (-28 vs midnight's 3,169: days dropping out of the 28-day window outweigh 12 h of new views; nothing moved by more than a few views).
+Matched 7 ids into their meta.json (013 Pt 3, 014 Pts 2-3, 018 Pts 1-3, 019 Pt 1). 015, 016, 017, 019 Pts 2-3, 020, 022, 023 have no YouTube row yet.
+Best: 013 Kid in the Window Pt 1 is still YouTube's best by far; among newer parts, 014 Pt 2 (123 views, 62% viewed) leads. Worst: 019 Line Two Pt 1 (10 views).
+Quiet 12 h on YouTube: no row gained more than a handful of views since midnight.
+Rules changed: none (no TikTok data; YouTube flat). Watching: YouTube Part 3s sit lower on % viewed (014 Pt 3 34%, 018 Pt 3 43%, 010 Pt 3 39%) than Part 2s (62-69%), but 013 Pt 3 (64%) breaks it; not a pattern yet.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers. Look check: nightly only.
+
 ## 2026-12-19, midnight review (12:05am ET)
 TikTok pull BROKEN: Windsor's TikTok account (still named "Petty Tales") returned ONE video for the last 28 days, and it isn't ours: a dragon mythology Short
 ("One dragon brings rain instead of fire...", #dragons #mythology, 38 s, posted 11:47pm ET 12-18, 25 views, 0 likes). All 33+ Petty Tales parts are missing
