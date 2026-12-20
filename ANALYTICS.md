@@ -127,6 +127,16 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-20, midday review (12:05pm ET)
+TikTok pull still BROKEN for Petty Tales (fourth run in a row): the Windsor TikTok account (named "Petty Tales") returns the same three non-Petty-Tales videos:
+dragon mythology Short 967 views (+19 since midnight, 113 likes, 1 follow), cryptid Short 241 (+1), "grandma said 'just unplug it...'" 222 (+76, 13 likes, 9.2 s avg of 32 s, 13% full watch).
+None of the 33+ Petty Tales parts come back. No TikTok numbers, retention curves or medians.
+YouTube (live read, no cache age): every row identical to midnight; total 3,239 views in 28 days (+0). 022 Pts 1-3 and 023 Pt 1 still have no row.
+Best: 013 Kid in the Window Pt 1 (893) overall; 013 Pt 3 (108, 88% viewed) among newer parts. Worst: 019 Line Two Pt 1 (10).
+Rules changed: none (no TikTok data; YouTube flat). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers. Look check: nightly only.
+
 ## 2026-12-20, midnight review (12:05am ET)
 TikTok pull still BROKEN for Petty Tales (third run in a row): the Windsor TikTok account (still named "Petty Tales") returns THREE videos for the last 28 days, none ours:
 the dragon mythology Short (948 views, +826 since midday, 112 likes, 12 saves, 8.4 s avg of 38 s, 1.7% full watch, 1 follow), the cryptid Short (240, +69, 16 likes)
