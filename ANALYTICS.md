@@ -127,6 +127,24 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-21, midday review (12:05pm ET)
+TikTok pull still BROKEN for Petty Tales (sixth run in a row): the Windsor TikTok account (named "Petty Tales") returns four videos, none ours:
+dragon mythology Short 1,075 views (+103 since midnight, 134 likes), cryptid Short 257 (+16), "grandma said 'just unplug it...'" 284 (+34, 21 likes),
+and a new one, "In this town, nobody whistles after dark" (#inthistown #appalachianfolklore, 106 s, posted 10:48am ET 12-21, 100 views, 4 likes, 24.3 s avg, 12% full watch).
+That last one is not our `dance-001-in-this-town` demo (10 s, no narration). None of the 33+ Petty Tales parts come back. No TikTok numbers, retention curves or medians.
+YouTube (live read, no cache age): total 3,313 views in 28 days (+74 since 12-20 midday's 3,239; the 12-21 midnight read failed on quota). Rows that moved:
+| Video | YouTube id | Views (28 d) | Change since 12-20 midday | Avg viewed | Likes | Subs |
+|---|---|---|---|---|---|---|
+| 017 Room Nine Pt 3 (new row; id written to meta.json) | NlptkkcjkbQ | 35 | new | 46% | 0 | 0 |
+| 021 The Policy Pt 2 (new row; 021 folders have no meta.json) | q3bSiQoRw18 | 25 | new | 40% | 0 | 0 |
+| 021 The Policy Pt 1 | QGVNjRNQIdY | 77 | +12 | 59% | 0 | 0 |
+| 018 Star Blinks Pt 3 | BJQyeN30SCU | 41 | +2 | 43% | 0 | 0 |
+All other rows unchanged. 022 Dark Lighthouse Pts 1-3 and 023 Pts 1-2 still have no row.
+Best: 013 Kid in the Window Pt 1 (893) overall; among newer parts 021 Pt 1 (59% viewed, still growing). Worst: 019 Line Two Pt 1 (10, flat).
+Rules changed: none (no TikTok data; YouTube moves are small). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers. Look check: nightly only.
+
 ## 2026-12-21, midnight review (12:05am ET)
 TikTok pull still BROKEN for Petty Tales (fifth run in a row): the Windsor TikTok account (named "Petty Tales") returns the same three non-Petty-Tales videos:
 dragon mythology Short 972 views (+5 since midday), cryptid Short 241 (+0), "grandma said 'just unplug it...'" 250 (+28, 16 likes, 8.9 s avg of 32 s, 13% full watch).
