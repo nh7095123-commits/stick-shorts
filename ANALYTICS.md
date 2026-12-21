@@ -127,6 +127,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-21, midnight review (12:05am ET)
+TikTok pull still BROKEN for Petty Tales (fifth run in a row): the Windsor TikTok account (named "Petty Tales") returns the same three non-Petty-Tales videos:
+dragon mythology Short 972 views (+5 since midday), cryptid Short 241 (+0), "grandma said 'just unplug it...'" 250 (+28, 16 likes, 8.9 s avg of 32 s, 13% full watch).
+None of the 33+ Petty Tales parts come back. No TikTok numbers, retention curves or medians.
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up ("Google resets it at midnight Pacific Time"). No YouTube numbers this run; midday should get them.
+Rules changed: none (no data). Nothing new for Watching.
+Look check (out 12-20, YouTube only via Metricool: 023 Stop Requested Pt 2, 9am; 6 frames incl. 1.2 s): no failures. Hook card and first caption both readable at 1.2 s,
+faces clear, "SHE STOOD UP" / "FOLLOW FOR PART 3" sit below the woman's face on the camera screen, nothing off-frame. 023 Pt 3 has no folder in the repo yet.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers.
+
 ## 2026-12-20, midday review (12:05pm ET)
 TikTok pull still BROKEN for Petty Tales (fourth run in a row): the Windsor TikTok account (named "Petty Tales") returns the same three non-Petty-Tales videos:
 dragon mythology Short 967 views (+19 since midnight, 113 likes, 1 follow), cryptid Short 241 (+1), "grandma said 'just unplug it...'" 222 (+76, 13 likes, 9.2 s avg of 32 s, 13% full watch).
