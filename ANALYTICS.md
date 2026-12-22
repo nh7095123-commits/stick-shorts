@@ -69,6 +69,9 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
    018 is only 5 h / 100 views old; if by midday it is back above 25% at second 5, soften this. RUNBOOK step 2 now says: line 1 or 2 names the strange thing, spoken by ~4 s.
 
 ## Watching
+- "Types of" Shorts on the Petty Tales/Plot Twist channel (12-22 midday): the owner's "5 Types of Cryptids" (39 s, not a Petty Tales story) reached 920 YouTube views and 536 engaged views
+  in ~2.5 days, 2 subs, 13 likes; the best Petty Tales part (013 Pt 1) took weeks to reach 918 and has 261 engaged. On TikTok the same cryptid video has 275 and the dragon one 1,087.
+  One video, different format: not a Petty Tales lesson. If the owner keeps posting both formats here, compare them per video and ask the owner whether "types of" should get its own notes.
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
 - Sound-off first frame (Lesson 6) test, story 010: Pt 1 was rendered before the rule and opens on Hale standing in an office (no 13 button
@@ -126,6 +129,31 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
+
+## 2026-12-22, midday review (12:05pm ET)
+YouTube (live read, no cache age): total 4,261 views in 28 days, +948 since 12-21 midday's 3,313 (the 12-22 midnight read failed on quota).
+920 of that is one new row that is NOT a Petty Tales story: o6xvW-uvsOc, "5 Types of Cryptids (and the Real Stories Behind Them) #shorts" (39 s, published 12-19 5:49pm ET,
+a TypeCast-style "types of" Short with #typecast in its description; title looked up with vidIQ). The other 32 rows together moved +28.
+| Video | YouTube id | Views (28 d) | Engaged | Avg viewed | Likes | Subs |
+|---|---|---|---|---|---|---|
+| 5 Types of Cryptids (not Petty Tales) | o6xvW-uvsOc | 920 | 536 | 57% | 13 | 2 |
+| 013 Kid in the Window Pt 1 | ginE4iFyf4Y | 918 | 261 | 57% | 4 | 0 |
+| 010 Extra Floor Pt 1 | teglltA-btE | 588 | 96 | 54% | 3 | 1 |
+| 004 Window Camera Pt 2 | 86ykpR7Avsk | 223 | 75 | 62% | 0 | 0 |
+| 009 Alder Lane Pt 2 | nTBY80sfTgY | 202 | 49 | 69% | 3 | 0 |
+| 009 Alder Lane Pt 1 | LcAzRd-J7R0 | 190 | 29 | 48% | 1 | 0 |
+| 021 The Policy Pt 1 | QGVNjRNQIdY | 78 | 39 | 59% | 0 | 0 |
+| 017 Room Nine Pt 3 | NlptkkcjkbQ | 35 | 22 | 46% | 0 | 0 |
+| 021 The Policy Pt 2 | q3bSiQoRw18 | 25 | 14 | 40% | 0 | 0 |
+| 019 Line Two Pt 1 | 5WBWCdt0uwM | 10 | 4 | 59% | 0 | 0 |
+Other rows within +-3 of their last logged numbers. bgq1oTqPHs4 (1 view) is in no meta.json and vidIQ can't read it (private or deleted). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+Best Petty Tales: 013 Pt 1 (918) overall; 021 Pt 1 (59% viewed) among newer parts. Worst: 019 Pt 1 (10, flat).
+TikTok pull still BROKEN for Petty Tales (eighth run in a row): the account returns the same seven non-Petty-Tales videos, nearly flat since midnight:
+dragon 1,087 (+1), grandma Wi-Fi 306 (+2), cryptid 275 (+1), "Bro just wanted faster Wi-Fi" 172 (+1, 18% full watch), gas station 3D 170 (+7, 7 shares), goldfish 150 (+9), "nobody whistles after dark" 139 (+11).
+No Petty Tales TikTok numbers, retention curves or medians.
+Rules changed: none (the one big mover is a different format; Petty Tales lessons don't move on it). Added one Watching line.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers. Look check: nightly only.
 
 ## 2026-12-22, midnight review (12:05am ET)
 TikTok pull still BROKEN for Petty Tales (seventh run in a row): the Windsor TikTok account (named "Petty Tales") returns seven videos, none ours:
