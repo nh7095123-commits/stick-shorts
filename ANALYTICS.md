@@ -127,6 +127,18 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-22, midnight review (12:05am ET)
+TikTok pull still BROKEN for Petty Tales (seventh run in a row): the Windsor TikTok account (named "Petty Tales") returns seven videos, none ours:
+dragon mythology Short 1,086 views (+11 since midday), cryptid Short 274 (+17), "grandma said 'just unplug it...'" 304 (+20), "In this town, nobody whistles after dark" 128 (+28),
+and three new ones posted 12-21: "Bro just wanted faster Wi-Fi" (#rocketscientist, 32 s, 6:29pm ET, 171 views, 17 likes, 2 comments, 13.4 s avg, 18% full watch),
+"Regular people in a gas station robbery vs. me" (3D, 103 s, 10:32pm ET, 163 views, 16 likes, 7 shares, 25.1 s avg, 14% full watch) and
+"Gave my goldfish a space funeral" (#rocketscientist, 50 s, 10:42pm ET, 141 views, 8 likes, 11.9 s avg). None of the 33+ Petty Tales parts come back. No TikTok numbers, retention curves or medians.
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), same as the 12-21 midnight run. Midday should get them; last total 3,313 (12-21 midday).
+Rules changed: none (no data). Nothing new for Watching.
+Look check: nothing from the repo went out 12-21. Newest episode commit is 023 Stop Requested Pt 2 (made 12-17, posted to YouTube 12-20 9am via Metricool); 023 Pt 3 has no folder, so the story is left hanging.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers.
+
 ## 2026-12-21, midday review (12:05pm ET)
 TikTok pull still BROKEN for Petty Tales (sixth run in a row): the Windsor TikTok account (named "Petty Tales") returns four videos, none ours:
 dragon mythology Short 1,075 views (+103 since midnight, 134 likes), cryptid Short 257 (+16), "grandma said 'just unplug it...'" 284 (+34, 21 likes),
