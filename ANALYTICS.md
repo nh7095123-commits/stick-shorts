@@ -130,6 +130,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-23, midday review (12:05pm ET)
+YouTube (live read, no cache age): total 4,422 views in 28 days, +161 since 12-22 midday's 4,261 (the 12-23 midnight read failed on quota).
+All +161 is the non-Petty-Tales "5 Types of Cryptids" Short (o6xvW-uvsOc): 1,081 views, 622 engaged, 56% viewed, 14 likes, 2 subs. Every Petty Tales row is unchanged since 12-22 midday
+(013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). Same 33 rows; 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+Best Petty Tales: 013 Pt 1 (918) overall. Worst: 019 Line Two Pt 1 (10, flat). The Petty Tales parts have stopped growing on YouTube.
+TikTok pull still BROKEN for Petty Tales (tenth run in a row): the account returns the same eight non-Petty-Tales videos, +0 to +3 each since midnight
+(dragon 1,088, grandma Wi-Fi 308, cryptid 276, singing 3D 185, gas station 3D 178, faster Wi-Fi 174, goldfish 151, whistles 139). No Petty Tales TikTok numbers, retention curves or medians.
+Rules changed: none (no Petty Tales data moved). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers. Look check: nightly only.
+
 ## 2026-12-23, midnight review (12:05am ET)
 YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the third midnight run in a row. Last total 4,261 (12-22 midday).
 TikTok pull still BROKEN for Petty Tales (ninth run in a row): the account returns eight non-Petty-Tales videos (live read, no cache age), all nearly flat since midday:
