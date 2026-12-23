@@ -130,6 +130,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-23, midnight review (12:05am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the third midnight run in a row. Last total 4,261 (12-22 midday).
+TikTok pull still BROKEN for Petty Tales (ninth run in a row): the account returns eight non-Petty-Tales videos (live read, no cache age), all nearly flat since midday:
+dragon 1,088 (+1), grandma Wi-Fi 308 (+2), cryptid 276 (+1), gas station 3D 176 (+6), "Bro just wanted faster Wi-Fi" 172 (+0), goldfish 151 (+1), "nobody whistles after dark" 139 (+0),
+and one new one: "Regular people getting caught singing vs. me" (3D, 80 s, posted 12:35pm ET 12-22, 184 views, 15 likes, 1 share, 16.8 s avg, 4.5% full watch, 1 follow).
+No Petty Tales TikTok numbers, retention curves or medians.
+Rules changed: none (no data). Nothing new for Watching.
+Look check: nothing from the repo went out 12-22 (no new episode commits since 023 Pt 2). 023 Pt 3 still has no folder.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so the football and Reading Room channels aren't connected; nothing to pull.
+Full-story cut (3b): can't check without TikTok numbers.
+
 ## 2026-12-22, midday review (12:05pm ET)
 YouTube (live read, no cache age): total 4,261 views in 28 days, +948 since 12-21 midday's 3,313 (the 12-22 midnight read failed on quota).
 920 of that is one new row that is NOT a Petty Tales story: o6xvW-uvsOc, "5 Types of Cryptids (and the Real Stories Behind Them) #shorts" (39 s, published 12-19 5:49pm ET,
