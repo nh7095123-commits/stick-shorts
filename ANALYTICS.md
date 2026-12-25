@@ -132,6 +132,14 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-25, midnight review (12:05am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the fifth midnight run in a row. Last total 6,546 (12-24 midday).
+TikTok pull still BROKEN for Petty Tales (thirteenth run in a row): the account returns the same nine non-Petty-Tales videos (live read, no cache age), no new posts since 12-24 1:06am ET:
+gas station 3D 339 (+10 since midday), "Tied me up" 3D sequel 202 (+7, 23.1 s avg of 70 s, 11.7% full watch), singing 3D 240 (+2), grandma Wi-Fi 317 (+1), dragon 1,089 (+0), cryptid 276 (+0),
+faster Wi-Fi 175 (+0), goldfish 154 (+0), whistles 141 (+0). Growth has nearly stopped; the 3D "vs. me" videos are still the only ones moving.
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 12-24.
+
 ## 2026-12-24, midday review (12:05pm ET)
 YouTube (live read, no cache age): total 6,546 views in 28 days, +2,124 since 12-23 midday's 4,422 (the 12-24 midnight read failed on quota). 35 rows (was 33).
 Every Petty Tales row is unchanged: together 3,341, the same as 12-23 midday (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
