@@ -75,6 +75,7 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   Three non-Petty-Tales Shorts now out-pull every Petty Tales part on this channel. Still a different format, so no Petty Tales rule; ask the owner whether to track them in their own notes.
   12-26 midday: a fourth one, 3D "Regular People vs. Me: Caught Singing in the Mirror" (82 s), reached 848 YouTube views (1,103 live) and 9 comments in 3 days, the most comments of any video;
   the gas station 3D Short leads the channel at 1,354 (+191 in a day). Petty Tales has been flat on YouTube for 4 days and absent from TikTok for 16 runs.
+  12-27 midday: a fifth, "You Just Got KIDNAPPED (You vs Me)" (52 s), is the channel's top video at 1,869 YouTube views and 76% viewed in 3 days; the vs-me Shorts now hold 5 of the top 5 spots.
   One video, different format: not a Petty Tales lesson. If the owner keeps posting both formats here, compare them per video and ask the owner whether "types of" should get its own notes.
 - Comic style holds best on Part 1s: 004 Pt 1 46% watched, 005 Pt 1 40%, 009 Pt 1 39%, all 41-45% still there at second 5; plain Part 1s 25-29%.
   Three comic Part 1s now; the comic engine is already the default, so nothing to change.
@@ -133,6 +134,25 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
+
+## 2026-12-27, midday review (12:05pm ET)
+YouTube (live read, no cache age): total 9,983 views in 28 days, +2,159 since 12-26 midday's 7,824 (the 12-27 midnight read failed on quota). 37 rows (was 36).
+Every Petty Tales row is unchanged for the fifth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+All the growth is non-Petty-Tales Shorts, one of them new to the data (title looked up with vidIQ):
+| Video (not Petty Tales) | YouTube id | Views (28 d) | Change | Engaged | Avg viewed | Likes | Comments | Subs |
+|---|---|---|---|---|---|---|---|---|
+| You Just Got KIDNAPPED (You vs Me) (52 s, published 12-24 12:04pm ET) | GU9RZbLJQF8 | 1,869 | new row | 947 | 76% | 21 | 1 | 2 |
+| Regular People vs. Me: Caught Singing in the Mirror (3D, 82 s) | E27S_M5MmVM | 1,105 | +257 | 631 | 58% | 17 | 6 | 3 |
+| 5 Types of Cryptids (39 s) | o6xvW-uvsOc | 1,159 | +18 | 665 | 56% | 15 | 0 | 2 |
+| The Only Dragon That's Real: 5 Dragons Explained (39 s) | CR7ht20LUKA | 1,153 | +13 | 674 | 47% | 30 | 0 | 0 |
+| Regular People vs. Me: Gas Station Robbery (3D, 104 s) | 1OCC-Xup2SE | 1,356 | +2 | 798 | 72% | 14 | 1 | 2 |
+(vidIQ's live count for the kidnapped Short is 1,982 views, ~28 views/hour.)
+Best Petty Tales: 013 Pt 1 (918). Worst: 019 Line Two Pt 1 (10). Best on the channel: the kidnapped "You vs Me" Short, now the channel's most-viewed video in 3 days, with the best watch (76% of 52 s).
+TikTok pull still BROKEN for Petty Tales (eighteenth run in a row): the account returns the same ten non-Petty-Tales videos (live read, no cache age), no new posts since 12-25 12:10pm ET.
+Together 3,696, +325 since midnight's 3,371. Movers: gas station 3D 589 (+238, 79 likes, 11 shares, 35.6 s avg of 103 s, 19.0% full watch), singing 3D 404 (+42), "Tied me up" 294 (+39),
+rubber duck 241 (+5, 22.1% full watch), dragon 1,092 (+1), faster Wi-Fi 179 (+0), goldfish 158, whistles 142, grandma Wi-Fi 319, cryptid 278 (all +0). The kidnapped Short isn't on TikTok yet.
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data moved). Watching: updated the non-Petty-Tales line.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: nightly only.
 
 ## 2026-12-27, midnight review (12:05am ET)
 YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the seventh midnight run in a row. Last total 7,824 (12-26 midday).
