@@ -135,6 +135,18 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-28, midnight review (12:05am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the eighth midnight run in a row. Last total 9,983 (12-27 midday).
+TikTok pull still BROKEN for Petty Tales (nineteenth run in a row): the account returns twelve non-Petty-Tales videos (live read, no cache age), none ours. Two are new, both 3D "what I would do" skits posted 12-27:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Comments | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "His whole family got out of the car" (road rage, grandma) | 12-27 8:42pm | 52 s | 175 | 12 | 0 | 21.8 s (42%) | 26.4% (best of the twelve) |
+| "She was doing tricks on it and I didn't even look up" (newspaper) | 12-27 6:02pm | 84 s | 190 | 12 | 1 | 26.4 s (32%) | 11.7% |
+Together 4,240, +544 since midday's 3,696 (+365 from the two new ones). Movers: "Tied me up" 374 (+80), singing 3D 475 (+71), rubber duck 257 (+16), gas station 598 (+9);
+dragon 1,093, cryptid 279, whistles 143 (+1 each); grandma Wi-Fi 319, faster Wi-Fi 179, goldfish 158 (+0). Best today: the road-rage skit (26% full watch at 52 s, 175 views in ~3 h).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 12-27.
+
 ## 2026-12-27, midday review (12:05pm ET)
 YouTube (live read, no cache age): total 9,983 views in 28 days, +2,159 since 12-26 midday's 7,824 (the 12-27 midnight read failed on quota). 37 rows (was 36).
 Every Petty Tales row is unchanged for the fifth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
