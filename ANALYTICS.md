@@ -135,6 +135,19 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
 
+## 2026-12-29, midnight review (12:05am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the ninth midnight run in a row. Last total 10,108 (12-28 midday).
+TikTok pull still BROKEN for Petty Tales (twenty-first run in a row): the account returns fourteen non-Petty-Tales videos (live read, no cache age), none ours. Two are new, both posted 12-28:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Comments | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "Never break into a house where the guy's already awake at 3 AM" (3D) | 12-28 3:16pm | 44 s | 160 | 14 | 1 | 20.5 s (46%) | 20.8% |
+| "I got swallowed by a shark, and that was the easy part" (50 sharks vs Grandpa) | 12-28 5:37pm | 46 s | 177 | 15 | 3 | 17.2 s (37%) | 17.7% |
+Together 4,651, +365 since midday's 4,286 (+337 from the two new ones). Movers: road rage 187 (+8, 24.8% full watch, still the best of the fourteen), singing 3D 503 (+4), gas station 604 (+3), "Tied me up" 383 (+3),
+newspaper 194 (+2), dragon 1,095 (+2), whistles 145 (+2), rubber duck 265, grandma Wi-Fi 320, faster Wi-Fi 180, goldfish 159 (+1 each), cryptid 279 (+0). The kidnapped Short still isn't on TikTok.
+Best today: the 3 AM break-in skit (46% of 44 s watched, 21% full watch); the shark one has the most comments of the day (3). The ~45 s skits watch better than the 80-100 s ones (37-46% vs 28-34% of length).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 12-28.
+
 ## 2026-12-28, midday review (12:05pm ET)
 YouTube (live read, no cache age): total 10,108 views in 28 days, +125 since 12-27 midday's 9,983 (the 12-28 midnight read failed on quota). Same 37 rows.
 Every Petty Tales row is unchanged for the sixth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
