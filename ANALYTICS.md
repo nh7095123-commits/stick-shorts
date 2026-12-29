@@ -134,6 +134,32 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   a filler line between the recap and the strange thing (the cap, ~7 s). Lesson 8 covers Part 1s only. One video; if another Part 2/3 loses 15+ points in the seconds of a filler line
   right after its recap, extend Lesson 8 to every part.
   12-18 midnight: 016 Pt 2 settled at 43% at 4 s -> 25% at 7 s, the same drop at 15 h old. 016 Pt 3 (recap, then "Its clock said 1998.", not a filler line) fell 36% -> 26% over seconds 4-7: no second case yet.
+- Short skits watch better (12-29 midday, non-Petty-Tales only): the two YouTube "You vs Me" Shorts at 52-65 s are 75-76% viewed (kidnapped 1,988, FBI 1,876);
+  the 39 s "types of" Shorts 47-56%, the 82 s singing one 58%, the 104 s gas station 72%. On TikTok the ~45 s skits get 17-26% full watch vs 7-21% for 65-104 s ones (overlapping, so weak).
+  Not Petty Tales, so no rule; if Petty Tales data comes back, check whether its 40-50 s parts beat its longer ones the same way.
+
+## 2026-12-29, midday review (12:05pm ET)
+YouTube (live read, no cache age): total 12,026 views in 28 days, +1,918 since 12-28 midday's 10,108 (the 12-29 midnight read failed on quota). 38 rows (was 37).
+Every Petty Tales row is unchanged for the seventh day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+All the growth is non-Petty-Tales Shorts, one of them new to the data (title looked up with vidIQ):
+| Video (not Petty Tales) | YouTube id | Views (28 d) | Change | Engaged | Avg viewed | Likes | Comments | Subs |
+|---|---|---|---|---|---|---|---|---|
+| The FBI Just Kicked Down YOUR Door (You vs Me) (65 s, published 12-26 1:18pm ET) | qtiYs0pHK1Q | 1,876 | new row | 1,024 | 75% | 31 | 4 | 3 |
+| You Just Got KIDNAPPED (You vs Me) (52 s) | GU9RZbLJQF8 | 1,988 | +11 | 1,009 | 75% | 24 | 2 | 3 |
+| 5 Types of Cryptids (39 s) | o6xvW-uvsOc | 1,181 | +14 | 682 | 56% | 15 | 0 | 2 |
+| The Only Dragon That's Real: 5 Dragons Explained (39 s) | CR7ht20LUKA | 1,164 | +10 | 676 | 47% | 30 | 0 | 0 |
+| Regular People vs. Me: Gas Station Robbery (3D, 104 s) | 1OCC-Xup2SE | 1,361 | +5 | 801 | 72% | 14 | 1 | 2 |
+| Regular People vs. Me: Caught Singing in the Mirror (3D, 82 s) | E27S_M5MmVM | 1,115 | +2 | 636 | 58% | 17 | 6 | 3 |
+(vidIQ's live count for the FBI Short is 1,941 views, ~28 views/hour; its channel shows as "TypeCast".)
+Best Petty Tales: 013 Pt 1 (918). Worst: 019 Line Two Pt 1 (10). Best on the channel: the FBI "You vs Me" Short (1,876 in ~3 days, most likes and engaged views on the channel); the two "You vs Me" Shorts now lead the channel.
+TikTok pull still BROKEN for Petty Tales (twenty-second run in a row): the account returns fifteen non-Petty-Tales videos (live read, no cache age), none ours. One is new:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Comments | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "Bro confessed too early, the plane landed" (goose, plane) | 12-29 10:52am | 44 s | 167 | 11 | 1 | 19.3 s (44%) | 25.5% (best of the fifteen) |
+Together 4,827, +176 since midnight's 4,651 (+167 from the new one). Movers: 3 AM break-in 163 (+3), shark 179 (+2), singing 504, gas station 605, "Tied me up" 384, rubber duck 266 (+1 each); the rest +0.
+Best today: the plane/goose skit (25.5% full watch, 1 follow, 167 views in ~1 h). The FBI and kidnapped Shorts still aren't on TikTok under those titles (the rubber-duck TikTok is the FBI story, 266 views).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data moved). Watching: added a short-skits line (non-Petty-Tales).
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: nightly only.
 
 ## 2026-12-29, midnight review (12:05am ET)
 YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the ninth midnight run in a row. Last total 10,108 (12-28 midday).
