@@ -137,6 +137,32 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
 - Short skits watch better (12-29 midday, non-Petty-Tales only): the two YouTube "You vs Me" Shorts at 52-65 s are 75-76% viewed (kidnapped 1,988, FBI 1,876);
   the 39 s "types of" Shorts 47-56%, the 82 s singing one 58%, the 104 s gas station 72%. On TikTok the ~45 s skits get 17-26% full watch vs 7-21% for 65-104 s ones (overlapping, so weak).
   Not Petty Tales, so no rule; if Petty Tales data comes back, check whether its 40-50 s parts beat its longer ones the same way.
+  12-30 midday: still holds. The 53 s road-rage "You vs Me" Short debuted at 73% viewed and the FBI one rose to 90%; new ~45-52 s TikTok skits 24-25% full watch.
+
+## 2026-12-30, midday review (12:04pm ET)
+YouTube (live read, no cache age): total 13,425 views in 28 days, +1,399 since 12-29 midday's 12,026 (the 12-30 midnight read failed on quota). 39 rows (was 38).
+Every Petty Tales row is unchanged for the eighth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+All the growth is non-Petty-Tales Shorts, one new to the data (title looked up with vidIQ):
+| Video (not Petty Tales) | YouTube id | Views (28 d) | Change | Engaged | Avg viewed | Likes | Comments | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Some Maniac Just Ran YOU Off the Road (You vs Me) (53 s, published 12-27 7:33pm ET) | Bn-fShIqEhw | 1,288 | new row | 676 | 73% | 19 | 1 | 1 |
+| The FBI Just Kicked Down YOUR Door (You vs Me) (65 s) | qtiYs0pHK1Q | 1,948 | +72 | 1,062 | 90% (was 75%) | 33 | 5 | 3 |
+| You Just Got KIDNAPPED (You vs Me) (52 s) | GU9RZbLJQF8 | 2,000 | +12 | 1,013 | 76% | 24 | 2 | 3 |
+| 5 Types of Cryptids (39 s) | o6xvW-uvsOc | 1,203 | +22 | 697 | 56% | 15 | 0 | 2 |
+| The Only Dragon That's Real (39 s) | CR7ht20LUKA | 1,167 | +3 | 676 | 47% | 30 | 0 | 0 |
+| Regular People vs. Me: Gas Station Robbery (3D, 104 s) | 1OCC-Xup2SE | 1,362 | +1 | 802 | 72% | 14 | 1 | 2 |
+| Regular People vs. Me: Caught Singing in the Mirror (3D, 82 s) | E27S_M5MmVM | 1,116 | +1 | 637 | 58% | 17 | 6 | 3 |
+(vidIQ's live count for the road-rage Short is 1,459, ~23 views/hour.)
+Best Petty Tales: 013 Pt 1 (918). Worst: 019 Line Two Pt 1 (10). Best on the channel: the kidnapped "You vs Me" Short, first to 2,000; the FBI one has the most likes, comments, shares and engaged views.
+TikTok pull still BROKEN for Petty Tales (twenty-fourth run in a row): the account returns eighteen non-Petty-Tales videos (live read, no cache age), none ours. Two are new, both posted 12-30:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Comments | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "4 guys. 1 Honda Civic. How many stars?" (Uber, You vs Me) | 12-30 10:00am | 52 s | 167 | 10 | 0 | 24.6 s (47%) | 23.9% |
+| "If the whistle sounds far away, he's right behind you" (El Silbon) | 12-30 10:57am | 46 s | 179 | 10 | 0 | 19.5 s (42%) | 25.0% |
+Together 5,341, +359 since midnight's 4,982 (+346 from the two new ones). Movers: aliens 151 (+10), plane/goose 173 (+1), grandma Wi-Fi 322 (+1), dragon 1,096 (+1); the rest +0.
+Best today: the Uber skit (47% of 52 s watched, the best share of the eighteen). Worst: the aliens skit again (2.0 likes /100, 7.6% full watch).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Watching: short-skits line updated.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: nightly only.
 
 ## 2026-12-30, midnight review (12:04am ET)
 YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the tenth midnight run in a row. Last total 12,026 (12-29 midday).
