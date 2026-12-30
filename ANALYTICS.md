@@ -138,6 +138,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   the 39 s "types of" Shorts 47-56%, the 82 s singing one 58%, the 104 s gas station 72%. On TikTok the ~45 s skits get 17-26% full watch vs 7-21% for 65-104 s ones (overlapping, so weak).
   Not Petty Tales, so no rule; if Petty Tales data comes back, check whether its 40-50 s parts beat its longer ones the same way.
 
+## 2026-12-30, midnight review (12:04am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the tenth midnight run in a row. Last total 12,026 (12-29 midday).
+TikTok pull still BROKEN for Petty Tales (twenty-third run in a row): the account returns sixteen non-Petty-Tales videos (live read, no cache age), none ours. One is new:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Comments | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "Aliens abducted the wrong guy" (save Greg or leave him?) | 12-29 2:00pm | 51 s | 141 | 3 | 0 | 13.1 s (26%) | 7.5% |
+Together 4,982, +155 since midday's 4,827 (+141 from the new one). Movers: plane/goose 172 (+5), "Tied me up" 389 (+5), rubber duck 268 (+2), gas station 606 (+1), grandma Wi-Fi 321 (+1); the rest +0.
+Best today: the plane/goose skit (25.0% full watch, 43% of 44 s, 1 follow). Worst: the aliens skit (2.1 likes /100 vs 7-13 for the other recent skits, 7.5% full watch, about a third of the plane skit's).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 12-29.
+
 ## 2026-12-29, midday review (12:05pm ET)
 YouTube (live read, no cache age): total 12,026 views in 28 days, +1,918 since 12-28 midday's 10,108 (the 12-29 midnight read failed on quota). 38 rows (was 37).
 Every Petty Tales row is unchanged for the seventh day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
