@@ -139,6 +139,19 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   Not Petty Tales, so no rule; if Petty Tales data comes back, check whether its 40-50 s parts beat its longer ones the same way.
   12-30 midday: still holds. The 53 s road-rage "You vs Me" Short debuted at 73% viewed and the FBI one rose to 90%; new ~45-52 s TikTok skits 24-25% full watch.
 
+## 2026-12-31, midnight review (12:04am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the eleventh midnight run in a row. Last total 13,425 (12-30 midday).
+TikTok pull still BROKEN for Petty Tales (twenty-fifth run in a row): the account returns the same eighteen non-Petty-Tales videos (live read, no cache age), none ours, none new.
+Together 5,503, +162 since midday's 5,341. Movers:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Change | Likes | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "If the whistle sounds far away, he's right behind you" (El Silbon) | 12-30 10:57am | 46 s | 313 | +134 | 15 | 27.3 s (59%, was 42%) | 19.1% |
+| "4 guys. 1 Honda Civic. How many stars?" (Uber, You vs Me) | 12-30 10:00am | 52 s | 185 | +18 | 12 | 22.8 s (44%) | 22.0% |
+Others: aliens 153 (+2), grandma Wi-Fi 324 (+2), dragon 1,097 (+1); the rest +0.
+Best today: El Silbon (59% of 46 s watched, the best share of the eighteen, and the only one still growing fast). Worst: the aliens skit (3.3 likes /100, 7.3% full watch).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 12-30.
+
 ## 2026-12-30, midday review (12:04pm ET)
 YouTube (live read, no cache age): total 13,425 views in 28 days, +1,399 since 12-29 midday's 12,026 (the 12-30 midnight read failed on quota). 39 rows (was 38).
 Every Petty Tales row is unchanged for the eighth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
