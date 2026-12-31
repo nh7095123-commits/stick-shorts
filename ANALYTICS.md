@@ -138,6 +138,29 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   the 39 s "types of" Shorts 47-56%, the 82 s singing one 58%, the 104 s gas station 72%. On TikTok the ~45 s skits get 17-26% full watch vs 7-21% for 65-104 s ones (overlapping, so weak).
   Not Petty Tales, so no rule; if Petty Tales data comes back, check whether its 40-50 s parts beat its longer ones the same way.
   12-30 midday: still holds. The 53 s road-rage "You vs Me" Short debuted at 73% viewed and the FBI one rose to 90%; new ~45-52 s TikTok skits 24-25% full watch.
+  12-31 midday: still holds. The 45 s crowbar/tuna burglar Short entered at 64% viewed with 1,350 views; the longest ones (82-104 s) still trail on watch share.
+
+## 2026-12-31, midday review (12:04pm ET)
+YouTube (live read, no cache age): total 14,993 views in 28 days, +1,568 since 12-30 midday's 13,425 (the 12-31 midnight read failed on quota). 41 rows (was 39).
+Every Petty Tales row is unchanged for the ninth day: together 3,341 (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202, 009 Pt 1 190, 021 Pt 1 78). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
+All the growth is non-Petty-Tales Shorts; two rows are new (titles looked up with vidIQ):
+| Video (not Petty Tales) | YouTube id | Views (28 d) | Change | Engaged | Avg viewed | Likes | Comments | Subs |
+|---|---|---|---|---|---|---|---|---|
+| He Brought a Crowbar. I Brought a TUNA (45 s, published 12-28 3:20pm ET) | 3cjvOYLORGc | 1,350 | new row | 852 | 64% | 15 | 3 | 2 |
+| 50 Sharks vs. Me and Grandpa (47 s, published 12-29 10:00am ET) | V0_w3_F3q4k | 0 (vidIQ live: 1,011) | new row | 0 | - | 0 | 0 | 0 |
+| Some Maniac Just Ran YOU Off the Road (You vs Me) (53 s) | Bn-fShIqEhw | 1,462 | +174 | 765 | 73% | 22 | 2 | 1 |
+| You Just Got KIDNAPPED (You vs Me) (52 s) | GU9RZbLJQF8 | 2,010 | +10 | 1,020 | 75% | 25 | 3 | 3 |
+| The FBI Just Kicked Down YOUR Door (You vs Me) (65 s) | qtiYs0pHK1Q | 1,952 | +4 | 1,065 | 90% | 34 | 5 | 3 |
+| 5 Types of Cryptids (39 s) | o6xvW-uvsOc | 1,220 | +17 | 706 | 55% | 15 | 0 | 2 |
+| The Only Dragon That's Real (39 s) | CR7ht20LUKA | 1,175 | +8 | 681 | 47% | 30 | 0 | 0 |
+| Regular People vs. Me: Gas Station Robbery (3D, 104 s) | 1OCC-Xup2SE | 1,364 | +2 | 803 | 72% | 14 | 1 | 2 |
+| Regular People vs. Me: Caught Singing in the Mirror (3D, 82 s) | E27S_M5MmVM | 1,119 | +3 | 639 | 58% | 18 | 6 | 3 |
+Best Petty Tales: 013 Pt 1 (918). Best on the channel: the kidnapped Short (2,010); fastest mover the road-rage one (+174). The crowbar/tuna burglar Short has the most shares (3) of any row.
+TikTok pull still BROKEN for Petty Tales (twenty-sixth run in a row): the same eighteen non-Petty-Tales videos (live read, no cache age), none ours, none new.
+Together 5,526, +23 since midnight's 5,503. Movers: El Silbon 328 (+15; 26.2 s = 56% of 46 s, 18.4% full watch, 1 follow), Uber 187 (+2); the rest about flat.
+Best today: El Silbon (best watch share of the eighteen again). Worst: the aliens skit (153, 3.3 likes /100, 7.3% full watch).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Watching: short-skits line updated.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: nightly only.
 
 ## 2026-12-31, midnight review (12:04am ET)
 YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the eleventh midnight run in a row. Last total 13,425 (12-30 midday).
