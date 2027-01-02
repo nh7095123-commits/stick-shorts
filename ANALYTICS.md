@@ -140,6 +140,17 @@ Newest section first. Each part 1 run adds one (see RUNBOOK step 1a).
   12-30 midday: still holds. The 53 s road-rage "You vs Me" Short debuted at 73% viewed and the FBI one rose to 90%; new ~45-52 s TikTok skits 24-25% full watch.
   12-31 midday: still holds. The 45 s crowbar/tuna burglar Short entered at 64% viewed with 1,350 views; the longest ones (82-104 s) still trail on watch share.
 
+## 2027-01-02, midnight review (12:04am ET)
+YouTube pull FAILED: Windsor's daily YouTube API quota is used up again ("Google resets it at midnight Pacific Time"), the thirteenth midnight run in a row. Last total 16,262 (01-01 midday).
+TikTok pull still BROKEN for Petty Tales (twenty-ninth run in a row): the account returns twenty non-Petty-Tales videos (live read, no cache age), none ours. One is new:
+| Video (not Petty Tales) | Posted (ET) | Length | Views | Likes | Shares | Avg watch | Full watch |
+|---|---|---|---|---|---|---|---|
+| "You held the door for me. Big mistake." (#Typecast) | 01-01 3:56pm | 50 s | 173 | 15 | 0 | 13.2 s (26%) | 12.9% |
+Together 5,928, +185 since midday's 5,743 (+173 from the new one). Movers: Uber 196 (+2), New Year's 176 (+1); El Silbon flat at 354; the rest flat.
+Best today: El Silbon (still the best watch share of the twenty, 25.0 s = 54% of 46 s). Worst: the aliens skit (156, 3.2 likes /100, 7.1% full watch).
+No Petty Tales TikTok numbers, retention curves or medians. Rules changed: none (no Petty Tales data). Nothing new for Watching.
+Other channels: Windsor still lists only one YouTube and one TikTok account, so football and Reading Room aren't connected. Full-story cut (3b): can't check. Look check: no episode posted 01-01.
+
 ## 2027-01-01, midday review (12:04pm ET)
 YouTube (live read, no cache age): total 16,262 views in 28 days, +1,269 since 12-31 midday's 14,993 (the 01-01 midnight read failed on quota). 42 rows (was 41).
 Every Petty Tales row is unchanged for the tenth day (013 Pt 1 918, 010 Pt 1 588, 004 Pt 2 223, 009 Pt 2 202 ...). 022 Pts 1-3 and 023 Pts 1-2 still have no row.
